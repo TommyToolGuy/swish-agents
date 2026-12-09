@@ -1,0 +1,40 @@
+# Swish: agent workspace
+
+Writers' room and production agents for **Swish**, a 40-episode vertical (9:16) micro drama of about 60 seconds per episode. The pipeline: GPT Image (character sheets and @Location images), then Seedance (two 30-second prompts per episode), then ElevenLabs (dialogue and Nia's V.O.), then FCPX.
+
+Episodes 1–22 are done (see `reference/`). Episodes 23–40 need scripts, prompts and narration.
+
+## Layout
+- `bible/`: canon and house style. `swish-bible.md` is the source of truth. Also `tags.md`, `seedance-style.md`, `narration-guide.md`, `creative-references.md`, and `look-bible.md` (created by the colorist).
+- `reference/`: verbatim copies of the as-filmed Eps 1–22 prompts, the narration, character sheets, locations and the trailer. Agents put new asset prompts in `reference/new-assets/`.
+- `episodes/epNN/`: one folder per episode. Every agent writes its own file there. `PACKAGE.md` is the paste-ready result.
+- `.claude/agents/`: the 14 subagents. `.claude/commands/swish-episode.md` runs the whole pipeline.
+
+## Agents
+| Stage | Agent | Writes |
+| --- | --- | --- |
+| Writers' loop | swish-writer-lead (Writer A: draft and reconcile) | script.md, writer-a-notes.md |
+| Writers' loop | swish-writer-closer (Writer B: voice, hooks, cliffhangers, punch-up) | script.md, writer-b-notes.md |
+| Gate | swish-story-analyst | analyst.md, season-tracker.md |
+| Gate | swish-continuity-checker | continuity.md |
+| Prep | swish-voice-narration | narration.md |
+| Prep | swish-wardrobe-stylist (WNBA and NBA fashion) | wardrobe.md |
+| Prep | swish-location-scout | reference/new-assets/@Tag.md |
+| Prep | swish-colorist | color.md, bible/look-bible.md |
+| Prompts | swish-seedance-builder | seedance.md |
+| Prompts | swish-visual-consistency | visual.md, new character sheets |
+| Sound | swish-music-supervisor | music.md, music-motifs.md |
+| Sound | swish-foley-artist | foley.md |
+| Sound | swish-sound-designer | sound.md |
+| Release | swish-marketing | marketing.md |
+
+## Usage
+- Whole pipeline: `/swish-episode 23` or `/swish-episode 23-25`.
+- One agent: "Use swish-writer-closer to punch up Ep 24's dialogue", or "Have the location scout design @HospitalRoom".
+
+## Rules for every session
+- As-filmed episodes beat the bible; the bible beats the beat sheet. Agents **propose** bible changes; Will approves them.
+- The title is **SWISH**. "Shot Clock" is only Ep 38's title and the graphic motif.
+- No real people, brands, logos or license plates in any prompt.
+- Never write to the Swish docs directly. Will pastes from `PACKAGE.md`.
+- The reference music in `refs/music/` is for taste only, not cleared for use.
