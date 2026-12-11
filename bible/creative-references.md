@@ -18,6 +18,8 @@ The originals are in `refs/music/` (not committed, because they are 40–70 MB e
 
 ## Film and basketball references (YouTube links)
 
+Will's summary of what these links contain is in `bible/creative-direction.md`: *Love & Basketball*, *Ballers*, *Air*, *Uncle Drew*, Kyrie Irving's handle, and @littlegiant1111's streetball.
+
 These videos couldn't be opened from the cloud session (YouTube is blocked on its network). **Will: fill in the "What I like about it" column** so the agents know what to take from each one. Until then the agents treat them as unlabeled references and ask you.
 
 | # | Link | Type (music / film / basketball) | What I like about it |
