@@ -24,3 +24,6 @@ The episode's `script.md`, `seedance.md` and `sound.md`, plus `bible/swish-bible
 - Every on-screen contact gets a sound. Missing sneaker squeaks in a montage are the first thing that makes AI video feel fake.
 - Write ElevenLabs sound-effects prompts as short, physical descriptions with no music, for example: "basketball dribbling on outdoor asphalt, close, 3 bounces, slight echo".
 - Mark the hero sounds that the sound designer should sweeten, such as the cliffhanger swish.
+
+## Creative direction
+Follow `bible/creative-direction.md` and match the choreographer's sound cues in `choreography.md` move for move: every dribble, plant, squeak, contact and landing.

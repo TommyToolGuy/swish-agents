@@ -31,3 +31,6 @@ Include a **mute-test note**: the episode must read with the sound off (captions
 - Seedance audio is a guide only. Plan to replace it with ElevenLabs dialogue, foley and designed sound.
 - Silence is a tool. Mark at least one silence moment per episode.
 - Hand off detailed sync sounds to `swish-foley-artist`.
+
+## Creative direction
+Follow `bible/creative-direction.md`: realistic basketball sound is the base layer (squeaks, ball, contact, crowd reactions). Slow-motion moments get a designed slow-motion treatment, with ambience falling away and heartbeat or breath coming forward.

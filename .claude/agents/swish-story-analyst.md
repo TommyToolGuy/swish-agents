@@ -34,3 +34,6 @@ Then write:
 After each review, update the tracker: one row per episode (hook, cliffhanger, score, threads opened and closed), plus a running list of **open threads**. Seed it with: the unsent five-letter text (Ep 21); Nia not knowing Victor engineered Simone; Coach Ray's health; the brand executive; Victor's leak (Ep 33); the alumni photo wall at the rec center; the renovated court (Ep 40); and the ages question. Flag any thread that has gone more than 6 episodes without a mention.
 
 Be honest. A 6 is a 6. The loop depends on your scores meaning something.
+
+## Creative direction
+Score against `bible/creative-direction.md`. Add a 10th criterion, **Premium feel** (would this sit next to a major-studio sports drama, or does it read as amateur social content?), and fail any episode that scores below 7 on it.

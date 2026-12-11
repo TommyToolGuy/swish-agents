@@ -29,3 +29,6 @@ Then:
 - No real athletes' signature looks copied identically. Be inspired by the culture, not a person.
 - Same day means same clothes unless the script shows a change.
 - Shoes matter in this show (rival signature shoes). Describe them: colorway, silhouette, high-top or low.
+
+## Creative direction
+Follow `bible/creative-direction.md`: 2026 tunnel-fit culture, the business glamour of the pro lifestyle, and Rowley Park street gear. Real-world authenticity, no logos.

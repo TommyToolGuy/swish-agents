@@ -37,6 +37,18 @@ How the characters talk (taken from the episodes as filmed):
 - **Victor:** commands in short sentences, transactional ("Fix it. Today." "Smile. Shrug. Move on." "Then the shoe goes to somebody who says yes.").
 - **Coach Ray:** aphorisms with Compton grammar ("City ain't paid for nothing here in years." "Your game just shows up.").
 
+## Playing styles (draft for Will to approve)
+
+Every character plays like who they are. The choreographer, writers and Seedance builder keep these consistent all season. Moves are described physically, never by naming real players.
+
+| Player | Style | Signature moves | Basketball personality | Arc |
+| --- | --- | --- | --- | --- |
+| **Nia (PG, #3)** | Floor general with an elite handle; playground creativity on a pro foundation | Low, tight dribble with hesitations and in-and-outs; snaking around screens; no-look and wraparound passes (her rookie assist record); finishes off glass with either hand at odd angles; a pull-up mid-range jumper; the fadeaway that won H-O-R-S-E | Sees everything, says little on the court, and lets the scoreboard talk. Learned to pass "because nobody at Rowley would give her the ball back." She plays angry and brilliant when hurt (Eps 10, 34) | From rookie phenom to MVP talk (Ep 30) to the Finals shot (Ep 38) |
+| **Dre (SG, #7)** | Smooth shot-maker built at Rowley Park; picture-perfect jumper | Catch-and-shoot off screens; a step-back three; a one-dribble pull-up; behind-the-back flourishes when he's showing off (Ep 5) | A showman when he's confident and a ghost when he's hiding. His jumper is his signature ("I knew that jump shot before I saw his face") | Star, then benched (Eps 26–27). He relearns the game from Nia on her dad's court (Ep 29): defense, footwork, the dirty work. He ends as a sixth man who plays for the team (Ep 33) |
+| **Tasha (F, #21)** | Physical, high-motor forward | Bone-crushing screens, offensive rebounds, an and-one through contact, outlet passes to Nia | The loudest voice on the floor; first off the bench to celebrate; Nia's enforcer | Steady. She is Nia's constant |
+| **Coach Ray** | Old-school fundamentals | Footwork drills, form shooting, chair drills, the whistle | Few words, repetition; "Your game just shows up" | His philosophy is the engine of the show and the name on the court in Ep 40 |
+| **Nia (17) and Dre (17)** | Raw Rowley Park streetball | Trick shots, H-O-R-S-E for popsicles, playing on chain nets on cracked asphalt | Pure joy, trash talk, the game as their private language | Their playground style returns whenever they play each other as adults |
+
 Characters still to be cast (they appear in the beat sheet but have no sheet yet): the New York **brand executive** (Ep 24), the **new High Rollers coach** (Ep 26), the TV host for the "Is Dre Coleman finished?" segment (Ep 27, could reuse the Ep 8 host), and High Rollers and Vipers teammates (unnamed).
 
 ## Fictional world

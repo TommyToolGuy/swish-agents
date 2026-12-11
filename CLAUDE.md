@@ -5,10 +5,10 @@ Writers' room and production agents for **Swish**, a 40-episode vertical (9:16) 
 Episodes 1–22 are done (see `reference/`). Episodes 23–40 need scripts, prompts and narration.
 
 ## Layout
-- `bible/`: canon and house style. `swish-bible.md` is the source of truth. Also `tags.md`, `seedance-style.md`, `narration-guide.md`, `creative-references.md`, and `look-bible.md` (created by the colorist).
+- `bible/`: canon and house style. `swish-bible.md` is the source of truth. Also `tags.md`, `seedance-style.md`, `narration-guide.md`, `creative-direction.md`, `creative-references.md`, and `look-bible.md` (created by the colorist).
 - `reference/`: verbatim copies of the as-filmed Eps 1–22 prompts, the narration, character sheets, locations and the trailer. Agents put new asset prompts in `reference/new-assets/`.
 - `episodes/epNN/`: one folder per episode. Every agent writes its own file there. `PACKAGE.md` is the paste-ready result.
-- `.claude/agents/`: the 14 subagents. `.claude/commands/swish-episode.md` runs the whole pipeline.
+- `.claude/agents/`: the 15 subagents. `.claude/commands/swish-episode.md` runs the whole pipeline.
 
 ## Agents
 | Stage | Agent | Writes |
@@ -17,6 +17,7 @@ Episodes 1–22 are done (see `reference/`). Episodes 23–40 need scripts, prom
 | Writers' loop | swish-writer-closer (Writer B: voice, hooks, cliffhangers, punch-up) | script.md, writer-b-notes.md |
 | Gate | swish-story-analyst | analyst.md, season-tracker.md |
 | Gate | swish-continuity-checker | continuity.md |
+| Prep | swish-basketball-choreographer | choreography.md |
 | Prep | swish-voice-narration | narration.md |
 | Prep | swish-wardrobe-stylist (WNBA and NBA fashion) | wardrobe.md |
 | Prep | swish-location-scout | reference/new-assets/@Tag.md |
@@ -33,6 +34,7 @@ Episodes 1–22 are done (see `reference/`). Episodes 23–40 need scripts, prom
 - One agent: "Use swish-writer-closer to punch up Ep 24's dialogue", or "Have the location scout design @HospitalRoom".
 
 ## Rules for every session
+- **Creative bar:** `bible/creative-direction.md` is Will's brief: Hollywood-level storytelling, professional-level basketball, authentic street culture, a premium vertical look. Every agent reads it.
 - As-filmed episodes beat the bible; the bible beats the beat sheet. Agents **propose** bible changes; Will approves them.
 - The title is **SWISH**. "Shot Clock" is only Ep 38's title and the graphic motif.
 - No real people, brands, logos or license plates in any prompt.

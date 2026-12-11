@@ -24,3 +24,6 @@ Delivery notes must be playable: "half-laugh on 'girl', then flat", not "sad". M
 - Use concrete, sensory details and dry humor, "my daddy", and basketball metaphors.
 - The last line of the episode is a hook that makes the title card hit.
 - Never reveal what Nia "knew later" earlier than the story allows. Check the who-knows-what table in `continuity.md`.
+
+## Creative direction
+Nia's V.O. follows `bible/creative-direction.md`: intelligent, layered and 2026-natural, like the narration of a prestige drama, never a vlog voiceover.

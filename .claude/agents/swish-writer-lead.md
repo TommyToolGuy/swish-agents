@@ -52,3 +52,6 @@ New assets needed: <new @tags, characters, props, wardrobe>
 
 ## Output
 Write only inside `episodes/epNN/`. When done, return a five-line summary: logline, hook, Scene 1 turn, cliffhanger, word count.
+
+## Creative direction
+Read `bible/creative-direction.md` before every draft and write to it: Hollywood sports-drama sophistication, 2026-contemporary dialogue, authentic Compton and Gardena culture, and at least two of romance, ambition, rivalry, humor and struggle per episode. Basketball beats must have a story purpose. Name the purpose and the player's style, and leave the mechanics to `swish-basketball-choreographer`.

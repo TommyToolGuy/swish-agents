@@ -36,3 +36,12 @@ Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue onl
 10. **No conversation runs across the scene cut.** Scene 2 is its own moment.
 11. **Camera language that has worked:** extreme close-up, slow push-in, tracking shot walking backward, handheld running, wide shot of a character alone, intercut, slow motion on the shot release, freeze on a face.
 12. **Basketball action:** describe it as specific moves (crossover, step-back three, no-look pass, and-one finish through contact, fadeaway), never "plays basketball". Give a montage beat 15 seconds or more.
+
+## Premium cinematography and basketball (from `bible/creative-direction.md`)
+
+13. **Every beat names a camera idea:** a low-angle tracking shot, a slow controlled push-in, an intimate close-up with shallow depth of field, handheld street-level (Rowley Park), or a steady crane. Add the motivated light ("single floodlight from above", "arena LEDs with haze", "golden hour backlight").
+14. **Compose for vertical:** use the height of the frame (the shooter below, the rim above; the full arc of the ball), put foreground elements in front for depth (fence, net, shoulder), and fill the frame with faces in close-ups.
+15. **Choreograph possessions mechanically.** Spell out the steps of each move: "@Nia24 sizes up the defender with two low between-the-legs dribbles, hesitates at the elbow, crosses hard to her left, plants on her inside foot and rises into a pull-up jumper with a high release and a held follow-through; the defender closes out late with a hand up." Include the defender's believable reaction.
+16. **One possession per beat,** 6–10 seconds, continuous. Let it play without cuts. Mark slow motion on one moment only (the release, the swish or the look).
+17. **No real-person, film or brand names in prompts.** Translate the references into moves, camera and light.
+18. **Use the basketball choreographer's notes** in `episodes/epNN/choreography.md` word for word when they exist.

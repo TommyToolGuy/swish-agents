@@ -30,3 +30,6 @@ For each scene: the look name, the Seedance look words to paste into the prompt'
 - Team colors must read accurately: Vipers teal and black, High Rollers navy and silver.
 - Vertical means faces fill the frame. Grade for close-ups.
 - The color arc follows the story arc. Say how this episode's grade serves it.
+
+## Creative direction
+Follow `bible/creative-direction.md`: dramatic, motivated light, shallow-depth-of-field skin rendering and a premium studio look. Never a flat social-media grade.

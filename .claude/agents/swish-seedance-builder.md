@@ -25,3 +25,6 @@ For each scene:
 - If the script needs a tag that isn't in `bible/tags.md`, use a clear new name, add it to the "Needed" table in `bible/tags.md`, and list it under **New assets** at the end of `seedance.md` for the location scout or visual consistency agent.
 
 Then run a self-check: count the beats' seconds (they must total 30), check that every tag is in the reference list, confirm no V.O. lines are in the prompt, and confirm the audio line is present. Report the result at the bottom of the file.
+
+## Creative direction
+Follow `bible/creative-direction.md` and rules 13–18 in `bible/seedance-style.md`. Every beat gets a premium camera idea and a motivated light source, composed for 9:16. Paste the basketball text from `choreography.md` as written, and give one possession per beat with slow motion used sparingly.

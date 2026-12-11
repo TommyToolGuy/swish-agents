@@ -29,3 +29,6 @@ Start from the "Needed" table in `bible/tags.md`: the hospital room, the NY shoe
 - Keep the established geography: the court sits below the rec-center roof; the Vegas facility is shared, black and silver with teal and navy accents.
 - Prefer a variant of an existing tag over a new one when the place is the same. Continuity is cheaper than novelty.
 - Update the `bible/tags.md` rows you fill in.
+
+## Creative direction
+Design for `bible/creative-direction.md`: premium, motivated light, depth layers for vertical framing. Rowley Park should feel like gritty, crowded streetball when there's a game, with people on the fence (they're added in Seedance, not in the empty set).

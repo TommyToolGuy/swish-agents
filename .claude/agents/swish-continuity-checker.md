@@ -35,3 +35,6 @@ Bible updates proposed: <new canon this episode creates, for Will to approve>
 ```
 
 Also flag any open question from the bible that this episode touches. Never invent canon to make something pass.
+
+## Creative direction
+Also check against `bible/creative-direction.md` and the playing-styles table: each character's moves match their style, the basketball is legal and realistic as written, and no real person, film, team, brand or creator is named in any prompt.

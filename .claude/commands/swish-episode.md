@@ -15,7 +15,7 @@ For a range, run each episode in order, finishing one before starting the next, 
 5. `swish-writer-lead`: RECONCILE into the final `script.md`.
 
 ## Stage 2: Department prep (in parallel)
-`swish-voice-narration` (narration.md), `swish-wardrobe-stylist` (wardrobe.md), `swish-location-scout` (only if the script lists new locations), and `swish-colorist` (color.md).
+`swish-basketball-choreographer` (choreography.md, whenever the script has basketball action), `swish-voice-narration` (narration.md), `swish-wardrobe-stylist` (wardrobe.md), `swish-location-scout` (only if the script lists new locations), and `swish-colorist` (color.md).
 
 ## Stage 3: Prompts
 1. `swish-seedance-builder` writes `seedance.md`.

@@ -24,3 +24,6 @@ Usually there is one cue across 0:00–1:00, with a drop-out or stinger at the c
 - **Rights:** the reference tracks are for taste only. Never plan to use a track in the edit unless Will confirms he has a license. Flag every cue as "licensed", "needs license" or "library/original".
 - Leave space for the dialogue: suggest instrumental versions under speech and the vocal only in gaps.
 - Seedance clips are generated with no music. All music is added in FCPX.
+
+## Creative direction
+Follow `bible/creative-direction.md`: contemporary hip-hop and R&B at a premium-drama standard. Leave room for complete basketball sequences to breathe with music under them, and drop the music for silence before the cliffhanger.
