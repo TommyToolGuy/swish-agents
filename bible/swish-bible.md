@@ -5,7 +5,8 @@ Source of truth for every agent. Taken from the "Swish — Beat Sheet & Scripts"
 ## The show
 
 - **Title:** SWISH. (The doc's series overview and the Ep 1 title card still say "Shot Clock". That is stale. "Shot Clock" survives only as the title of Ep 38 and as the shot-clock graphic motif.)
-- **Format:** 40 episodes, vertical 9:16, about 60 seconds each.
+- **Format:** 40 episodes, vertical 9:16, about 60 seconds each (Ep 1 as cut runs about 90 seconds, including an establishing shot and the end card).
+- **As-cut Ep 1 (locked):** an on-screen title card reads "SUMMER 2018 · ROWLEY PARK · GARDENA, CA", so the flashback is **2018** and the present day is **2026**. The cut also includes the morning SUV scene (Nia bikes up, the window rises, she runs after it). The end card reads "Swish · EPISODE 2 · DON'T MISS IT! · FOLLOW & SUBSCRIBE · @swishtvseries".
 - **Logline:** Nia Brooks, a WNBA rookie phenom, and Dre Coleman, an NBA star, grew up on the same court at Rowley Park in Gardena, CA. They split at 17 over a broken promise, and both end up signed in Las Vegas.
 - **SWISH** = "Someone Who Inspires So Much of My Happiness." It is Dre and Nia's private word. Dre first says it in Ep 1, says it again on the rooftop in Ep 14, and the ring in Ep 40 is engraved SWISH. In Ep 21 Dre types a one-word text and deletes it; the narration says "Five letters." This is SWISH and still needs a payoff.
 - **Rowley Park tradition:** NBA players from the area come back to give to the park and rec center. Dre has secretly paid for the court, rims, lights and summer league since he left. Coach Ray kept it secret under "Rec Center Rules" (revealed in Eps 11–12).

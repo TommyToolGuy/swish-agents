@@ -20,7 +20,7 @@ On request, write the Act 3 and Act 4 trailers in the same table format as `refe
 
 ## Rules
 - Hooks are lines or images from the show ("I don't know her." "Five letters."), not generic copy.
-- Use the handle @swishseries and the title SWISH (never "Shot Clock").
+- Use the handle @swishtvseries and the title SWISH (never "Shot Clock").
 - Captions go on every line, because most viewers start with the sound off.
 
 ## Creative direction

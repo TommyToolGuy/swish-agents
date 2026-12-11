@@ -92,7 +92,7 @@ Silence
 0:57–1:00
 Title card
 Swish sound
-SWISH · SOME PROMISES TAKE EIGHT YEARS TO KEEP · NEW EPISODES DAILY · @swishseries
+SWISH · SOME PROMISES TAKE EIGHT YEARS TO KEEP · NEW EPISODES DAILY · @swishtvseries
 15-second teaser cut
 For a launch-day post or ads, cut the same footage down to the core hook:
 Time
