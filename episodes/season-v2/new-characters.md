@@ -1,12 +1,12 @@
 # Swish, season revision v2: new characters, the Got Next league, and Manila
 
-Status: FINAL, awaiting Will's approval. Change history is in `writer-b-notes.md` and the reconcile log in `writer-a-notes.md`; Will's open decisions are in `DECISIONS-FOR-WILL.md`. Every character here is original. None of them is modeled on, named after or meant to imitate a real person, and none of their catchphrases belongs to a real broadcaster. **Rule for every prompt:** describe looks, moves and wardrobe physically, and never name a real person, team, league, network, brand or arena.
+Status: APPROVED by Will (Dec 2026). Ren's surname is Whitcomb; the NBA team is the New York Skyline. Change history is in `writer-b-notes.md` and the reconcile log in `writer-a-notes.md`; Will's open decisions are in `DECISIONS-FOR-WILL.md`. Every character here is original. None of them is modeled on, named after or meant to imitate a real person, and none of their catchphrases belongs to a real broadcaster. **Rule for every prompt:** describe looks, moves and wardrobe physically, and never name a real person, team, league, network, brand or arena.
 
 GPT Image sheets use the house style line from `reference/character-sheets.md`:
 `Character reference sheet, photorealistic cinematic style, soft even studio lighting, plain light gray background, 16:9 landscape layout, consistent face and body across every panel, no text, no labels, no logos.`
 
 Contents
-1. The Courtline booth: Walt Fennimore and Ren Whitlock
+1. The Courtline booth: Walt Fennimore and Ren Whitcomb
 2. Tala Macaraeg (and Lola Ising)
 3. Supporting cast: Julian Castell, Coach Gil Serrano, Book Tillman, Zay Holloway, Smoke Pryor, Boyet Santiago
 4. The Got Next league bible
@@ -57,9 +57,9 @@ Contents
 
 > Writers: Walt **never** says "baby". It's the easiest way to slide into imitating a real broadcaster. His warmth comes from Martha, cooking, church cadence and coaching, not from a borrowed tic. Also never: acronyms or letter-spelled nicknames for players, rookie nicknames, "Are you serious?", "Onions", "Bang", "with no regard for human life", "Rise and fire". Each belongs to a real voice. If a Walt line could be printed on a real announcer's T-shirt, cut it.
 
-### Ren Whitlock (Renata "Ren" Whitlock)
+### Ren Whitcomb (Renata "Ren" Whitcomb)
 
-> **Name change, second time:** round 1 renamed Writer A's "Lorraine" to "Renée", but "Renee" plus "former WNBA player, two titles, now a broadcaster" reads as a nod to a real retired guard turned broadcaster and executive. She's now **Renata** (Ren to everyone; nobody has called her Renata since her mother). Her bio was rebuilt so that no part of it matches that player or any other: **no championships** (three Finals, lost all three), **no Olympic medal count**, **no front-office job**, a 6'2" wing (not a guard), from Gary, Indiana, in the league from its first summer (1997–2008), no Hall of Fame class year, and no "first woman to…" milestone. *Clearance: run "Renata Whitlock" plus "WNBA", "broadcaster" and "Hall of Fame" through the usual real-person search before the sheet is generated. Fallback first names: Irene, or Wren (still "Ren"). **The surname also needs a decision:** a very well-known real sports commentator is named Whitlock, and a sports-TV analyst with that surname invites the association. Low-cost alternatives that keep "Ren W.": Whitcomb or Wexford (or a non-W name such as Ashby). Decide before the @Ren sheet or any lower-third graphic (see `DECISIONS-FOR-WILL.md`).*
+> **Name (final, approved by Will):** Renata "Ren" **Whitcomb**. Earlier drafts used "Lorraine", "Renée" and the surname "Whitcomb"; each was dropped because it echoed a real person. Her bio is built so that no part matches a real player: **no championships** (three Finals, lost all three), **no Olympic medal count**, **no front-office job**, a 6'2" wing from Gary, Indiana, in the league from its first summer (1997–2008), no Hall of Fame class year, and no "first woman to…" milestone.
 
 | | |
 | --- | --- |
@@ -299,7 +299,7 @@ Character reference sheet, photorealistic cinematic style, soft even studio ligh
 
 **@Ren**
 ```
-Character reference sheet, photorealistic cinematic style, soft even studio lighting, plain light gray background, 16:9 landscape layout, consistent face and body across every panel, no text, no labels, no logos. Subject: Ren Whitlock, 51-year-old Black woman, retired Hall of Fame basketball player turned television analyst, 6'2", long-limbed with an athlete's upright posture, deep brown skin, close-cropped silver natural hair, gold hoop earrings, slim reading glasses held in one hand. Top row: full-body front view, three-quarter view, side profile, back view, wearing a tailored emerald pantsuit with a silk shell, no pattern. Bottom row: four close-up headshots showing a skeptical raised eyebrow, a small approving smile, a decisive mid-sentence look, a dry one-syllable laugh. Right panel: two extra outfits, a tailored oxblood suit for a studio set, and a black bomber jacket with a broadcast headset for an outdoor night court.
+Character reference sheet, photorealistic cinematic style, soft even studio lighting, plain light gray background, 16:9 landscape layout, consistent face and body across every panel, no text, no labels, no logos. Subject: Ren Whitcomb, 51-year-old Black woman, retired Hall of Fame basketball player turned television analyst, 6'2", long-limbed with an athlete's upright posture, deep brown skin, close-cropped silver natural hair, gold hoop earrings, slim reading glasses held in one hand. Top row: full-body front view, three-quarter view, side profile, back view, wearing a tailored emerald pantsuit with a silk shell, no pattern. Bottom row: four close-up headshots showing a skeptical raised eyebrow, a small approving smile, a decisive mid-sentence look, a dry one-syllable laugh. Right panel: two extra outfits, a tailored oxblood suit for a studio set, and a black bomber jacket with a broadcast headset for an outdoor night court.
 ```
 
 **@Tala**

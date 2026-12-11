@@ -1,3 +1,5 @@
+> **Will's answers (Dec 2026):** Ren's surname is **Whitcomb**. The NBA team is the **New York Skyline**. Backstories approved. Filipino content reviewed. The 17 bible updates approved and applied to `bible/`. Still open: clearance searches for First Pew, High Desert, the New York Skyline, the Makati Comets, the Malabon Mariners and Tala's résumé; the Ep 2 word count and the Ep 10/18 mixes.
+
 # Swish season revision v2: decisions for Will
 
 The beat sheet, character file and calendar in this folder are final drafts. The story analyst passed them (8.25 average, no episode below 7.67), and the continuity checker's one blocking issue (Ep 23) is fixed. Nothing becomes canon until you approve it. Below is everything only you can decide, with our recommendation for each. Items 1–6 block generation of specific assets, so they come first.

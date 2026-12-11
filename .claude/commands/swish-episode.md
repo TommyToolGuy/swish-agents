@@ -8,7 +8,7 @@ Build the Swish episode package for: **$ARGUMENTS**
 For a range, run each episode in order, finishing one before starting the next, because each episode reads the one before it. Work in `episodes/epNN/` (zero-padded, for example `ep23`). Call the subagents by name with the Agent tool, give each the episode number and folder, and wait for each stage that a later stage depends on.
 
 ## Stage 1: Writers' loop (at most 3 rounds)
-1. `swish-writer-lead`: DRAFT `script.md` from the beat-sheet row.
+1. `swish-writer-lead`: DRAFT `script.md` from the episode's row in `bible/beat-sheet.md`.
 2. `swish-writer-closer`: revise `script.md` and write `writer-b-notes.md`.
 3. In parallel: `swish-story-analyst` writes `analyst.md`, and `swish-continuity-checker` writes `continuity.md`.
 4. If the analyst verdict is **PASS** and continuity has **no BLOCKING** issues, go to step 5. Otherwise send the notes back to `swish-writer-closer` (round 2), then re-review. Stop after round 3 even if it hasn't passed, and flag it.

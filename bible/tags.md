@@ -46,19 +46,59 @@ Every `@Tag` used in a Seedance prompt must be listed here, either as **built** 
 | @AirportCurb | 22 | Departures curb at dawn |
 | @AirportGate | 22 | Gate and jet bridge at dawn |
 
-## Needed for Eps 23–40 (proposed; the location scout and visual agents fill these in)
+## Needed for the approved season (Eps 2 and 23–40)
 
-| Tag | Episodes | Status |
+Approved by Will with the season revision. Full prompts and briefs are in `bible/characters-season-v2.md` §6; the location scout and visual consistency agents write the final prompts to `reference/new-assets/`.
+
+**Sheet fix:** @Victor's sheet says "expensive watch". Regenerate or edit the panel to a **heavy gold watch with a charcoal cuff** before Ep 2 is generated (his hand is the only part of him in Ep 2).
+
+### Existing "needed" rows, updated
+
+| Tag | Episodes | Status and notes |
 | --- | --- | --- |
-| @HospitalRoom | 23, 36 | needed |
-| @ShoeLaunchNY | 24 | needed (core location in the bible) |
-| @NYHotelSuite | 23, 25, 27 | needed |
-| @BrandExec | 24–25 | needed (new character sheet) |
-| @HRCoach | 26 | needed (new character sheet) |
-| @HighRollersBench | 26–27 | needed, or reuse @Arena with a navy-and-silver note |
-| @RowleyParkDawn | 28–29, 35 | needed (a daylight/dawn variant of @RowleyPark) |
-| @RecCenterWall | 29, 35, 40 | needed (the NBA alumni photo wall) |
+| @HospitalRoom | 23 | needed |
+| @ShoeLaunchNY | 24, 25 | needed, plus a service-corridor variant (Ep 25 Sc 1) and the emptying launch floor (Ep 25 Sc 2) |
+| @NYHotelSuite | — | not used in the approved season (kept, never renamed) |
+| @BrandExec | 24, 25 (29 voice only) | needed. This is Julian Castell; don't create @Julian |
+| @HRCoach | 25 (voice only), 26, 27, 34 | needed. This is Gil Serrano |
+| @HighRollersBench | 26 | needed, or an @Arena navy-and-silver dressing |
+| @RowleyParkDawn | 30 | needed. Pre-dawn full dark with one floodlight, blue hour at the end |
+| @RecCenterWall | 40 | needed. Add a frame of a young Coach Ray at the end of the row |
 | @TeamBus | 32 | needed |
-| @Nia25 / @Dre26 | 30+ | decide (Season Two time jump; see the open questions in the bible) |
-| @FinalsArena | 36–39 | needed, or a Finals dressing of @Arena |
-| @RayBrooksCourt | 40 | needed (the renovated court named after Coach Ray) |
+| @Nia25 / @Dre26 | — | not needed. Keep @Nia24/@Dre25; tags are image references, not ages |
+| @FinalsArena | 36–39 | needed, plus a forest-green Seattle dressing for Ep 36 Sc 2 |
+| @RayBrooksCourt | 40 | needed. Same rims as Ep 11, freshly painted surface, RAY BROOKS COURT painted large, the Got Next chain net on the rim |
+
+### New tags
+
+| Tag | Type | Episodes | Notes |
+| --- | --- | --- | --- |
+| @Walt | character | 26, 39 on camera (voice in 10, 18, 24, 27, 31–38) | needed |
+| @Ren | character | 26, 39 on camera (hands-only inserts in 27 and 34; voice elsewhere) | needed. Renata "Ren" Whitcomb |
+| @Tala | character | 28, 29, 34, 39 (35 audio only) | needed |
+| @LolaIsing | character | 29 | needed |
+| @Book | character | 31–34 | needed |
+| @Zay | character | 31, 34 (40 optional) | needed |
+| @Smoke | character | 34 (31 voice only) | needed. First Pew white and gold, #1 |
+| @Nia24Manila | wardrobe | 27 Sc 2, 28 | needed. Makati Comets white #3 with orange trim |
+| @Dre25NYHoodie | wardrobe | 24, 25 | needed, or a wardrobe note on @Dre25. His own brand's navy hoodie, unbranded mark |
+| @Dre25GotNext | wardrobe | 31–34 | needed. Late Fees mustard and black #17, plain black unbranded shoes |
+| @Dre25Courtside | wardrobe | 37 | needed. Nia's teal #3 over a black tee, her signature shoe, no logos |
+| @SUVBackSeat2018 | location | 2 | needed. Morning, tinted windows, matched to the locked Ep 1 frames |
+| @PlaneCabin | location | 23 | needed |
+| @NYCarService | location | 24 Sc 1 | needed. Generic black car-service rear seat, no taxi livery or signage |
+| @HRCoachOffice | location | 26 Sc 1 | needed, or a @PracticeFacility dressing |
+| @CourtlineBooth | location | 26, 39 | needed. Arena booth at the scorer's table |
+| @ManilaLockerRoom | location | 27 Sc 2 | needed. White and orange |
+| @ManilaTunnel | location | 28 Sc 1 | needed, or an @ArenaTunnel dressing |
+| @ManilaArena | location | 28 Sc 2 | needed. Shoot tight and low; crowd as bokeh |
+| @BarangayCourt | location | 29 | needed, plus a brownout variant |
+| @SariSari | location | 29 | needed. No brands |
+| @GotNextUnderpass | location | 31 Sc 2 | needed |
+| @GotNextContainer | location | 32 Sc 1, 33 | needed |
+| @CourtlineScaffold | location | 31–34 | needed (background only) |
+| @GotNextTopDeck | location | 34 | needed. Garage roof, wind sock, the Strip on the horizon |
+| @LAHotelRoom | location | 35 Sc 1 | needed. LA basin lights, no Strip |
+| @ArenaServiceCorridor | location | 37 Sc 1 | optional, or an @ArenaTunnel dressing |
+
+No tag needed: the Vipers coach (hands and voice only), Boyet (voice), phone UIs (FCPX), Martha's photo and Ren's notebook (props), the ring engraving (FCPX or a GPT Image macro), the young-Ray photo (a GPT Image prop).

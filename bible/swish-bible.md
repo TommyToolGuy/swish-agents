@@ -8,8 +8,8 @@ Source of truth for every agent. Taken from the "Swish — Beat Sheet & Scripts"
 - **Format:** 40 episodes, vertical 9:16, about 60 seconds each (Ep 1 as cut runs about 90 seconds, including an establishing shot and the end card).
 - **As-cut Ep 1 (locked):** an on-screen title card reads "SUMMER 2018 · ROWLEY PARK · GARDENA, CA", so the flashback is **2018** and the present day is **2026**. The cut also includes the morning SUV scene (Nia bikes up, the window rises, she runs after it). The end card reads "Swish · EPISODE 2 · DON'T MISS IT! · FOLLOW & SUBSCRIBE · @swishtvseries".
 - **Logline:** Nia Brooks, a WNBA rookie phenom, and Dre Coleman, an NBA star, grew up on the same court at Rowley Park in Gardena, CA. They split at 17 over a broken promise, and both end up signed in Las Vegas.
-- **SWISH** = "Someone Who Inspires So Much of My Happiness." It is Dre and Nia's private word. Dre first says it in Ep 1, says it again on the rooftop in Ep 14, and the ring in Ep 40 is engraved SWISH. In Ep 21 Dre types a one-word text and deletes it; the narration says "Five letters." This is SWISH and still needs a payoff.
-- **Rowley Park tradition:** NBA players from the area come back to give to the park and rec center. Dre has secretly paid for the court, rims, lights and summer league since he left. Coach Ray kept it secret under "Rec Center Rules" (revealed in Eps 11–12).
+- **SWISH** = "Someone Who Inspires So Much of My Happiness." It is Dre and Nia's private word. Dre first says it in Ep 1, says it again on the rooftop in Ep 14, and the ring in Ep 40 is engraved SWISH. In Ep 21 Dre types a one-word text and deletes it ("Five letters."). He finally sends SWISH in Ep 33, but it never shows as delivered because Nia has blocked him; the engraved ring delivers it in Ep 40. Ep 31's "Swish" keeps the word alive in between.
+- **Rowley Park tradition:** NBA players from the area come back to give to the park and rec center. Dre has secretly paid for the court, rims, lights and summer league since he left: one condition of the shoe deal he signed on Aug 11, 2018 sends money to Rowley every year from fall 2018, routed through Coach Ray. From 2020–21 he pays it personally from his salary. Coach Ray kept it secret under "Rec Center Rules" (revealed in Eps 11–12).
 
 ## Pipeline
 
@@ -24,10 +24,10 @@ Source of truth for every agent. Taken from the "Swish — Beat Sheet & Scripts"
 
 | Character | Age | From | Role | Voice direction (ElevenLabs) |
 | --- | --- | --- | --- | --- |
-| Nia Brooks | 24 (17 in flashbacks) | Compton, CA | Vipers point guard, #2 overall pick, jersey **#3** (teal and black) | Warm, quick, sharp-tongued; gets quiet when hurt |
-| Andre "Dre" Coleman | 25 (17 in flashbacks) | Gardena, CA | High Rollers shooting guard, max contract, jersey **#7** (navy and silver). Teammates call him "Seven". | Smooth, low, confident; cracks when honest |
-| Tasha Reyes | 25 | — | Nia's Vipers teammate and best friend, forward, **#21**. Has a key to Nia's apartment. | Loud, fast, funny |
-| Victor Hale | 50s | — | Dre's agent | Clipped, polished, cold |
+| Nia Brooks | 24 (17 in flashbacks); born Aug 2, 2001 | Compton, CA | Vipers point guard, #2 overall pick, jersey **#3** (teal and black) | Warm, quick, sharp-tongued; gets quiet when hurt |
+| Andre "Dre" Coleman | 25 (17 in flashbacks); born Sept 14, 2000 | Gardena, CA | High Rollers shooting guard, max contract, jersey **#7** (navy and silver). Teammates call him "Seven". | Smooth, low, confident; cracks when honest |
+| Tasha Reyes | 25; born March 2001 | — | Nia's Vipers teammate and best friend, forward, **#21**. Has a key to Nia's apartment. | Loud, fast, funny |
+| Victor Hale | 50s | — | In 2018, the shoe company's grassroots fixer (his is the hand with the heavy gold watch that takes Dre's phone in Ep 2). Dre's agent from Dre's first pro contract in 2019 until Dre fires him in Ep 33. | Clipped, polished, cold |
 | Coach Ray Brooks | 60s | Compton, CA | Nia's father; has coached at Rowley Park for 30 years. Has a whistle and says "my baby". | Gravelly, slow, few words |
 | Simone Hart | 26 | — | Influencer, Dre's "PR girlfriend", 11 million followers | Bright on camera, flat off it |
 
@@ -38,33 +38,76 @@ How the characters talk (taken from the episodes as filmed):
 - **Victor:** commands in short sentences, transactional ("Fix it. Today." "Smile. Shrug. Move on." "Then the shoe goes to somebody who says yes.").
 - **Coach Ray:** aphorisms with Compton grammar ("City ain't paid for nothing here in years." "Your game just shows up.").
 
-## Playing styles (draft for Will to approve)
+## Playing styles (approved)
 
 Every character plays like who they are. The choreographer, writers and Seedance builder keep these consistent all season. Moves are described physically, never by naming real players.
 
 | Player | Style | Signature moves | Basketball personality | Arc |
 | --- | --- | --- | --- | --- |
-| **Nia (PG, #3)** | Floor general with an elite handle; playground creativity on a pro foundation | Low, tight dribble with hesitations and in-and-outs; snaking around screens; no-look and wraparound passes (her rookie assist record); finishes off glass with either hand at odd angles; a pull-up mid-range jumper; the fadeaway that won H-O-R-S-E | Sees everything, says little on the court, and lets the scoreboard talk. Learned to pass "because nobody at Rowley would give her the ball back." She plays angry and brilliant when hurt (Eps 10, 34) | From rookie phenom to MVP talk (Ep 30) to the Finals shot (Ep 38) |
-| **Dre (SG, #7)** | Smooth shot-maker built at Rowley Park; picture-perfect jumper | Catch-and-shoot off screens; a step-back three; a one-dribble pull-up; behind-the-back flourishes when he's showing off (Ep 5) | A showman when he's confident and a ghost when he's hiding. His jumper is his signature ("I knew that jump shot before I saw his face") | Star, then benched (Eps 26–27). He relearns the game from Nia on her dad's court (Ep 29): defense, footwork, the dirty work. He ends as a sixth man who plays for the team (Ep 33) |
+| **Nia (PG, #3)** | Floor general with an elite handle; playground creativity on a pro foundation | Low, tight dribble with hesitations and in-and-outs; snaking around screens; no-look and wraparound passes (her rookie assist record); finishes off glass with either hand at odd angles; a pull-up mid-range jumper; the fadeaway that won H-O-R-S-E | Sees everything, says little on the court, and lets the scoreboard talk. Learned to pass "because nobody at Rowley would give her the ball back." She plays angry and brilliant when hurt (Eps 10, 33). Adds Tala's one-foot floater (off the left foot) and the pickpocket steal in Manila | From rookie phenom to MVP talk (Ep 31), named MVP before Ep 36, to the Finals-winning floater on a bad ankle (Ep 38) |
+| **Dre (SG, #7)** | Smooth shot-maker built at Rowley Park; picture-perfect jumper | Catch-and-shoot off screens; a step-back three; a one-dribble pull-up; behind-the-back flourishes when he's showing off (Ep 5) | A showman when he's confident and a ghost when he's hiding. His jumper is his signature ("I knew that jump shot before I saw his face") | Star, then benched (Eps 26–27). He relearns the game from Nia on her dad's court (Ep 30): defense, footwork, the dirty work. In Got Next (Eps 31–34, #17) he doesn't hunt shots; he guards and passes, and wins the final with the steal Nia learned from Tala. A sixth man who plays for the team from Ep 34 |
 | **Tasha (F, #21)** | Physical, high-motor forward | Bone-crushing screens, offensive rebounds, an and-one through contact, outlet passes to Nia | The loudest voice on the floor; first off the bench to celebrate; Nia's enforcer | Steady. She is Nia's constant |
 | **Coach Ray** | Old-school fundamentals | Footwork drills, form shooting, chair drills, the whistle | Few words, repetition; "Your game just shows up" | His philosophy is the engine of the show and the name on the court in Ep 40 |
+| **Tala (G, #8)** | World-class Filipina guard shaped by flooded barangay courts | The "baha" handle (low and tight, built on slick, silty courts after floods drain); slow-fast changes of pace; the one-foot floater "in case you lose the other one"; the dukot (pickpocket steal); full-court pressure | Joyful, merciless, talks in Taglish while she cooks you | Teaches Nia the floater and the steal (Ep 28); the moves travel to Dre (Ep 30) and win two championships (Eps 34, 38) |
+| **Book, Smoke, Zay (Got Next)** | Book: old-head post craft. Smoke: flashy LA scorer who calls his shots. Zay: fearless kid guard | — | — | See `bible/characters-season-v2.md` |
 | **Nia (17) and Dre (17)** | Raw Rowley Park streetball | Trick shots, H-O-R-S-E for popsicles, playing on chain nets on cracked asphalt | Pure joy, trash talk, the game as their private language | Their playground style returns whenever they play each other as adults |
 
-Characters still to be cast (they appear in the beat sheet but have no sheet yet): the New York **brand executive** (Ep 24), the **new High Rollers coach** (Ep 26), the TV host for the "Is Dre Coleman finished?" segment (Ep 27, could reuse the Ep 8 host), and High Rollers and Vipers teammates (unnamed).
+## Characters added in the season revision
+
+Full profiles, sample lines and GPT Image sheet prompts are in `bible/characters-season-v2.md`.
+
+| Character | Born / age | Role | Tag | Voice direction (ElevenLabs) |
+| --- | --- | --- | --- | --- |
+| Walt Fennimore | 1958 | Courtline play-by-play; coached 16 years at a historically Black college. Talks to his late wife Martha ("Martha, you seeing this?"). "Walter" is said once (Ep 39) and mentioned once (Ep 36). | @Walt | Warm Southern baritone, preacher's cadence; climbs to a joyful near-squeal on big plays |
+| Renata "Ren" Whitcomb | 1975 | Courtline analyst, Hall of Fame wing from Gary, Indiana (1997–2008, three Finals, no titles). "Respectfully? No." Keeps a notebook. | @Ren | Low, measured alto, flat Midwestern vowels; lowers her voice instead of raising it |
+| Maria Estela "Tala" Macaraeg | spring 1998 (mid-Feb to April) | Elite Filipina guard, #8 for the Malabon Mariners; Nia's rival turned friend | @Tala | Bright, quick Taglish; drops and slows when serious. Filipino voice actor |
+| Lola Ising | — | Tala's grandmother (Ep 29) | @LolaIsing | Tagalog only; soft, teasing, absolute. Elderly Filipina voice |
+| Julian Castell | — | Executive at Nia's shoe brand | @BrandExec | Warm, smooth tenor, light Miami lilt |
+| Coach Gil Serrano | — | New High Rollers head coach; benches Dre | @HRCoach | Quiet, gravelly, faint Spanish accent; never repeats himself |
+| Booker "Book" Tillman | 41 | Captain of the Late Fees (Got Next) | @Book | Deep, amused bass, Texas vowels |
+| Isaiah "Zay" Holloway | 11 | Rowley Park kid on Dre's Got Next crew | @Zay | Quick, young, cocky; cracks when nervous |
+| Rondell "Smoke" Pryor | — | Got Next rival, First Pew #1 | @Smoke | Loud, nasal LA fast-talk |
+| Boyet Santiago | — | Manila play-by-play (voice only) | — | Fast, booming Taglish. Filipino voice actor |
+| Vipers head coach | — | Ep 38 huddle; hands and voice only | — | — |
 
 ## Fictional world
 
 - **Teams:** Las Vegas **Vipers** (WNBA), teal and black. Las Vegas **High Rollers** (NBA), navy and silver. **Seattle Rain**, Nia's team before the trade (forest green).
 - The Vipers and High Rollers share one practice facility.
 - Dre's shoe deal (brand unnamed) is the leverage Victor uses. In Ep 21, Nia signs her own signature shoe with the **rival brand**, and her launch tour starts in New York.
+- **Courtline:** the fictional sports network. *Courtline Tonight* is @TVStudio, and the Ep 8 host is its daytime host. Booth rules: Walt and Ren are off camera except in Eps 26 and 39, and get at most two lines per scene.
+- **Got Next:** the fictional pro 3-on-3 summer league (June–August). Rules, crews and looks are in `bible/characters-season-v2.md` §4, with rules 6, 10 and 12 as amended in round 2: check-ups only after dead balls, steals stay live and must be cleared beyond the arc, and a failed "Call" counts as the last score. Crews include the Late Fees (Dre, #17, mustard and black), First Pew and High Desert. The trophy rim stays with the crew; the captain gives the chain net to a player of his choosing.
+- **Other teams:** the **New York Skyline** (NBA; Victor's 2027 offer). In Manila, the **Makati Comets** (Nia's club as an import, white and orange, #3) and the **Malabon Mariners** (Tala). Tala's court is in the invented **Barangay Ligayang Dagat**, Malabon.
+- **Jerseys:** Dre is #7 with the High Rollers and #17 in Got Next only. Nia is #3 everywhere, including Manila. Tala is #8.
 - **Why Dre left (as filmed, Ep 6):** "My pops owed people. A shoe company offered to clear it all. All I had to do was sign that night. No calls. No distractions." The beat sheet's version, "prep school, contract", is a broader summary of the same event.
 
-## Timeline and knowledge state at the end of Ep 22
+## Timeline and backstory
 
-- Nia and Dre are broken up after the money fight (Ep 17). The Simone PR relationship is public (Eps 18–19). Nia's "doesn't know people" clip went viral (Ep 20). Nia signed with the rival brand, and Dre almost texted SWISH (Ep 21).
-- Ep 22: Dre sits outside the airport and doesn't go in. Nia boards for New York. Coach Ray collapses at Rowley Park, and a child calls Nia on the jet bridge.
-- Tasha knows about the relationship (Ep 15). Coach Ray knows Dre funds Rowley Park. Victor engineered Simone, and Nia does **not** know that Victor set it up (she only saw the post).
-- Nia's launch is contractual: she can't skip New York (Ep 23).
+The month-by-month calendar is in `bible/calendar.md`.
+
+- **Dates:** the flashback is Sat Aug 11 to Sun Aug 12, 2018. The present day runs from May 2026 to Mon Oct 18, 2027. "Eight years" is the rounded gap (really 7 years 9 months).
+- **Dre:** class of 2018. Signs the shoe deal on the night of Aug 11, 2018, which clears his father's debt. A prep year back East (2018–19), a pro year overseas (2019–20, never name the league or country), then the first round of the Nov 2020 draft to the High Rollers. **Never went to college.** Max extension through 2026–27; signature shoe from 2023–24 (the Ep 16 bonus is its renewal). Benched in Oct 2026, dropped by the shoe brand at the Feb 2027 deadline, a free agent from June 30, 2027 at 6 p.m. ET.
+- **Nia:** class of 2019. A prep year (2019–20), then college 2020–26, including the COVID year and an ACL redshirt in 2022–23 (**right knee**). Drafted #2 by the Seattle Rain in April 2026, traded to the Vipers. Off-season in Manila as an import, Jan–Feb 2027. Season Two is summer 2027.
+- **Coach Ray:** heart attack Fri Sept 25, 2026, then bypass surgery. Home in November, cleared to watch games in Feb 2027, at Finals Game 1 in person.
+- **Injuries:** Nia's right ankle, from Ep 36.
+- **Relationship:** broken up after the money fight (Ep 17). Privately together again from spring 2027. Made public by Dre courtside in Ep 37.
+- **Simone:** the arrangement lasted six weeks (late Aug to early Oct 2026). Her unfollow (Nov 2026 to Jan 2027) is V.O. only. She doesn't appear on screen after Ep 22.
+
+### Knowledge state (key turns)
+
+- **End of Ep 22:** Tasha knows about the relationship (Ep 15). Coach Ray knows Dre funds Rowley Park. Nia does **not** know Victor engineered Simone.
+- **Ep 23:** Nia did **not** know Dre was at the airport (Ep 22 V.O.). She calls him; he's already driving.
+- **Ep 33:** Victor leaked the push notification.
+- **Ep 35:** Nia learns Victor built the Simone arrangement, and Dre owns his "yes" ("Six weeks. Vic's idea." / "My yes.").
+- **Ep 40:** Coach Ray knew about the court renovation.
+
+### Props canon
+
+- Dre's condo key: given to Nia in summer 2026; it comes off her keyring once (Ep 25), she holds it in Ep 29, and it's used in Ep 30.
+- The Got Next chain net: won in Ep 34, hung on Rowley's rim in Ep 35, there for the proposal in Ep 40.
+- Rowley's rims: new in Ep 11 and **never replaced again**. Ep 35's tarp covers paint and resurfacing materials.
+- Ren's notebook (Eps 26, 27, 34, where she crosses out UNPROVEN), Martha's photo (Ep 26), the Cobbler Bet (Eps 27, 34, 36).
+- Dre's plain black, unbranded shoes after the brand drops him (Eps 27, 31–34).
 
 ## Format rules (every episode)
 
@@ -82,72 +125,14 @@ Rowley Park and its rec center in Gardena (outdoor court, chain nets, a wall of 
 
 ## Beat sheet: Episodes 1–40
 
-Each row is one 60-second episode.
+The approved beat sheet (season revision, approved by Will) is **`bible/beat-sheet.md`**. It's the source for every episode script. Its header holds the house rules for the booth, set pieces and scene splits. Eps 1 and 3–22 are as filmed or already scripted; Ep 2 gets a new Scene 1 (the reverse angle from the SUV's back seat); Eps 10 and 18 add booth audio only. Rows tagged [CHANGED] and [NEW] replace the original Act 3–4 plan.
 
-### Act 1: Tip-Off (Eps 1–10). Scripts and prompts done.
-
-| Ep | Title | What happens | Cliffhanger |
-| --- | --- | --- | --- |
-| 1 | The Promise | Flashback, age 17: Dre and Nia on the Rowley Park rec-center roof. He swears they'll go to the same college and tells her what "swish" means. | Dre asks her to meet him at his house in the morning. |
-| 2 | Gone | Morning at Dre's house: a black SUV pulls him away as Nia arrives. That night at Rowley Park, Coach Ray finds her shooting alone. | "Your game just shows up." Her shot drops through the chain net. |
-| 3 | Same City | Present day: Nia, 24, gets traded to Vegas. Tasha shows her the facility the Vipers share with the High Rollers. | A jersey on a bench: COLEMAN 7. |
-| 4 | Midnight Gym | Nia can't sleep and goes to shoot. Someone is already there. Dre turns around. | Dre: "Nia?" She walks out. |
-| 5 | H-O-R-S-E | Dre follows her to the parking lot. She challenges him: if she wins, he tells her why he left. | She hits the last shot. "Talk." |
-| 6 | The Reason | Dre starts to explain (his family's money, the contract he signed). He stops short. | They're inches apart. A phone flash goes off. |
-| 7 | Viral | Morning: the photo is everywhere. Tasha reads the comments out loud. | Victor calls Dre: "Fix it. Today." |
-| 8 | Damage Control | Victor coaches Dre for a live interview. | The reporter asks Dre: "Who's the woman in the photo?" |
-| 9 | "I Don't Know Her" | Dre says it on air. Nia watches on a phone in the locker room. | Nia's first pro game is tonight. |
-| 10 | Debut | Nia drops 31 points in her debut. Dre watches from the tunnel in a hoodie. | She walks past him: "I don't know you." |
-
-### Act 2: Rookie Year (Eps 11–22). Scripts and prompts done.
-
-| Ep | Title | What happens | Cliffhanger |
-| --- | --- | --- | --- |
-| 11 | Apology Tour | Dre leaves coffee, then flowers, then a ball with SWISH written on it. Nia trashes all of it. | Coach Ray: Dre has been secretly funding Rowley Park for years. |
-| 12 | The Donor | Nia confronts Dre at his condo. He admits it. | "I couldn't come back. So I kept it open for you." |
-| 13 | Truce | They drive to the desert at night and talk about the last eight years. | Nia: "Meet me where you left me." |
-| 14 | Where You Left Me | Sunset on the Rowley Park rooftop. He makes the promise again as a grown man. | "Swish." They kiss where it all broke. |
-| 15 | Secret | Montage of a hidden relationship: back doors, hats, separate cars. | Tasha catches them. "Oh, absolutely not." |
-| 16 | Paychecks | Nia sees Dre's bonus. It's bigger than her whole salary. | Dre: "Let me help you." |
-| 17 | Charity | First big fight. She doesn't want his money; she wants the league to pay her. | Nia leaves. Dre punches a locker. |
-| 18 | Record Night | Nia breaks the rookie assist record. | Simone posts staged photos with Dre that night. |
-| 19 | PR Girlfriend | Victor set up Simone. Dre goes along to protect a shoe deal. | Nia sees the post during her post-game interview. |
-| 20 | Mic Drop | A reporter asks Nia about Dre and Simone. | "Ask him. He's the one who doesn't know people." |
-| 21 | Rival Shoe | Nia signs a signature shoe with the brand competing against Dre's. | Dre gets the news. He doesn't call. |
-| 22 | Airport | Nia at the gate. Dre is in his car outside and doesn't go in. | Coach Ray collapses at Rowley Park. Nia's phone rings as she boards. |
-
-### Act 3: The Trade (Eps 23–32). Scripts and prompts still needed.
-
-| Ep | Title | What happens | Cliffhanger |
-| --- | --- | --- | --- |
-| 23 | Hospital | Dre gets to Coach Ray first. Nia, contractually stuck at her launch in New York, watches over video call. | Coach Ray tells Dre: "Go get her." |
-| 24 | New York | Dre flies to New York without telling anyone. Nia is the face of her shoe launch and the internet's favorite rivalry. | He shows up at her launch. She's with a brand executive who clearly likes her. |
-| 25 | Too Late | Nia tells Dre she's done waiting for him to choose her. | Dre flies home the same night. |
-| 26 | Benched | A new High Rollers coach takes Dre out of the starting lineup. | Dre watches the opening tip from the bench. The arena barely notices. |
-| 27 | Fallout | His minutes vanish. His shoe sales slide behind Nia's. Simone stops posting. Victor stops calling. | Nia sees an "Is Dre Coleman finished?" TV segment in New York. |
-| 28 | Home | Nia comes back early and finds Dre alone in his condo, not leaving the couch. | "Get up. Rowley Park. 6 a.m." |
-| 29 | The Grind | Nia trains Dre on her dad's court at Rowley Park. Now she's the star and he's the one learning. | Dre: "Is this what it felt like? Being invisible?" |
-| 30 | Season Two | Nia's second season: MVP talk. Dre shows up at every home game, still out of sight. | Victor brings Dre a trade offer to a big-market team. |
-| 31 | The Clause | The contract includes a branding clause: no public relationship for two years. | Dre picks up the pen. |
-| 32 | Push Notification | Nia is on the team bus when her phone lights up: "Coleman traded." | Nia: "He signed it." |
-
-### Act 4: Overtime (Eps 33–40). Scripts and prompts still needed.
-
-| Ep | Title | What happens | Cliffhanger |
-| --- | --- | --- | --- |
-| 33 | Didn't Sign | Flashback to Ep 31: Dre tore up the clause and fired Victor. The trade report was Victor's leak. | Dre takes a smaller deal and a sixth-man role to stay in Vegas, but Nia has blocked his number. |
-| 34 | Playoffs | The Vipers make the playoffs. Nia plays angry and brilliant. | Tasha shows Nia the real contract on Dre's public post. |
-| 35 | The Talk | Nia goes home to Rowley Park. Dre is there fixing the old net. | "Why now?" / "Because I'm done being scared of the cameras." |
-| 36 | Finals Bound | The Vipers make the Finals. Coach Ray is out of the hospital for Game 1. | Nia twists her ankle in Game 3. |
-| 37 | Courtside | Game 5. Dre sits courtside in Nia's jersey in front of every camera. | The broadcast cuts to him. The internet loses it. |
-| 38 | Shot Clock | Tied, final possession, 24 on the clock. Nia sees Dre, then her dad. | She shoots. Cut to black before it lands. |
-| 39 | Champions | It goes in. Confetti. On the podium, Nia thanks Rowley Park and the Compton kids watching and looks at Dre. | Dre: "Meet me where it started." |
-| 40 | Same Court | Night at Rowley Park. Dre has renovated the court and named it after Coach Ray. He keeps the promise from Ep 1 and proposes on the free-throw line. The ring is engraved SWISH. | "Same court. Same team. For good." She says yes. |
+Episode titles: 1 The Promise · 2 Gone · 3 Same City · 4 Midnight Gym · 5 H-O-R-S-E · 6 The Reason · 7 Viral · 8 Damage Control · 9 "I Don't Know Her" · 10 Debut · 11 Apology Tour · 12 The Donor · 13 Truce · 14 Where You Left Me · 15 Secret · 16 Paychecks · 17 Charity · 18 Record Night · 19 PR Girlfriend · 20 Mic Drop · 21 Rival Shoe · 22 Airport · 23 Hospital · 24 New York · 25 Too Late · 26 Benched · 27 Fallout · 28 Import · 29 Brownout · 30 Get Up · 31 Got Next · 32 Push Notification · 33 Didn't Sign · 34 The Chain · 35 The Talk · 36 Finals Bound · 37 Courtside · 38 Shot Clock · 39 Champions · 40 Same Court.
 
 ## Open continuity questions (flag, don't silently fix)
 
-- **Ages:** both were 17 "8 years ago", but Nia is 24 and Dre 25. Either Nia was 16, or it was 7 years, or she is 25. Every episode says "eight years".
-- **Season Two (Ep 30):** does the time jump age anyone or change outfits? Do the tags stay @Nia24 / @Dre25?
-- **Ep 33:** if Dre stays in Vegas on a smaller deal, what happens to his shoe deal? Victor is fired.
-- **Ep 23:** Nia "watches over video call". Who is holding the phone at the hospital?
-- The unsent "five letters" text (Ep 21) has no payoff yet. Candidates: Ep 25, 33 or 35.
+- Name clearances still to run before generating assets: First Pew, High Desert, the New York Skyline, the Makati Comets, the Malabon Mariners and Tala's résumé.
+- Ep 2's live word count (about 31) and the Ep 10 and Ep 18 booth-audio mixes are the mixer's call.
+- Tala's door to 2028 (a possible return) is left open.
+
+Closed by the season revision: the ages (birthdays above), Season Two (tags stay @Nia24/@Dre25), the Ep 33 shoe deal (dropped in Ep 27, offered back in Ep 32, refused), who holds the phone in Ep 23 (Dre), the five-letter text, and the Simone wound.
