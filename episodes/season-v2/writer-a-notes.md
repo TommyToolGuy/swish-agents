@@ -1,10 +1,14 @@
 # Writer A notes: season revision v2 (DRAFT round)
 
+> **SUPERSEDED by round 2 (in part).** This file is Writer A's round 1 reasoning, kept for the record. Where it disagrees with `beat-sheet-v2.md`, `new-characters.md`, `calendar.md` or the Round 2 table in `writer-b-notes.md`, **those files win**. Sections 1, 3 and 5 carry their own banners listing what is stale. Downstream agents: don't take patches or lines from this file without checking the beat sheet.
+
 Files in this folder: `beat-sheet-v2.md` (40 rows, tagged), `new-characters.md` (booth, Tala, supporting cast, Got Next league bible, Manila world notes, sheets), `calendar.md` (ages, the 2018–2026 gap, month by month to Oct 2027). This file covers my decisions, the options I rejected, the exact patches for Eps 2, 8, 10 and 18, the downstream impacts, and open questions for Will.
 
 ---
 
 ## 1. Key decisions
+
+> **SUPERSEDED by round 2 (stale items in this section):** Ep 8 is **not** regenerated (it stays as filmed; Ren never asks the Ep 8 question). Dre is **not** undrafted and doesn't go undrafted at Got Next: he's a 2020 first-rounder and a free agent who goes unclaimed in the Free-Agent Pool. The pickpocket goes to Nia in Ep 28 (she suffers it), not Ep 29. "Bring your left" *echoes* Nia's Ep 1 line; it isn't the first thing she said. Tala learned her handle on silt-slick concrete, not in water. The roof line as filmed is "Same college. Same court." (not "We go together"). Dre never went to college (prep year, then a pro-pathway year, then the 2020 draft), and his Rowley funding starts in 2018, not 2021. Ren is now **Renata** (not Lorraine or Renée). "Eps 3–7 … untouched": Eps 3–9, 11–17 and 19–22 are untouched; Ep 8 is not changed.
 
 ### Structure
 1. **The 40 episodes, the peaks at Eps 10, 22 and 32, the romance spine and the Ep 40 ending are all kept.** Every original Act 3 and Act 4 signature line survives somewhere: "Go get her", "I'm done waiting", the bench at the opening tip, "Is Dre Coleman finished?", "Get up. Rowley Park. 6 a.m.", "Is this what it felt like? Being invisible?", "He signed it", the blocked number, "Why now?", the ankle in Game 3, courtside in her jersey, the cut to black, "Meet me where it started", and the ring.
@@ -70,6 +74,8 @@ Files in this folder: `beat-sheet-v2.md` (40 rows, tagged), `new-characters.md` 
 
 ## 3. Exact patches for Eps 1–22
 
+> **SUPERSEDED by round 2 (stale items in this section):** the Ep 2 Scene 1 patch below has the call ringing **while** Nia is visible running; the locked Ep 1 cut shows her sprinting empty-handed, so the call now starts only after the SUV turns the corner (see the Ep 2 row in `beat-sheet-v2.md`). Ep 2's payoff line is now "Last time you took my phone, I was seventeen.", not "You took my phone in that car, Vic. Not twice." The Ep 8 regeneration is **not** recommended (as filmed; option for Will only if unreleased). Ep 18 is "ship it to Compton!", not "mail it to Mama!". The optional Ep 20 audio is dropped.
+
 ### Ep 1: no footage change
 Update the bible's beat-sheet row to match the locked cut (see `beat-sheet-v2.md`). **Check with the narration agent:** the old Ep 2 Scene 1 V.O. ("I got up early. Did my braids twice…", "He saw me. I know he saw me.", "He never rolled that window back down.") presumably now plays in Ep 1. Confirm which of those lines made the locked cut so Ep 2 doesn't repeat them.
 
@@ -115,6 +121,8 @@ Same set (@TVStudio), same lines, two hosts. References: @Dre25, @Walt, @Ren, @T
 ---
 
 ## 5. Open questions for Will
+
+> **SUPERSEDED by round 2 (stale items in this section):** Q1 (Ep 8) is answered: as filmed. Q5: SWISH's undelivered state is a generic UI with no delivery receipt, not a named phone maker's "blue bubble" (also, messages sent while blocked are never delivered later). Q7: the New York team is now named (the **New York Concrete**, fictional), because "COLEMAN TO NEW YORK" implies a real franchise. Q10: Ep 40 stays private; Ray's knowledge is shown through his frame on the alumni wall. Q12: Dre wears #17 in Got Next only and #7 with the High Rollers.
 1. **Ep 8 regeneration:** OK to regenerate Scene 2 with Walt and Ren (same lines)? Or use the fallback, with the booth debuting by voice in Ep 10?
 2. **Ep 2 Scene 1:** OK to show the man's hand and watch, so the audience can later realize it was Victor? Or should the man stay anonymous for good?
 3. **Ages and backstory:** approve the birthdays (Nia Aug 2, 2001; Dre Sept 14, 2000), Dre a year ahead in school, and Nia's college path (the COVID year plus an ACL redshirt, drafted #2 in April 2026)?
