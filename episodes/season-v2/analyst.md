@@ -214,3 +214,113 @@ Seedance target: two 30-second clips, 2–3 on-screen speakers, concrete actions
 6. **Ep 37 / 38:** both rows need explicit Scene 1 / Scene 2 splits.
 7. **@Victor sheet:** "expensive watch" needs to become "heavy gold watch" before Ep 2 Scene 1 is generated.
 8. **Narration:** Writer A's question stands. Confirm which Ep 2 Scene 1 V.O. lines (braids, "He saw me", "never rolled that window back down") now live in the locked Ep 1, so the new Ep 2 Scene 1 doesn't repeat them.
+
+---
+---
+
+# Round 2: re-review of the revised season (Ep 2 and Eps 23–40)
+
+Reviewed: the round 2 `beat-sheet-v2.md` (rows marked **(R2)** and the five house rules), `new-characters.md` and `calendar.md` (R2 passages), the "Round 2" section of `writer-b-notes.md`, against `bible/creative-direction.md`, my round 1 report above, and the as-filmed Ep 22 in `reference/seedance-eps-01-22.md`.
+
+**Method (same as round 1, so the numbers compare):** nine columns: Hook, Stakes, Turn, Char, Cliff, Arc, Binge, Prod, plus **Premium feel**. Dialogue (word count, quotability) is still deferred to the script review, because a beat-sheet row carries only key lines. Every episode is re-scored from its R2 row, not carried over.
+
+**Headline:** this is a real revision, not a cosmetic pass. All five round 1 notes were acted on, four of them fully, and several fixes are better than what I proposed: "Check." in Ep 35, the first ring in Ep 23, the hot mic that plants "Walter" without breaking the off-camera rule, and Section 224 coming back in Ep 36. Eps 23–27 are now one chain of cause and cost, and every cliffhanger from 23 to 27 ends on a question. The weak point is the same as before, though smaller: **producibility**, where the house rules are written down but several rows still break them.
+
+## R2.1 Episode scores
+
+| Ep | Title | Hook | Stakes | Turn | Char | Cliff | Arc | Binge | Prod | Prem | **Avg** | R1 | Δ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 | Gone | 9 | 8 | 8 | 9 | 7 | 9 | 8 | 8 | 9 | **8.33** | 8.11 | +0.22 |
+| 23 | Hospital | 8 | 9 | 9 | 8 | 8 | 9 | 8 | 7 | 8 | **8.22** | 7.78 | +0.44 |
+| 24 | New York | 8 | 9 | 8 | 8 | 8 | 8 | 8 | 6 | 8 | **7.89** | 7.22 | +0.67 |
+| 25 | Too Late | 8 | 8 | 9 | 9 | 7 | 9 | 7 | 7 | 8 | **8.00** | 7.44 | +0.56 |
+| 26 | Benched | 9 | 8 | 9 | 8 | 8 | 9 | 8 | 6 | 8 | **8.11** | 7.56 | +0.56 |
+| 27 | Fallout | 8 | 9 | 8 | 8 | 9 | 9 | 9 | 7 | 8 | **8.33** | 7.67 | +0.67 |
+| 28 | Import | 9 | 8 | 8 | 8 | 9 | 8 | 8 | 6 | 9 | **8.11** | 8.00 | +0.11 |
+| 29 | Brownout | 8 | 7 | 9 | 9 | 8 | 9 | 8 | 5 | 9 | **8.00** | 7.78 | +0.22 |
+| 30 | Get Up | 9 | 8 | 8 | 9 | 8 | 9 | 9 | 7 | 8 | **8.33** | 8.22 | +0.11 |
+| 31 | Got Next | 8 | 8 | 8 | 9 | 8 | 9 | 8 | 7 | 8 | **8.11** | 7.56 | +0.56 |
+| 32 | Push Notification | 8 | 9 | 9 | 7 | 9 | 10 | 10 | 8 | 8 | **8.67** | 8.67 | 0 |
+| 33 | Didn't Sign | 8 | 8 | 9 | 8 | 9 | 9 | 9 | 6 | 8 | **8.22** | 8.11 | +0.11 |
+| 34 | The Chain | 8 | 8 | 9 | 9 | 9 | 9 | 9 | 5 | 9 | **8.33** | 8.00 | +0.33 |
+| 35 | The Talk | 8 | 9 | 9 | 9 | 8 | 9 | 8 | 7 | 9 | **8.44** | 7.56 | +0.89 |
+| 36 | Finals Bound | 6 | 8 | 9 | 8 | 8 | 8 | 8 | 6 | 8 | **7.67** | 7.11 | +0.56 |
+| 37 | Courtside | 8 | 9 | 8 | 9 | 9 | 9 | 9 | 7 | 9 | **8.56** | 8.11 | +0.44 |
+| 38 | Shot Clock | 9 | 10 | 8 | 9 | 10 | 9 | 10 | 7 | 9 | **9.00** | 8.67 | +0.33 |
+| 39 | Champions | 9 | 7 | 8 | 8 | 8 | 9 | 9 | 6 | 9 | **8.11** | 7.67 | +0.44 |
+| 40 | Same Court | 7 | 8 | 9 | 9 | 9 | 10 | 7 | 7 | 9 | **8.33** | 8.33 | 0 |
+| | **Criterion mean** | 8.16 | 8.32 | 8.53 | 8.47 | 8.37 | 8.95 | 8.42 | **6.58** | 8.47 | **8.25** | 7.87 | +0.38 |
+
+**Season average (19 scored episodes): 8.25**, up from 7.87. **Lowest three:** Ep 36 (7.67), Ep 24 (7.89), then Eps 25 and 29 tied at 8.00. No episode averages below 7.0. Premium feel is 8 or higher everywhere, so none fails the creative-direction gate. Producibility is still the only criterion under 8, and it's below 7 in **8 of 19 episodes** (24, 26, 28, 29, 33, 34, 36, 39).
+
+## R2.2 Every score that moved, and why
+
+- **Ep 2 (+0.22).** Char 7→9: the call now starts after the SUV turns the corner, so it matches the locked Ep 1 chase (she runs empty-handed), and the scene's question becomes "will he answer?". Hook stays 9: the rear-window reverse of Ep 1's freeze is as strong as the old lap-phone hook.
+- **Ep 23 (+0.44).** Turn 7→9: Scene 1 now ends somewhere new: she calls *him*, and he answers on the first ring (the Ep 2 wound answered without a word). Char 6→8: Ray's "Don't you dare get off that plane" and the closed door explain why she stays on the plane. It isn't 9, because of a new continuity problem (see R2.4, item 1): the row says she calls "the one person she knows is already in a car", but in as-filmed Ep 22 she doesn't know he came. Prem 7→8. Prod 8→7: a new @PlaneCabin, an intercut across two locations, and a video-call insert.
+- **Ep 24 (+0.67).** Hook 7→8 (Victor's voicemail is a sound hook with a threat in it). Stakes 7→9 ("no shoe left to save", collected in Ep 27). Turn 7→8 (he could take the hoodie off; he walks into the flashes instead). Cliff, Arc and Binge 7→8 (Julian's hand on her back as Dre sees it, and Nia not answering, is a real question). Prod 7→6: Scene 1 is now a set piece too (the wall of camera flashes on a NY street), and Scene 2 is a launch crowd with screens, phones rising, Julian, Nia and Dre.
+- **Ep 25 (+0.56).** Turn 8→9 and Char 8→9: the key held out and not taken, and "You always do what you're told", make her contradiction visible (she's done waiting, and keeps the key). Cliff 5→7: "...My role." is a question, not an answer. It's a career question landing on a romance episode, so it's a 7, not higher. Binge 6→7. Prod 8→7: three spaces (corridor, launch floor, street).
+- **Ep 26 (+0.56).** Hook 8→9 (the pinnie hitting his chest is physical and needs no context). Turn 8→9 (Scene 1 has its own turn). Cliff 6→8 ("Ask me in February" puts a clock on Ep 27). Arc 8→9 (it plants Martha, the notebook and the deadline). Binge 7→8. Prod 7→6: Scene 2 now holds the on-camera booth, Martha's photo, the notebook, the tip-off *and* a bench exchange, which breaks house rule 2.
+- **Ep 27 (+0.67).** Hook 7→8 and Stakes 8→9: the shoe boxes leaving his stall put the brand drop on screen as a physical image. Turn 7→8. Prod 5→7: one location per scene, with hands-only inserts. Prem 7→8: the phone-and-data montage is gone.
+- **Ep 28 (+0.11).** Prod 5→6: shot tight and low, the crowd as bokeh, each possession its own beat. It's still a 15,000-seat final with two possessions plus Nia's wraparound in one scene.
+- **Ep 29 (+0.22).** Cliff 7→8: the key in her fist is an image, not a screen, and it pays Ep 25. (It's more anticipation than question, because we know where she's going.) Prod 4→5: the blackout is one shot and the 1-on-1 is one move, but Scene 1 still carries Lola's plate, the game, the blackout, the relight and the floater line, and Scene 2 still carries the roast, the backstory, "walang iwanan", "Salamat, Ate" and a closing phone shot, with about five subtitled Tagalog lines. It's labeled as split, not actually lighter.
+- **Ep 30 (+0.11).** Char 8→9: the key is now set up on screen (Eps 25, 29).
+- **Ep 31 (+0.56).** Hook 7→8: it opens on a picture (the swish and the chest tap) instead of a booth line. Prod 4→7: one set piece per scene; the crowd cam is glow; the line at the fence replaces sixty hopefuls. Prem 7→8.
+- **Ep 32 (0).** Only the fictional team name and the push wording changed. Both are right; neither changes a score.
+- **Ep 33 (+0.11).** Turn 8→9: Victor's "Who do you think found you Simone?" ends Scene 1 on a question and sets up Ep 35. Prod stays 6: Scene 2 is still three places in 30 seconds (the settings insert, the Vipers game, the LA container). That's a game set piece plus a second location, so it breaks rule 2.
+- **Ep 34 (+0.33).** Char 7→9: Tasha's "You said if anybody said his name, you'd move out" fixes the three weeks of silence, and Tala's line is now something she could know. Prod 4→5: the booth is off camera and there are three speakers at the fence. But Scene 1 now also holds a game moment (Smoke's Call, the horn, the NEXT BUCKET card), and the cliffhanger is a five-step chain (the net insert, the phone shove, the post with graphic and caption, the blocked list, UNBLOCK) stacked after a full possession.
+- **Ep 35 (+0.89, the biggest gain).** Char 7→9: the repair scene now goes through Simone, and "My yes." is Dre's growth in two words. Cliff 6→8: "Check." is an invitation, so the question is open. Turn 7→9: she leaves the phone. Hook 7→8 (the buzzing phone face down mirrors Ep 2). Arc 8→9 (it closes the bible thread and plants the tarp). Binge 7→8. Prem 8→9: they're finally on a court together. Prod 8→7: a new @LAHotelRoom and a Manila video-call insert.
+- **Ep 36 (+0.56).** Turn 7→9: Ray and Dre side by side in 224, and the missed free throw, make Scene 1 a turn with Dre in it. Arc 6→8: the playoff run is told, the MVP thread is paid, "Walter" is planted. Binge 7→8. Prod 5→6. **Hook 7→6:** the episode now opens on a text super (FIRST ROUND: WON · SEMIFINALS: WON). A title card is the least thumb-stopping 0–3 s in the season, and it's the social-content grammar the brief rules out.
+- **Ep 37 (+0.44).** Turn 7→8: "Not tonight" gives Scene 1 its own decision. Prod 5→7 (a corridor, then one set piece of glow and practical lights). Prem 8→9: the chest tap given back, and Ren's "Looks like he knows her", are premium payoffs.
+- **Ep 38 (+0.33).** Turn 6→8: the huddle is now its own scene ("Mine." / "Ankle?" / "Left one's fine."), and no possession crosses the cut. Prod 6→7.
+- **Ep 39 (+0.44).** Turn 7→8: Ren to Tala ends Scene 1 on a small question. Arc 8→9 (Tala's want is mandatory; "Ate" closes Ep 29). Prem 8→9: "Walter" is now planted (26, 36), so it lands for everyone. Prod 5→6: two speakers per shot, but six setups in 60 seconds (the booth two-shot, Nia in confetti, Ren and Tala, the podium, the crash, the tunnel).
+- **Ep 40 (0, but the mix moved).** Turn 8→9: the alumni wall and Ray's frame give Scene 1 its own turn and pay a bible location. Hook 8→7: the episode now opens on a woman walking a dark wall, which is quieter than the old RAY BROOKS COURT open. It's right for a finale, but it's a weaker 0–3 s. Binge stays 7 (the 2028 door is in Ep 39, correctly).
+
+## R2.3 Status of my round 1 top 5 notes
+
+| # | Round 1 note | Status | Evidence |
+| --- | --- | --- | --- |
+| 1 | The Simone wound is never repaired; Ep 35 carries the reconciliation without it | **RESOLVED** | Ep 33 plant ("Who do you think found you Simone?"); Ep 35 "And Simone?" / "Six weeks. Vic's idea." / "My yes." The bible thread closes on screen. "Check." beats my suggested ending. Ep 35: 7.56 → 8.44. |
+| 2 | Phone screens carry 6 of 9 hooks and cliffs in Eps 27–35 | **RESOLVED** | Down to 3 (32, 33, 34), all earned. Eps 27, 29 and 35 now turn on objects (shoe boxes, the key, a phone left on a bed). House rule 5 makes it a standing rule. Video calls remain mid-scene in Eps 23 and 35; that's fine. |
+| 3 | Act 3 opens soft (Eps 24–26) | **RESOLVED** | 24: 7.22 → 7.89; 25: 7.44 → 8.00; 26: 7.56 → 8.11. All three cliffs are now questions, and each cost carries forward (the hoodie in 24 is collected in 27). Ep 24 is still second-lowest, but because of production, not story. |
+| 4 | Four payoffs with no on-screen setup ("Walter", UNPROVEN, the Cobbler Bet, the condo key) | **RESOLVED** | Martha: the photo in 26 and the hot mic in 36 (audio only, so it keeps the off-camera rule). The notebook: 26, 27, crossed out in 34. The bet: made in 27, lost in 34, paid in 36. The key: 25, 29, 30. |
+| 5 | Producibility is the weakest criterion (mean 6.2) | **PARTIALLY RESOLVED** | The five house rules are right, and Eps 27, 31, 37 and 38 now follow them (+2 or more on Prod each). The mean is up to only 6.58, because several R2 rows break the rules they sit under: rule 2 (one set piece per scene) in Eps 26 S2, 29 S1 and S2, 33 S2, 34 S1 and 36 S1; and Ep 34's cliffhanger chain. The location list also grew (@PlaneCabin, @HRCoachOffice, @ManilaLockerRoom, @LAHotelRoom, @RecCenterWall with a young-Ray photo, @DreSUVInterior, the Seattle dressing). |
+
+The round 1 ledger items Writer B left for Will (the Ren pay line, the wraparound) are reasonable calls, and I accept them.
+
+## R2.4 New problems introduced in round 2
+
+1. **Ep 23: Nia can't know Dre is "already in a car" (character truth and continuity).** In as-filmed Ep 22 she waits at the gate whispering "Just come in. Just once."; she never sees him at the curb. The R2 row motivates her call with knowledge she doesn't have. *Fix:* she calls him because Ray is his too (he's the donor; she knows since Ep 12), and the reveal flips: NIA: "Daddy fell. Rowley." DRE: "I'm at the airport. I'm already driving." She learns, mid-crisis, that he came after all. It's a better beat, and it costs one clause.
+2. **Ep 34: "The Call" decides the climax, but the rule is never explained on screen.** A made basket that hands the other crew a point and the tie will read as a mistake to anyone who hasn't read the league bible. Walt's "Called net, hit iron! That's a gift, Ren!" explains it only after the fact. *Fix:* plant it once before, in audio. Ep 33's LA-container beat or Ep 32's opening booth audio: WALT: "He called net and kissed iron — swish or it's the other team's point!" Or, cheapest, put the rule in the moment, as Smoke points at the rim: WALT: "He's calling NET! Swish or it's theirs!"
+3. **Ep 36: the hook became a title card, and Scene 2 belongs to the booth.** The 0–3 s is a text super. Scene 2's only dialogue is a comic hot-mic exchange about cobbler, which plays right before the lead is hurt in the Finals: tonal whiplash, with no lead speaking. *Fix:* open on the image (Ray in his church suit beside a hooded Dre in 224) with the super laid over it. In Scene 2, let the hot mic run *into* the injury and cut it off mid-word ("Martha called you Walter for ev—") as Nia goes down. The booth's silence becomes the stakes, and the tonal turn is deliberate.
+4. **Booth density and exposition creep (tone).** Off camera fixed the production cost, but the booth now speaks in 10 of Eps 26–39 (26, 27, 31, 32, 33, 34, 36, 37, 38, 39), with up to four lines per 30 s scene (27 S2, 31 S1). Combined with subtitled Tagalog in 28, 29, 34 and 35, some scenes are audio-crowded. At script stage, cap booth audio at **two lines per scene**, and never let it explain what the picture already shows.
+5. **Rule-breaking rows (production).** See note 5 above: Eps 26, 29, 33, 34, 36 and 39 still put two set pieces, or six setups, into scenes the house rules say hold one. Not blocking at beat-sheet stage, but these episodes **will fail the per-episode gate (no criterion below 7) at script stage** unless the writers simplify them while scripting.
+6. **Minor continuity:**
+   - **Ep 35** never answers Ep 34's UNBLOCK cliff. Show it in one frame: the phone on the bed, number still blocked, so going *harapan* is the answer.
+   - **Ep 37:** the usher sends Dre to 224, and he walks toward courtside. How does he have a courtside seat? Give him the second ticket (or have the usher see it).
+   - **Ep 38:** "Left one's fine" needs Nia's 2022 ACL tear to be on the **right** knee (the calendar doesn't specify a side). That also makes the right side her weak side all season.
+   - **Ep 39:** Ren goes from the booth ("Walter. Call it.") to the confetti floor and the podium mic within seconds. Fine if the podium is her postgame on-floor hosting duty; say so.
+
+## R2.5 Season-level re-check
+
+| Area | R1 | R2 | Why |
+| --- | --- | --- | --- |
+| Act structure | 8 | **9** | The Act 3 opening is now a causal chain. Ep 36 is a turn, not a summary. The peaks and ending are untouched. |
+| Pacing | 7 | **8** | The 24–26 sag is gone. A small dip remains at Ep 36 (hook), which the fix above covers. |
+| New storylines integration | 8 | **8** | Got Next 9 (The Call needs its plant), Tala 9 (her want is now mandatory), booth 7 → 8 (planted on screen, but over-used as audio). |
+| Romance arc | 7 | **8** | New shared beats: 23 (the call), 25 (the corridor), 35 (a court, "Check."), 36 (Dre beside her father), 37 (the chest tap given back). |
+| Setups and payoffs | 8 | **9** | All four unplanted payoffs are now planted; the orphans are paid (Simone, the alumni wall, the chest tap, the MVP race, The Call, the renovated court). Gaps remain: the five-letter text goes unmentioned for 9 episodes (22–30; Ep 31 brings the word back), and Simone for 12 (21–32) if the optional Ep 27 V.O. is cut. Keep that V.O. |
+| The ending | 9 | **9** | Stronger ("Walter" planted, the alumni wall paid). The Ep 40 hook is quieter. |
+| Premium feel | 8 | **9** | The phone-screen grammar is down to three earned uses; objects carry the turns. |
+
+## R2.6 Verdict: **PASS**
+
+- Season average **8.25** (bar: 8.0).
+- Lowest episode **Ep 36 at 7.67** (floor: 7.0). Every episode is 8 or higher on Premium feel.
+- **No blocking structural issue.** The act shape, peaks, merges and ending are sound. The new problems are row-level fixes, a clause or an audio line each.
+
+**Carry into the script stage (not conditions of the PASS, but fix them before the affected episodes are scripted):**
+1. **Ep 23:** "I'm at the airport. I'm already driving." Nia doesn't know he came (R2.4, item 1).
+2. **Ep 34:** plant or state The Call in audio before Smoke's shot (R2.4, item 2).
+3. **Ep 36:** open on the 224 image with the super over it, and cut the hot mic off with the injury (R2.4, item 3).
+4. **House rules enforced at script stage:** one set piece per scene in Eps 26, 29, 33, 34, 36 and 39, and a maximum of two booth lines per scene. The script-stage gate will hold these to Prod 7 or higher.
+5. **Small fixes:** Ep 35 answers UNBLOCK in a frame; Ep 37 courtside ticket; Ep 38 right-knee ACL; keep the Ep 27 Simone V.O.
