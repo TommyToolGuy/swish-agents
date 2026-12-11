@@ -50,7 +50,7 @@ Every `@Tag` used in a Seedance prompt must be listed here, either as **built** 
 
 Approved by Will with the season revision. Full prompts and briefs are in `bible/characters-season-v2.md` §6; the location scout and visual consistency agents write the final prompts to `reference/new-assets/`.
 
-**Sheet fix:** @Victor's sheet says "expensive watch". Regenerate or edit the panel to a **heavy gold watch with a charcoal cuff** before Ep 2 is generated (his hand is the only part of him in Ep 2).
+**Sheet fix:** @Victor's sheet says "expensive watch". Edit it to the heavy gold watch on his left wrist (one-line edit instruction in `reference/new-assets/Victor-hand-panel.md`). Ep 2 uses @VictorHand, not @Victor. Also update @Dre17's hair to the fuller curly top seen in the locked Ep 1 frames.
 
 ### Existing "needed" rows, updated
 
@@ -84,6 +84,8 @@ Approved by Will with the season revision. Full prompts and briefs are in `bible
 | @Dre25NYHoodie | wardrobe | 24, 25 | needed, or a wardrobe note on @Dre25. His own brand's navy hoodie, unbranded mark |
 | @Dre25GotNext | wardrobe | 31–34 | needed. Late Fees mustard and black #17, plain black unbranded shoes |
 | @Dre25Courtside | wardrobe | 37 | needed. Nia's teal #3 over a black tee, her signature shoe, no logos |
+| @VictorHand | character (hands only) | 2 (and watch-focused shots in 31, 33) | prompt ready (`reference/new-assets/Victor-hand-panel.md`). Heavy yellow-gold watch on the LEFT wrist, charcoal sleeve, black shirt cuff, no rings, no face. Use instead of @Victor in Ep 2 |
+| @Dre17Hoodie | wardrobe | 2 Sc 1 | prompt ready (`reference/new-assets/Dre17-black-hoodie.md`). Plain black heavyweight pullover, hood down, black jeans; use instead of @Dre17 in Ep 2 Sc 1 |
 | @SUVBackSeat2018 | location | 2 | prompt ready (`reference/new-assets/SUVBackSeat2018.md`); generate the image. Morning, tinted windows, matched to the locked Ep 1 frames |
 | @PlaneCabin | location | 23 | needed |
 | @NYCarService | location | 24 Sc 1 | needed. Generic black car-service rear seat, no taxi livery or signage |
