@@ -84,7 +84,7 @@ Approved by Will with the season revision. Full prompts and briefs are in `bible
 | @Dre25NYHoodie | wardrobe | 24, 25 | needed, or a wardrobe note on @Dre25. His own brand's navy hoodie, unbranded mark |
 | @Dre25GotNext | wardrobe | 31–34 | needed. Late Fees mustard and black #17, plain black unbranded shoes |
 | @Dre25Courtside | wardrobe | 37 | needed. Nia's teal #3 over a black tee, her signature shoe, no logos |
-| @SUVBackSeat2018 | location | 2 | needed. Morning, tinted windows, matched to the locked Ep 1 frames |
+| @SUVBackSeat2018 | location | 2 | prompt ready (`reference/new-assets/SUVBackSeat2018.md`); generate the image. Morning, tinted windows, matched to the locked Ep 1 frames |
 | @PlaneCabin | location | 23 | needed |
 | @NYCarService | location | 24 Sc 1 | needed. Generic black car-service rear seat, no taxi livery or signage |
 | @HRCoachOffice | location | 26 Sc 1 | needed, or a @PracticeFacility dressing |
