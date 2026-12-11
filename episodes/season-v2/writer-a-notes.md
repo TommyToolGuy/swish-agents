@@ -135,3 +135,183 @@ Same set (@TVStudio), same lines, two hosts. References: @Dre25, @Walt, @Ren, @T
 10. **Ep 40 privacy:** I kept the proposal private (no Tala, no booth). Do you want any coda, such as the Rowley kids, Ray and Tasha arriving after the "yes"?
 11. **Supers:** OK to add MANILA, PHILIPPINES (Ep 27) and SUMMER 2027 (Ep 31) as bookends to Ep 1's SUMMER 2018?
 12. **Dre's Got Next number:** 17 (his age in the SUV). OK, or should he wear 7?
+
+---
+
+# Reconcile (final pass, Writer A)
+
+**Inputs:** analyst round 2 (PASS, 8.25), continuity round 2 (FAIL, 1 blocking: N1), Writer B's round 1 change log and round 2 change table. **Outputs:** final `beat-sheet-v2.md`, `new-characters.md` and `calendar.md` (status FINAL, awaiting Will's approval; the (B) and (R2) working markers are removed), and `DECISIONS-FOR-WILL.md`. The banners above still apply: where this file's round 1 sections disagree with the final files, the final files win.
+
+## The blocking issue (continuity N1): fixed
+Ep 23 Scene 1 no longer says Nia calls "the one person she knows is already in a car". She simply calls Dre (Ray is his too; he's the donor), and he says "I'm already driving." The row now states that she doesn't know why he's in the car, which keeps the as-filmed Ep 22 V.O. ("I didn't know he was out there") true. The calendar's Sept 25 row and bible update 11 say the same. The narration may reveal it later in hindsight.
+
+## Analyst round 2 fixes applied
+| Note | Fix |
+| --- | --- |
+| R2.4 #1, Ep 23 knowledge | As above. I used "I'm already driving." only, not the analyst's "I'm at the airport", so she learns nothing about the curb. |
+| R2.4 #2, The Call unplanted | Ep 34 Sc 1: WALT: "He's calling NET! Swish or it's theirs!" as Smoke points, before the shot. The after-the-fact "Called net, hit iron!" is cut (it explained what the picture shows). Rule 4 in `new-characters.md` notes it. |
+| R2.4 #3, Ep 36 hook and tone | Hook is now the image (Ray in his church suit beside hooded Dre in 224) with the super laid over it. The hot mic runs into the injury and is cut off mid-word ("Martha called you Walter for ev—"). |
+| R2.4 #4, booth density | House rule 6: two booth lines per scene, never explaining the picture. Trimmed Ep 27 Sc 2 (four lines to two, keeping "neckties", the bet and "Talent is a rumor") and Ep 31 Sc 1 (four to two; "Walt. It's June." cut, "Print the ballots!" folded into Walt's line). Every other scene checked: none exceeds two. |
+| R2.4 #5, rule-breaking rows | 26 Sc 2: one frame (booth table beside the bench); the tip is sound only. 29: Lola's plate becomes the Scene 1 hook at the court; Scene 2 is one bench, "Cancel Tokyo" included. 33 Sc 2: one location (the LA container); Nia's game is heard via the replay. 34 Sc 1: the Call is background through the fence; the cliff is three images, not five steps. 36 Sc 1: one arena, the hook is the 224 image. 39: the stage crash is cut and the tunnel becomes the foot of the podium; four setups. |
+| R2.4 #6, Ep 35 UNBLOCK | One frame as she turns the phone over: his contact, UNBLOCK still unpressed, under Tala's incoming call. Going face to face is her answer. |
+| R2.4 #6, Ep 37 ticket | Dre hands the usher a second, courtside ticket, bought with the 224 seat and never used. |
+| R2.4 #6, Ep 38 ACL | Nia's 2022 ACL tear is the right knee (calendar and bible update 4). |
+| R2.4 #6, Ep 39 Ren's route | The broadcast table sits at the scorer's table on the floor, and Ren is the on-floor trophy host; she steps down and walks five steps. |
+| R2.5, Simone gap | The optional Ep 27 V.O. is kept, with a draft line: "Simone unfollowed him the week after New Year's. I checked. I'm not proud of it." |
+
+## Continuity round 2 notes applied
+| Note | Fix |
+| --- | --- |
+| N2 | Ep 23 Sc 2: the call stays live, face up on the blanket, when Ray says "Go get her"; a breath from the phone. Nia heard it. |
+| N3 | The key comes off the ring once (Ep 25) and goes loose into her pocket; in Ep 29 she takes it out of her pocket. |
+| N4 | "the one he gave her this summer". |
+| N5 | Ep 27 Sc 2 is "Sun Feb 14, before the evening tip". |
+| N6 | The Ep 35 tarp covers paint cans, resurfacing rolls and a covered sign board. No rims; Ep 40 keeps the same rims. |
+| N7 | TASHA: "Girl. You muted the man. I didn't." |
+| N8 | Ep 33: Victor's Simone line is a taunt; Dre's silence is contempt, not discovery. |
+| N9 | Ep 36 and the calendar's Oct 1 row: the High Rollers have no game that night. |
+| N10 | Victor is Dre's agent from the first pro contract, summer 2019 (Ep 2 row, calendar, bible update 3). |
+| N11 | "Dre was going to wait a year" removed from the calendar; subtext only. |
+| N12 | The overseas year stays unnamed (calendar). |
+| N13, N14, N16 | Whitlock, First Pew, High Desert, the New York Concrete and Tala's résumé go to Will as clearances. |
+| N15 | Ligayang Dagat goes to the consultant. |
+| N17 | Tala born in spring 1998 (mid-Feb to April). |
+| N18 | Walt coached 16 years (1981–1997). |
+| N19 | @DreSUVInterior renamed @SUVBackSeat2018; Ep 23 uses @DreCar in early-morning daylight. |
+| N20 | The Vipers' coach is hands and voice only; no @VipersCoach. |
+| N21 | Tala's Ep 35 call is audio only, on speaker. |
+| N22 | Ep 24 Scene 1 is a generic car-service interior (@NYCarService); no livery or signage. |
+| N23 | No change (two LA trips is fine). |
+| N24 | Rule 10: a point for a failed Call counts as the last score. |
+| R2-D chase geography | Ep 2 row: "turns the corner (if the locked frames show a straight street, she falls out of frame instead)". |
+
+## Writer B, round 1 change log: accept or reject
+| Writer B change | Decision | Reason |
+| --- | --- | --- |
+| Dre into Got Next via the Free-Agent Pool, not "undrafted" | Accept | Correct basketball business, and it makes the comeback about staying, his real wound. |
+| Got Next's three doors in | Accept | Gives the fix a rule every agent can cite. |
+| The clause lives in the shoe contract | Accept | An NBA player contract can't carry it; an endorsement deal can. |
+| Ep 34 Next Bucket and the clear-out | Accept | Last Call and Next Bucket are different rules; a steal must be cleared. |
+| Ep 34: the mute explains why Nia missed the news | Accept | A 2026-true reason, and it gives Tasha the laugh. |
+| Ep 34 cliff: torn page, graphic, "Staying.", UNBLOCK | Accept (trimmed) | The thumb is the question; trimmed to three images for producibility. |
+| Ep 8 reverted to as filmed | Accept | No regeneration risk; Ren's grudge still lands in Ep 27. |
+| Ep 20 optional booth audio dropped | Accept | Protects Act 2's best silence. |
+| Ep 18 "ship it to Compton!" | Accept | "Mama" raised an unanswered question. |
+| Ren renamed Renée, bio pared back | Accept, superseded | Right instinct; replaced in round 2 by Renata. |
+| Booth chemistry rules (long/short, call-and-response, store-bought, notebook, "Walter" once) | Accept | It turns two voices into a duo. |
+| New booth lines (Ep 26 shrug, Ep 31 ballots, Ep 32 steals, gravy, "Show me on film") | Accept, except "Walt. It's June." | That one is cut by the two-line cap; kept as a spare. |
+| Ren's optional pay line | Reject (for now) | No scene has room under the two-line cap; left to Will. |
+| Ep 39 hook "Walter. Call it." | Accept | The season's best booth moment. |
+| Walt's "never" list | Accept | Originality guardrail. |
+| Ep 28 hook "Nice shoes. Sayang." | Accept | They've already met twice; "Sayang" is real trash talk. |
+| "Bring your left" as an echo, not a first line | Accept | Accurate. |
+| Ep 28 doubleheader crowd | Accept | Believable, and it carries the pay theme. |
+| Tala's handle on silt, not water | Accept | Physics. |
+| Floater at the waterline | Accept | Physically true, and it names the spot. |
+| Tala's résumé (cut at 23 in 2021; home in 2026) | Accept | Fixes the bubble year and the season overlap; still needs a real-person check. |
+| Tala "elite" spec | Accept (amended) | Ep 29's part is now one on-screen move. |
+| Ren-to-Tala line in Ep 39 | Accept | Pays both characters in one line. |
+| Ep 29 roast, pancit Malabon | Accept | Keeps Dre alive in Manila; specific food. |
+| Ep 29 cliff "She looks at Dre under FINISHED?" | Reject, superseded | Replaced in round 2 by the key, not a screen. |
+| Tagalog rephrasings | Accept | More natural; all still go to native review. |
+| Boyet "Dinukot" flag | Accept | The right question for the reviewer. |
+| Ep 25 five weeks, then Tokyo | Accept | Matches the calendar and plants "Cancel Tokyo". |
+| Ep 27 "no buyout" | Accept | Closes the obvious fan question. |
+| Ep 27 Ren taps the empty seat | Accept | Carries the grudge without regenerating Ep 8. |
+| Ep 30 "four-hour drive" / "already late", the key, the pickpocket shown | Accept | Real geography, plants the Late Fees, and earns Ep 34's steal. |
+| Ep 31 crowd cam, not kiss cam | Accept | Dre is alone. |
+| Ep 33 "Last time you took my phone, I was seventeen." | Accept | Dre's voice; calls back Ep 2. |
+| Ep 33 MUTED WORDS hook | Accept | Sets up Ep 34. |
+| Ep 35 picks up from UNBLOCK; phone face down | Accept (strengthened) | Now shows UNBLOCK unpressed. |
+| Ep 36/38 right ankle, left-foot floater | Accept | Sides for choreography; now backed by the right-knee ACL. |
+| Ep 37 "last to look up" cliff | Accept | It withholds the reaction. |
+| Ep 38 game clock, shot clock off | Accept | Correct. |
+| Ep 2 final image and Victor as fixer in 2018 | Accept, amended | Agent from 2019, not 2020 (N10). |
+| Nia's prep year for eligibility | Accept | Makes her a legal 2026 draftee; flagged for Will. |
+| Calendar fixes ("first game back"; buyout possible but unwanted) | Accept | Both were errors. |
+| Header line: the question that runs Acts 3–4 | Accept | Tells every agent what Got Next is about. |
+
+## Writer B, round 2 change table: accept or reject
+| Writer B change | Decision | Reason |
+| --- | --- | --- |
+| Ep 2 reordered (call after she's out of sight) | Accept, amended | Matches the locked chase; added the straight-street fallback. |
+| Rowley funding from 2018 | Accept | Makes every as-filmed line true. |
+| Rules 6 and 10 (dead-ball check-up) | Accept, amended | Legal steal; added the N24 sentence. |
+| Ep 35 Simone repair and "Check." | Accept | The analyst's biggest gain (+0.89). |
+| Ep 33 "Who do you think found you Simone?" | Accept, amended | Played as a taunt (N8). |
+| Phone screens down to three | Accept | House rule 5. |
+| Ep 29 key cliff | Accept, amended | The key comes out of her pocket, not off the ring again (N3). |
+| Ep 35 phone face down on the bed | Accept, amended | Tala is audio only (N21); added the UNBLOCK frame. |
+| Ep 27 shoe boxes, face not screen | Accept | Physical cost, one location. |
+| Ep 24 voicemail, hoodie, Julian's hand | Accept, amended | Cab becomes a generic car-service car (N22). |
+| Ep 25 corridor and "...My role." | Accept, amended | "this summer" (N4); the key goes into her pocket. |
+| Ep 26 pinnie and "Ask me in February." | Accept, amended | Scene 2 simplified to one frame. |
+| Martha's photo, the notebook, the bet, the hot mic | Accept, amended | Ep 27 trimmed to two lines; the hot mic cut off by the injury. |
+| Five house rules | Accept | Added rule 6 (two booth lines per scene). |
+| Ep 31 split | Accept, amended | Booth trimmed to two lines. |
+| Ep 36 Section 224 with Ray and Dre | Accept | The turn the episode lacked. |
+| Ep 36 opening on a text super | Reject | The super now sits over the 224 image; a title card is the weakest hook in the season. |
+| Eps 24/25 under 7.5 fixes | Accept | All three cliffs are now questions. |
+| Ep 37 "Not Tonight" / Ep 38 "Mine" splits | Accept, amended | Added the courtside ticket (37) and the hands-only coach (38). |
+| Ep 27 producibility | Accept | Already one location per scene. |
+| Ep 28 tight and low, bokeh crowd | Accept | Producible. |
+| Ep 29 blackout in one shot, one-move 1-on-1 | Accept, amended | Further simplified: Lola's plate is the court hook. |
+| Ep 33 three-beat Scene 2 | Reject | Three places in 30 seconds; now one container, her game heard. |
+| Ep 34 producibility | Accept, amended | The Call moves to the background; the cliff is three images. |
+| Eps 37, 39, 40, 23 producibility | Accept, amended | Ep 39 loses the stage crash and the separate tunnel. |
+| Ep 31 "Swish" under his breath | Accept | Keeps the five letters alive without a screen. |
+| Ep 37 "Looks like he knows her." | Accept | Pays Ep 20 out loud. |
+| Brand drop shown in Ep 27 | Accept | Cost on screen. |
+| Julian's interest shown and answered | Accept | No speech needed. |
+| "Walang iwanan" in Ep 35 | Accept | The thesis arrives where it matters. |
+| "my Ate from Malabon" in Ep 39 | Accept | Closes Ep 29. |
+| Ren-to-Tala mandatory | Accept | Tala's only payoff. |
+| Alumni wall in Ep 40 | Accept | Pays a bible location; shows Ray knew. |
+| Chest tap returned in Ep 37 | Accept | Strong payoff. |
+| MVP thread planted and paid | Accept | Orphan fixed. |
+| The Call used in Ep 34 | Accept, amended | Planted on air before the shot. |
+| Ep 35 tarp of new rim boxes | Reject | Rowley got new rims in Ep 11 (N6); now paint and resurfacing materials. |
+| Smoke's off-camera taunt in Ep 31 | Accept | He isn't cold in Ep 34. |
+| Ep 23 call and first ring | Accept, amended | "the one person she knows is already in a car" cut (N1, blocking). |
+| Renata Whitlock | Accept, pending Will | First name cleared of the old echo; the surname goes to Will (N13). |
+| Walt's bio ("analyst 25 years") | Accept, amended | Coaching years corrected to 16 (N18). |
+| First Pew, High Desert | Accept, pending clearance | Real names removed. |
+| Makati and Malabon clearance | Accept | Will runs it. |
+| The New York Concrete and "AGREES TO" | Accept, pending clearance | Fictional team; the push has a referent. |
+| Generic sent bubble | Accept | No real UI. |
+| BRGY. LIGAYANG DAGAT | Accept, pending consultant | N15. |
+| Ren's Ep 33 basketball verdict | Accept | She doesn't gossip. |
+| Tala's "nagtatago" line | Accept | What she can see. |
+| Book's "Seventeen?" line | Accept | Public knowledge only. |
+| "Across town" via the LA road game | Accept | Literally true. |
+| "the rim", not "the old rim" | Accept | Ep 11. |
+| Strike, then tear | Accept | Matches the Ep 34 post. |
+| Rule 12, the captain gives the net | Accept | Lets Dre keep it. |
+| Dre's no-college path | Accept, pending Will | Agent from 2019 (N10); "he'd wait a year" kept out of canon (N11). |
+| Free agency June 30, 6 p.m. ET | Accept | Correct. |
+| Eps 24–25 on Sat Sept 26 | Accept | Dre isn't AWOL. |
+| Calendar quotes the filmed roof line | Accept | Locked cut wins. |
+| Calendar Ep 29 row updated | Accept, amended | Key from her pocket. |
+| Tagalog review table expanded | Accept | Complete for the reviewer. |
+| SUPERSEDED banners in this file | Accept | Kept; this section is the final word. |
+| Ep 2 Seedance notes | Accept | All valid. |
+| Ep 2 word count, Ep 10 and Ep 18 mixes | Accept as Will's calls | In `DECISIONS-FOR-WILL.md` (items 11–13). |
+| Ep 7 vs Ep 19 launches | Accept | Spring and fall launches. |
+| "Empty desk seat" | Accept | Ep 8 is a desk interview. |
+| The pickpocket learned in Ep 28 | Accept | She suffers it first. |
+| Full dark at 5:58 a.m. | Accept | Real sunrise. |
+| Privately back together by spring | Accept | Gives the clause a target. |
+| Signing agreed before, signed after the final | Accept | Eligibility. |
+| @LAHotelRoom | Accept | Not a Vegas view. |
+| Late Fees 0–7 | Accept | Seven-game season. |
+| Ep 37: no High Rollers game | Accept | Also added to Ep 36 (N9). |
+| Keep @Nia24/@Dre25; @BrandExec, not @Julian | Accept | Tags are image references. |
+| Tasha born March 2001 | Accept | Locks her ages. |
+| Nia learns Victor built Simone | Accept | Closes the bible thread. |
+| §6 asset list additions | Accept, amended | @DreSUVInterior renamed @SUVBackSeat2018; added @NYCarService and @ArenaServiceCorridor. |
+| Bible updates for Will | Accept | Summarized in `DECISIONS-FOR-WILL.md` item 28. |
+| Wraparound orphan let go | Accept | Ep 28 already lands it. |
+| Ren-to-Tala keeps the 2028 door open | Accept | Ep 40 stays private. |
+
+## What I kept untouched because it earned the PASS
+The Eps 23–27 cause-and-cost chain, "Check." in Ep 35, the first ring in Ep 23, Section 224 returning in Eps 36–37, the hot mic planting "Walter", the condo key and shoe-box objects, "Left one's fine", the cut to black in Ep 38, and the Ep 40 alumni wall. The act shape, the peaks (10, 22, 32), the merges and the ending are unchanged.
