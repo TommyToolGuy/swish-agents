@@ -9,7 +9,7 @@ Maintained by the story analyst. Last updated: **round 2** re-review of beat she
 | Ep | Title | Hook | Cliffhanger | Score (R1 → R2) | Threads opened | Threads closed |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | The Promise | Ball spinning on Nia's fingertip, rooftop sunset; "Bet you can't do it with your left." | Nia drops her bike and runs after the SUV. Freeze. | as filmed (locked) | SWISH; "Same college. Same court."; the left hand | — |
-| 2 | Gone | Rear-window reverse of Ep 1's freeze: Nia sprinting empty-handed, falling behind | "Your game just shows up." Swish through the chain net. | 8.11 → **8.33** | The man in the car / the gold watch; "No calls. No distractions."; phone face down; the chain net | — |
+| 2 | Gone | Rear-window reverse of Ep 1's freeze: Nia close in the tinted glass, reaching empty-handed, behind Dre's soft head (one take) | "Your game just shows up." Swish through the chain net (as filmed). | 8.11 → 8.33 → **script 8.0 (10 criteria incl. Dialogue), PASS** (`episodes/ep02/analyst.md`; fix Nia's exit and trim the V.O. before Seedance; Writer B's "hand moves" ending declined: it spends Ep 35) | The man in the car / the gold watch; "No calls. No distractions."; phone face down; the unanswered calls ("he counted every one"); the chain net | Ep 1's freeze (reverse angle); "He promised" |
 | 3 | Same City | "Nia, you've been traded." | A jersey on a bench: COLEMAN 7 | as filmed | Seattle Rain | — |
 | 4 | Midnight Gym | 12:03 AM clock | Dre: "Nia?" She walks out. | as filmed | — | — |
 | 5 | H-O-R-S-E | (as filmed) | She hits the last shot. "Talk." | as filmed | H-O-R-S-E (feeds Got Next's "The Call") | — |
