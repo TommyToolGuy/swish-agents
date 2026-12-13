@@ -62,7 +62,6 @@ key(nia, sec(15), location=(4.2, -40.0, 0))      # behind the parked cars at the
 key(nia, sec(16), location=(4.6, -40.0, -2.0))   # gone (hidden)
 
 # Dre's left hand flat on his left knee (his left = -X side of his body)
-box("Dre17_handL_on_knee", (0.34, 0.28, 0.665), (0.09, 0.16, 0.03), mat("Dre17_hand", (0.045, 0.028, 0.02), rough=0.6))
 # ---------- street (moves -Y to read as driving) ----------
 street = empty("Street")
 asphalt = mat("asphalt", (0.18, 0.17, 0.17), rough=0.9)
@@ -107,7 +106,7 @@ phone_back = mat("phone_back_matte", (0.01, 0.01, 0.01), rough=0.85)
 gold = mat("watch_gold", (1.0, 0.75, 0.25), rough=0.2, metal=1.0)
 skin_l = mat("hand_light", (0.85, 0.66, 0.55), rough=0.6)
 charcoal = mat("charcoal_sleeve", (0.12, 0.12, 0.13), rough=0.9)
-phone = empty("Phone", (0.56, 0.08, 0.665))
+phone = empty("Phone", (0.34, 0.12, 0.665))   # LEFT thigh (inboard), screen up
 box("phone_body", (0, 0, 0), (0.072, 0.14, 0.008), phone_back, phone)
 box("phone_screen_front", (0, 0, 0.0045), (0.066, 0.118, 0.001), screen_on, phone)   # ONE screen, front only
 bpy.ops.object.text_add(location=(0, 0.035, 0.006)); t = bpy.context.object
@@ -118,29 +117,45 @@ sphere("btn_accept", (0.02, -0.04, 0.0055), 0.007, mat("ui_green", (0.1, 0.8, 0.
 glow = bpy.data.lights.new("phone_glow", 'AREA'); glow.energy = 0.0; glow.color = (0.85, 0.85, 1.0); glow.size = 0.1
 glow_o = bpy.data.objects.new("phone_glow", glow); bpy.context.collection.objects.link(glow_o)
 glow_o.parent = phone; glow_o.location = (0, 0, 0.02)
-for t_, e_ in [(16.3, 0.0), (16.5, 6.0), (26.9, 6.0), (27.1, 0.0), (29.0, 0.0), (29.2, 4.0)]:
+for t_, e_ in [(16.3, 0.0), (16.5, 6.0), (27.8, 6.0), (28.0, 0.0), (29.6, 0.0), (29.8, 6.0)]:  # rings, rings out under his fingers, relights
     key(glow, sec(t_), energy=e_)
 # screen dark before the call
 s_in = screen_on.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
 s_in.default_value = 0.0; s_in.keyframe_insert("default_value", frame=sec(16.0))
 s_in.default_value = 6.0; s_in.keyframe_insert("default_value", frame=sec(16.5))
-# phone: on Dre's right thigh (screen up) -> lifted, flipped -> face down on the middle cushion
-key(phone, sec(20.0), location=(0.56, 0.08, 0.665), rotation_euler=(0, 0, 0))
-key(phone, sec(21.0), location=(0.42, 0.1, 0.72), rotation_euler=(0, math.radians(90), 0))
-key(phone, sec(22.0), location=(0.2, -0.02, 0.53), rotation_euler=(0, math.radians(180), 0))   # screen down, middle cushion beside him
-key(phone, sec(30.0), location=(0.2, -0.02, 0.53), rotation_euler=(0, math.radians(180), 0))
-# the hand: from the front passenger seat (car's right, frame left of the insert), over the console
-arm = empty("VictorHand", (1.0, 0.7, 0.78)); arm.rotation_euler = (0, 0, math.radians(-40))
+s_in.default_value = 6.0; s_in.keyframe_insert("default_value", frame=sec(27.8))
+s_in.default_value = 0.0; s_in.keyframe_insert("default_value", frame=sec(28.0))
+s_in.default_value = 0.0; s_in.keyframe_insert("default_value", frame=sec(29.6))
+s_in.default_value = 6.0; s_in.keyframe_insert("default_value", frame=sec(29.8))
+# RESCRIPT (Will, Dec 13): phone screen up on Dre's LEFT thigh. 19s he picks it up with both hands to answer;
+# 22s the man's hand pushes Dre's hands and the phone back down and holds; 26.5s it lets go. Never flipped.
+dskin = mat("Dre17_hand", (0.045, 0.028, 0.02), rough=0.6)
+handL = box("Dre17_handL", (0.30, 0.3, 0.67), (0.08, 0.15, 0.03), dskin)
+handR = box("Dre17_handR", (0.58, 0.3, 0.67), (0.08, 0.15, 0.03), dskin)
+for o, rest, grab, up in [(handL, (0.30, 0.3, 0.67), (0.29, 0.12, 0.68), (0.29, 0.14, 0.79)),
+                          (handR, (0.58, 0.3, 0.67), (0.40, 0.12, 0.68), (0.40, 0.14, 0.79))]:
+    key(o, sec(19.0), location=rest)
+    key(o, sec(19.8), location=grab)        # hands to the phone
+    key(o, sec(21.0), location=up)          # lifted, thumb toward Accept
+    key(o, sec(22.2), location=up)
+    key(o, sec(23.0), location=(grab[0], grab[1], 0.685))   # pushed back down onto the thigh, and they stay
+    key(o, sec(30.0), location=(grab[0], grab[1], 0.685))
+key(phone, sec(19.8), location=(0.34, 0.12, 0.665))
+key(phone, sec(21.0), location=(0.34, 0.14, 0.775))
+key(phone, sec(22.2), location=(0.34, 0.14, 0.775))
+key(phone, sec(23.0), location=(0.34, 0.12, 0.665))
+key(phone, sec(30.0), location=(0.34, 0.12, 0.665))
+# the man's hand: from the front passenger seat (frame left), over the console, lands on top of Dre's hands
+arm = empty("VictorHand", (1.15, 0.85, 0.85)); arm.rotation_euler = (0, 0, math.radians(-40))
 cyl("forearm", (0, -0.15, 0), 0.04, 0.3, charcoal, rot=(math.radians(90), 0, 0), parent=arm)
 cyl("cuff", (0, -0.3, 0), 0.042, 0.02, mat("cuff_black", (0.02, 0.02, 0.02)), rot=(math.radians(90), 0, 0), parent=arm)
 cyl("watch", (0, -0.33, 0), 0.045, 0.025, gold, rot=(math.radians(90), 0, 0), parent=arm)
-box("hand", (0, -0.42, 0), (0.08, 0.14, 0.03), skin_l, arm)
-key(arm, sec(19.0), location=(1.15, 0.85, 0.8))
-key(arm, sec(20.0), location=(0.83, 0.43, 0.72))
-key(arm, sec(21.0), location=(0.69, 0.41, 0.76))
-key(arm, sec(22.0), location=(0.47, 0.31, 0.58))
-key(arm, sec(23.5), location=(1.15, 0.85, 0.8))
-
+box("hand", (0, -0.42, 0), (0.1, 0.15, 0.03), skin_l, arm)
+key(arm, sec(21.3), location=(1.2, 0.9, 0.88))
+key(arm, sec(22.2), location=(0.62, 0.42, 0.83))   # arrives above Dre's raised hands
+key(arm, sec(23.0), location=(0.62, 0.42, 0.72))   # presses them down
+key(arm, sec(26.4), location=(0.62, 0.42, 0.72))   # holds through the line
+key(arm, sec(27.2), location=(1.2, 0.9, 0.88))     # lets go, out of frame
 # ---------- cameras ----------
 # A: hero oner 0-16s, low between the front seats at headrest height, looking straight back
 focus = empty("focus_target", (0, -8, 1.2))
@@ -151,7 +166,7 @@ camA = camera("CAM_A_hero_oner", (0.15, 0.85, 1.27), (0.15, -30, 0.2), lens=16, 
 key(camA, sec(0), location=(0.15, 0.85, 1.27))
 key(camA, sec(16), location=(0.15, 0.78, 1.27))       # faint push-in
 # B: insert 16-24s, low on Dre's lap
-camB = camera("CAM_B_insert_flip", (0.36, 0.52, 1.02), (0.36, 0.05, 0.6), lens=15, dof_target=phone, fstop=5.6)
+camB = camera("CAM_B_insert_flip", (0.38, 0.55, 1.05), (0.36, 0.1, 0.64), lens=20, dof_target=phone, fstop=5.6)
 # C: seat-height 24-30s, phone face down on the middle cushion, Dre's hand on his knee
 camC = camera("CAM_C_seat_height", (0.2, 0.75, 0.78), (0.2, 0.05, 0.55), lens=24, dof_target=phone, fstop=5.6)
 shot(camA, sec(0), "A 0-16s oner")
