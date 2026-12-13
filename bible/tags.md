@@ -71,6 +71,8 @@ Approved by Will with the season revision. Full prompts and briefs are in `bible
 
 ### New tags
 
+All prompts below are written: characters and wardrobe in `reference/new-assets/characters-and-wardrobe.md` (Walt, Ren and Tala in `bible/characters-season-v2.md` §6), locations in `reference/new-assets/locations-season-v2.md`. Everything is collected in order in `GENERATION-QUEUE.md`. "needed" now means prompt ready, image not yet generated.
+
 | Tag | Type | Episodes | Notes |
 | --- | --- | --- | --- |
 | @Walt | character | 26, 39 on camera (voice in 10, 18, 24, 27, 31–38) | needed |

@@ -7,6 +7,7 @@ Episodes 1–22 are done (see `reference/`). Episodes 23–40 need scripts, prom
 ## Layout
 - `bible/`: canon and house style. `swish-bible.md` is the source of truth; `beat-sheet.md` is the approved beat sheet. Also `characters-season-v2.md`, `calendar.md`, `tags.md`, `seedance-style.md`, `narration-guide.md`, `creative-direction.md`, `creative-references.md`, and `look-bible.md` (created by the colorist).
 - `reference/`: verbatim copies of the as-filmed Eps 1–22 prompts, the narration, character sheets, locations and the trailer. Agents put new asset prompts in `reference/new-assets/`.
+- `GENERATION-QUEUE.md`: every image and video prompt ready to generate, with tags, in order.
 - `episodes/epNN/`: one folder per episode. Every agent writes its own file there. `PACKAGE.md` is the paste-ready result.
 - `.claude/agents/`: the 15 subagents. `.claude/commands/swish-episode.md` runs the whole pipeline.
 
