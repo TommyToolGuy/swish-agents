@@ -88,3 +88,120 @@ The only mismatches with the asset are #5, #6 and #7.
 
 - **"Ep 2's live word count (about 31) … is the mixer's call."** The script has 32, or 31 if "Dre!" is mixed as an effect. Flagged, not decided.
 - **When Coach Ray learns about the Rowley money in 2018** isn't fixed by any source. Nothing in Ep 2 contradicts either answer. Don't let the Ep 2 narration imply he already knew that night.
+
+---
+
+## Stage 3 re-check (seedance + narration)
+
+Checked: `seedance.md` (Sc 1, the optional 11–16s pickup, Sc 2) and `narration.md` against `script.md` (FINAL), `wardrobe.md`, `color.md`, my sections above, `locked-ep01-match-notes.md`, the locked Ep 1 frames in `ref-frames/` (viewed again: 56s, 61s, 63s, 67s, 69s, 71s, 75s, 77s, 79s, 80.5s, 82s, 83.5s), `bible/seedance-style.md`, `bible/tags.md`, `bible/swish-bible.md`, `bible/beat-sheet.md` (rows 2, 6, 23, 31, 33), `bible/calendar.md`, `reference/seedance-eps-01-22.md`, `reference/narration-eps-01-22.md` and `reference/new-assets/` (all three files).
+
+**Verdict: PASS WITH NOTES** (0 blocking)
+
+The three blocking items from my first pass are resolved: the cut is now a morning-to-night mirror in both files (#1); the MAN is cast as a different voice, never Victor's (#2); and @VictorHand and @Dre17Hoodie are written and registered in `tags.md` as needed, with prompts ready (#3; they still have to be generated before Sc 1 is, see note S3-1). Notes #4, #6, #7, #9, #10 and #11 are also resolved. #8 and #12 stay open for Will.
+
+### Ruling: the warm sun sliver on frame right
+
+**The builder is right. Frame right is correct; the script's "(frame left)" is wrong against the locked frames.** My own first-pass suggestion (#5, "take it from the curb-side window") is withdrawn: it had the geometry backwards.
+
+- 0:67, 0:69, 0:79 and 0:80.5: the camera stands in the street and the yellow house's front, the garage door and Nia are lit soft and warm, with no shadow side on the façade. The façade faces the street, so the sun is on the street side of the house, i.e. across the road.
+- 0:71, 0:75, 0:77: Dre at the curb-side rear window is cool, flat and unlit. No sun on him. A sun on the curb side would have put warm light on his face in those frames and the house front in shade.
+- From the back seat looking back, the car's right (curb, house) is on the left of frame, so "across the street" is frame right. The sun can only reach the cabin through the far-side (frame-right) glass.
+- As-filmed (the locked Ep 1) outranks the script, and the script's own governing sentence ("Light matches the locked Ep 1 frames … from the side of the street") supports the builder. The colorist (`color.md`, line 99) and the current `SUVBackSeat2018.md` (updated after `seedance.md`) agree.
+- Writers: correct the script's "(frame left)" to "(frame right, the far-side window)" for the record.
+
+### Issues
+
+| # | Severity | Where (scene, beat) | Issue | Source that conflicts | Suggested fix |
+| --- | --- | --- | --- | --- | --- |
+| S3-1 | NOTE (generation gate) | Sc 1, every beat | @SUVBackSeat2018, @Dre17Hoodie and @VictorHand are registered and prompt-ready but not generated. Sc 1 can't be generated until all three exist. | `bible/tags.md` "New tags"; builder's New assets table | Generate the three images first, then Sc 1. Move the rows to built. |
+| S3-2 | NOTE (fix before generating) | Sc 1 setup paragraph, last sentence | "No documents, **no screens**, no badges, no license plates anywhere" sits in the same prompt as the 16–19s beat that needs a glowing phone screen. A negated "screens" can suppress or dim the phone, which is the scene's key prop. | Sc 1 16–19s ("The screen lights up …"); my first pass meant dashboard screens | Change it to "no dashboard or seatback screens". |
+| S3-3 | NOTE | Sc 1 16–19s | "The phone screen's cold white glow is the **only light source** inside the cabin" contradicts the setup's faint warm sliver through the frame-right window. | Sc 1 setup; `color.md` warm sliver | "the only bright light inside the cabin", or "the only artificial light". |
+| S3-4 | NOTE (risk) | Sc 1 prompt length | The Sc 1 code block is about 6,250 characters (1,120 words). The longest as-filmed prompt is about 1,680 characters, and the average is about 640. Late beats (24–30s) may be under-weighted or truncated. | `reference/seedance-eps-01-22.md` (house shape) | Test first. If 24–30s drifts, trim the setup paragraph (the wardrobe and street lists repeat what the references carry), not the beats. |
+| S3-5 | NOTE | Sc 1 19–24s | The MAN's line is the only quoted line in a beat where Dre's lower face may be in soft focus at the top of frame. Seedance can lip-sync an off-screen line onto the only visible mouth. | Style rule 4 (logic: a moving mouth reads as the speaker) | Add "the boy's mouth stays closed" to the beat. |
+| S3-6 | NOTE | Sc 1 11–16s ("steps left toward the curb") | "Left" is ambiguous after "turns" (her left vs frame left). After she turns away it does mean frame left, which is correct, but a misread sends her to the empty side of the street, away from his head. | Sc 1 blocking: curb, bike and house on frame left | "steps toward the left of the frame, to the curb". |
+| S3-7 | NOTE | Narration, Sc 1 16–19s (optional): "My phone was back with the bike. I'd run right past it." | (a) Logic: in locked Ep 1 (0:79–0:80.5) she drops the bike at the curb and sprints **away** from it, so she didn't run "past" it. (b) It creates canon that her phone was with the bike. The locked frames show no basket or bag, so it would have to be on the ground beside the bike. That isn't contradicted, just unseen. (c) It fits the "empty-handed" lock and explains why the call starts late, which is good. | Locked frames 0:79, 0:80.5 | If used: "My phone was back with the bike. I'd left it in the street." Or cut it; the scene plays on the closing line alone. Log canon (b) if it's used. |
+| S3-8 | NOTE | Builder's New assets table (@SUVBackSeat2018 row) | Stale. It says the asset still has the sliver "on the left of the frame" and "from @Victor's corrected sheet". The asset (modified Dec 13, after `seedance.md`) already says far-side window, frame right, and @VictorHand. One leftover: the asset's tint note (line 32) has the frame-left (curb-side, shaded) chrome sill "catching a sliver of warm light". | `reference/new-assets/SUVBackSeat2018.md` | Builder: drop the row's action. Location scout: make the curb-side sill a cool glint, not warm. |
+| S3-9 | NOTE | Narration "Count canon" table | Stale. Beat sheet row 23 already reads "let every one ring out", and the calendar's Aug 2018 row already reads "Calls him eleven times, then stops counting." Both recommended changes are already done. | `bible/beat-sheet.md` row 23; `bible/calendar.md` | Narration agent: mark as done. No action for Will. |
+| S3-10 | NOTE | Sc 1 references (@VictorHand); builder's note "even the reference list shouldn't tie this man to Victor" | There's no bare @Victor in any prompt or reference list (it appears only in the builder's notes, as "never @Victor"). But the tag's name says Victor, which undercuts the builder's own reason. Nothing reaches the audience, but any public BTS, package share or prompt leak before Ep 31 would spoil the reveal. | `tags.md` (tags are never renamed) | Keep the tag. Treat `PACKAGE.md` and the asset files as confidential until Ep 31 airs. |
+| S3-11 | NOTE | Sc 1 19–24s (black shirt cuff + charcoal sleeve) | The beat sheet approves "a charcoal cuff". The package adds a **black shirt cuff**, which is Victor's exact sheet look from Ep 7 on ("charcoal suit with a black shirt"). Together with the gold watch, that's two clues on one wrist. It doesn't identify him, but it's a stronger hint than the beat sheet asked for. It ties into open #12 (Victor's wrist in the filmed Eps 7–22). | `tags.md` @Victor; beat sheet row 2 | Will's call. If the hint should be softer, use a white or pale gray shirt cuff in Ep 2 (2018 Victor wasn't yet in his 2026 uniform). Otherwise keep it. |
+| S3-12 | NOTE | Optional fallback pickup | It's a 0–5s prompt, not a 30s scene. That's fine as a labelled FCPX pickup outside the scene, and it ends with the audio line verbatim. Not a rule break. | Style rule 1 | None. Keep it labelled as a pickup. |
+| S3-13 | NOTE (carried) | #8, #12 | Nia's Sc 2 wardrobe isn't confirmed (as-filmed wins). Note that `wardrobe.md`'s Sc 2 pickup line assumes the morning tee, which is valid only if the footage shows it. Victor's wrist in the filmed Eps 7–22 is still unchecked. | First-pass #8 and #12 | Will checks the footage. |
+
+### Checks that pass
+
+**Format (Sc 1):**
+- Beats are 0–3, 3–7, 7–11, 11–16, 16–19, 19–24, 24–27 and 27–30: contiguous and exactly 30s. The 11s fallback point stays a beat boundary.
+- The hook lands at 0–3s.
+- The last beat is a held image (the hand and the returning light).
+- "No subtitles, no text." is present, and the audio line is the last line, verbatim.
+
+**Format (Sc 2):** byte-identical. The code block (both lines) diffed against `reference/seedance-eps-01-22.md` lines 106–107 with zero differences. The references line matches (@Nia17, @CoachRay, @RowleyPark); only Markdown bold was added to the header.
+
+**Tags:**
+- Every tag is tagged on first mention in the setup and in every beat: @Dre17Hoodie, @Nia17 and @VictorHand in Sc 1; @Nia17 and @CoachRay in Sc 2.
+- The two-male beat (19–24s) has descriptors ("the boy in the black hoodie", "the man's left hand").
+- The reference lists match the tags used, and all of them are in `tags.md`.
+- **No @Dre17 and no @Victor in any prompt or reference list.**
+
+**No V.O. in the prompts:** none of the V.O. lines appear in any code block. Nia's "Dre!" is described as a mouth shouting and a faint muffled cry, not as quoted dialogue. It's laid in post from the locked Ep 1 take, as `narration.md` says, which is right.
+
+**Every beat against the script:**
+- The close start a few car lengths back, the recession, the rack focus, and the eye slide toward his right shoulder (frame left, which is correct: he faces the lens, and it matches his look-back over the right shoulder in 0:71–0:75).
+- The stop, and the exit behind his head into the parked cars and haze.
+- The phone lights **only after** she's gone.
+- The hand lifts it without turning it, sets it face down on the middle cushion, delivers the line and withdraws.
+- The fingertip lift, the halo dies, and the light returns.
+
+**The straight street:** "a straight residential street … vanishing point". No corner, per the beat sheet fallback and the match notes.
+
+**Nia:**
+- **Empty-handed** ("hand open and empty", "her hands empty").
+- White tee, light-wash cutoffs, two braids and silver studs, matching 0:56–0:83.5.
+- She reaches with her right arm, matching 0:83.5, where her reaching arm is frame left from the car's side.
+
+**Dre:** a plain **black hoodie**, hood down, nothing at the neck, matching 0:71–0:77. Short fade with a fuller curly top. Black jeans (wardrobe's choice, within the script's "plain dark pants"). Left (inboard) hand on his knee. No jewelry, so his bare wrist faces the gold watch.
+
+**The man:**
+- Left hand and forearm only, from frame left over the console, which is correct for the front passenger seat with the camera looking back.
+- "No head, face, shoulder or reflection of him in any glass."
+- Off screen, facing the windshield.
+- Voice: a one-off MAN_EP02, explicitly **not** Victor's. The narration's casting brief avoids every recurring-voice marker, including Victor's "clipped, polished".
+- He never sees the screen.
+- Nothing on screen or in V.O. names or describes him.
+
+**The phone screen is blank:** "a blank glowing white rectangle with no text, no name, no numbers and no icons". NIA is added in FCPX at 16–19s only. Nothing goes on the face-down phone. (See S3-2 for the one wording risk.)
+
+**Narration against the as-filmed lines:**
+- Sc 2 V.O. is verbatim: "I called eleven times. Then I stopped counting." / "So I did what my daddy said. I showed up. For eight years, I showed up." Splitting the last line onto the snap and over black is edit-only and changes no words.
+- The Sc 1 closing line, "He told me, years later, he counted every one.", names no total, so eleven-or-more stays open. It hands off to "Then I stopped counting." It gives no reason for his leaving (Ep 6 keeps it) and doesn't point at the man.
+- "He told me … later" echoes the filmed Ep 20 V.O. ("He told me that, later"), so it's in her voice.
+- The proposed home for that conversation is Ep 13's desert talk, after Ep 6, which fits the filmed "I saw your face through that car window".
+- 0–16s and 27–30s stay clean.
+- No line reveals anything before Ep 6.
+- The old Ep 2 Sc 1 V.O. is routed to Ep 1 and none of it repeats in Ep 2.
+
+**Word count:** live dialogue is unchanged at 32 (31 clean). Sc 1 V.O. is 9 words, or 21 with the optional line. It's below 90–120, which Will accepted; the bible's open question on the count is flagged, not decided.
+
+**FCPX notes against the locked Ep 1 ending:**
+- Ep 1 freezes on the handheld close-up of Nia reaching (0:83.5; palms in 0:82), then the end card ("Swish · EPISODE 2 …"). Ep 2 opens cold on the reverse, with no Previously, title or super, which is right for the same minute.
+- The match targets (her skin hue 1–1.5 stops under, same hues, same grain, Dre matched to 0:71/0:73) agree with the frames and `color.md`.
+- The Sc 1 → Sc 2 hard cut reads as a jump in time.
+- The title card goes over black after the net's snap, per bible "Cut on an unanswered question, then the title card", followed by an end card in Ep 1's format pointing to Ep 3.
+- Graphics are in FCPX, never Seedance.
+
+**Canon and timeline:**
+- Sun Aug 12, 2018, morning, then night. Dre (17) and Nia (17).
+- "No calls. No distractions." matches the beat sheet's Ep 6 echo.
+- No documents in frame (he signed the night before).
+- No logos, plates, real brands or real names anywhere.
+
+### Who knows what
+
+No change from my first-pass table. One addition if the closing V.O. is used: **Nia** (at some point after Ep 6, proposed Ep 13) learns from Dre that he counted every call.
+
+### Bible updates proposed (for Will)
+
+1. **Sun side for the Aug 12, 2018 street:** the sun is across the street from Dre's house (on the driver's side of the parked SUV). The house front is lit, and the curb-side cabin is in shade. Correct the script's "(frame left)" to frame right.
+2. If the optional V.O. is used, it becomes canon that Nia's phone was left with her bike that morning (S3-7).
+3. Confirm, or soften, Victor's 2018 shirt cuff (black vs pale) (S3-11).
+4. Carried: #5 (the call count is now settled in the beat sheet and calendar), #6 (Dre tells her he counted, proposed Ep 13), #7 and #8.
