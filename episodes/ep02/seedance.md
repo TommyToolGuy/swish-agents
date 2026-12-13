@@ -69,6 +69,49 @@ Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue onl
 - Only the man's hand shows; Dre's lips stay still.
 - The street keeps moving past the window for all 14s.
 
+## Previs-referenced versions (Will uses the Blender animatics as references)
+
+The previs animatics carry the camera, framing, blocking and timing. The character, wardrobe, prop and location images carry the look. Every prompt tells Seedance to copy only the motion and framing from the grey-box clip, never its look.
+
+### "Dre looks down" (4s, scene 16–20s)
+**References:**
+- **@PrevisLookDown** = `previs/ep02/ep02_lookdown_previs_animatic.mp4` (motion and framing only)
+- **@Dre17Hoodie** (face, hair, hoodie)
+- **@SUVBackSeat2018** (the interior and the rear window behind him)
+- **Optional @Ep1Dre073:** a still of Dre from the locked Ep 1 cut at 0:73, for face, hair and light continuity
+
+```
+Vertical 9:16, photorealistic cinematic, 35mm film grain, soft hazy early-morning light through dark tinted glass. Follow the camera framing, lens, timing and head movement of @PrevisLookDown exactly, but not its grey-box look: render real people, real fabric and a real car interior. Location @SUVBackSeat2018: the rear seat of a black SUV driving down a straight residential street; inside, the cabin is cool, deep shadow with no lights on; the rear window behind him is a soft, bright, out-of-focus wash of the warm hazy morning, with bands of sun and tree shadow sweeping across him every second or two as the car drives. Medium close-up on @Dre17Hoodie, the 17-year-old boy, from between the front seats at a slightly low angle, 35mm lens, shallow depth of field, focus on his face: plain soft-black heavyweight fleece pullover hoodie, hood down, short fade with a fuller curly top, no jewelry, rich natural dark skin tones.
+[0-0.6s] He sits still, looking straight ahead, jaw set, eyes forward.
+[0.6-1.4s] A phone buzzes once in his lap, below the frame. A cold, faint plum-white glow comes up from below and lights the underside of his chin and the front of the hoodie. His eyes drop first, then his head tips down about thirty degrees and turns slightly to his left, toward the light in his lap.
+[1.4-4s] Hold: he looks down at the glow, still, mouth closed, the cold light on his face, the warm morning blurred behind him. The phone buzzes again. He doesn't look away.
+No subtitles, no text. No phone visible in frame, only its light.
+Audio: no music, no score, no soundtrack. Natural ambient sound only: cabin hum, road, the phone's buzz.
+```
+
+### "The Hands" (14s, scene 16–30s)
+**References:**
+- **@PrevisHands** = `previs/ep02/ep02_hands_previs_animatic.mp4` (motion and framing only)
+- **@Dre17Hoodie** (his hands and sleeves)
+- **@VictorHand** (the man's hand, watch and cuff)
+- **@SUVBackSeat2018:** use its seat-and-lap insert variant if you made one
+- **@NiaCallScreen** (the call-screen graphic)
+
+```
+Vertical 9:16, photorealistic cinematic, 35mm film grain, soft hazy early-morning light through dark tinted glass. Follow the camera framing, lens, blocking and timing of @PrevisHands exactly, but not its grey-box look: the grey slabs in it are the boy's hands, the gray arm with the gold ring is the man's forearm and watch, and the glowing slab is the phone. Render real hands, real fabric and a real car interior. Location @SUVBackSeat2018: the rear seat of a black SUV driving down a straight residential street; soft bands of sun and tree shadow sweep across the boy's lap every second or two, and the cabin sways gently with the road. A low, intimate insert looking down on the lap of @Dre17Hoodie: plain black straight-leg jeans, the cuffs of a soft-black fleece hoodie, rich natural dark skin tones, no rings, a bare wrist. The phone is a 2018-era smartphone: plain black, matte black back, a round home button, no notch, no logo, ONE screen on the front only, and it stays screen up the whole time.
+[0-3s] The phone lies screen up on his LEFT thigh. Its screen lights up with the incoming-call screen from @NiaCallScreen (dark plum-purple, "Nia" and "home" near the top, red Decline and green Accept near the bottom) and buzzes. His hands rest on his knees.
+[3-6s] Both of his dark hands go to the phone and pick it up off his thigh; his right thumb slides toward the green Accept button.
+[6-10s] Before he can press it, a grown man's light-skinned left hand and forearm from @VictorHand come into frame from the front passenger seat at the left edge of the frame: a heavy polished yellow-gold watch on a gold link bracelet, a black shirt cuff, a charcoal suit sleeve. Only the hand and forearm are ever visible. The man's hand closes over both of the boy's hands and presses them, and the ringing phone, back down flat onto the boy's left thigh, and holds them there, firm but not violent. His voice, off screen, flat and unhurried, while the boy's mouth stays closed: "No calls. No distractions."
+[10-12s] The man's hand lifts away out of frame. The boy's hands stay where they were pushed, flat over the phone; it keeps ringing between his fingers, the glow showing through them. His right thumb lifts a quarter inch, then presses flat.
+[12-14s] The ringing stops and the screen dims to black under his fingers. Silence. In the last second it lights up again and buzzes. Hold.
+No subtitles, no other text on screen.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
+```
+
+**If your Seedance version won't take a video reference:**
+- Export one frame from each animatic and attach it as the **first frame** (Look Down at 0s; The Hands at 0s).
+- Use a second still as the **end frame** if it accepts one (Look Down at 2s; The Hands at 11s, with the hands pinned).
+
 Optional fallback pickup, for FCPX 11–16s only if the oner drifts. It sits outside the 30-second scene. **References: @Dre17Hoodie, @Nia17, @SUVBackSeat2018 only** (no @VictorHand, which would invite a hand into a shot that has none):
 
 ```

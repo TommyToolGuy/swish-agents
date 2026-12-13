@@ -88,6 +88,7 @@ All prompts below are written: characters and wardrobe in `reference/new-assets/
 | @Dre25Courtside | wardrobe | 37 | needed. Nia's teal #3 over a black tee, her signature shoe, no logos |
 | @VictorHand | character (hands only) | 2 (and watch-focused shots in 31, 33) | prompt ready (`reference/new-assets/Victor-hand-panel.md`). Heavy yellow-gold watch on the LEFT wrist, charcoal sleeve, black shirt cuff, no rings, no face. Use instead of @Victor in Ep 2 |
 | @Dre17Hoodie | wardrobe | 2 Sc 1 | prompt ready (`reference/new-assets/Dre17-black-hoodie.md`). Plain black heavyweight pullover, hood down, black jeans; use instead of @Dre17 in Ep 2 Sc 1 |
+| @PrevisLookDown / @PrevisHands | previs video (motion reference) | 2 Sc 1 | the Blender animatics in `previs/ep02/`; motion and framing only, never the look |
 | @NiaCallScreen | prop / screen graphic | 2 Sc 1 (16–24s) | provided by Will: the incoming-call screenshot ("Nia / home", 8:40 AM, Decline/Accept). Attach as a reference image; if Seedance garbles the text, track it onto the phone in FCPX |
 | @SUVBackSeat2018 | location | 2 | prompt ready (`reference/new-assets/SUVBackSeat2018.md`); generate the image. Morning, tinted windows, matched to the locked Ep 1 frames |
 | @PlaneCabin | location | 23 | needed |
