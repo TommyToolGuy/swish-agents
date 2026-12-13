@@ -49,7 +49,7 @@ Every character plays like who they are. The choreographer, writers and Seedance
 | **Tasha (F, #21)** | Physical, high-motor forward | Bone-crushing screens, offensive rebounds, an and-one through contact, outlet passes to Nia | The loudest voice on the floor; first off the bench to celebrate; Nia's enforcer | Steady. She is Nia's constant |
 | **Coach Ray** | Old-school fundamentals | Footwork drills, form shooting, chair drills, the whistle | Few words, repetition; "Your game just shows up" | His philosophy is the engine of the show and the name on the court in Ep 40 |
 | **Tala (G, #8)** | World-class Filipina guard shaped by flooded barangay courts | The "baha" handle (low and tight, built on slick, silty courts after floods drain); slow-fast changes of pace; the one-foot floater "in case you lose the other one"; the dukot (pickpocket steal); full-court pressure | Joyful, merciless, talks in Taglish while she cooks you | Teaches Nia the floater and the steal (Ep 28); the moves travel to Dre (Ep 30) and win two championships (Eps 34, 38) |
-| **Book, Smoke, Zay (Got Next)** | Book: old-head post craft. Smoke: flashy LA scorer who calls his shots. Zay: fearless kid guard | — | — | See `bible/characters-season-v2.md` |
+| **Book, Smoke, Zay (Got Next)** | Book: old-head post craft. Smoke: flashy LA scorer who calls his shots. Zay: fearless young slasher (20) | — | — | See `bible/characters-season-v2.md` |
 | **Nia (17) and Dre (17)** | Raw Rowley Park streetball | Trick shots, H-O-R-S-E for popsicles, playing on chain nets on cracked asphalt | Pure joy, trash talk, the game as their private language | Their playground style returns whenever they play each other as adults |
 
 ## Characters added in the season revision
@@ -65,8 +65,8 @@ Full profiles, sample lines and GPT Image sheet prompts are in `bible/characters
 | Julian Castell | — | Executive at Nia's shoe brand | @BrandExec | Warm, smooth tenor, light Miami lilt |
 | Coach Gil Serrano | — | New High Rollers head coach; benches Dre | @HRCoach | Quiet, gravelly, faint Spanish accent; never repeats himself |
 | Booker "Book" Tillman | 41 | Captain of the Late Fees (Got Next) | @Book | Deep, amused bass, Texas vowels |
-| Isaiah "Zay" Holloway | 11 | Rowley Park kid on Dre's Got Next crew | @Zay | Quick, young, cocky; cracks when nervous |
-| Rondell "Smoke" Pryor | — | Got Next rival, First Pew #1 | @Smoke | Loud, nasal LA fast-talk |
+| Isaiah "Zay" Holloway | 20 | The Late Fees' Local (Got Next), #11; a young Gardena streetball guard | @Zay | Quick, young, cocky; cracks when nervous |
+| Rondell "Smoke" Pryor | 34 | Got Next rival, First Pew #1 | @Smoke | Loud, nasal LA fast-talk |
 | Boyet Santiago | — | Manila play-by-play (voice only) | — | Fast, booming Taglish. Filipino voice actor |
 | Vipers head coach | — | Ep 38 huddle; hands and voice only | — | — |
 
