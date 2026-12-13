@@ -3,7 +3,7 @@ Beat: | 26 | Benched **[CHANGED]** | **Scene 1, "The Pinnie" (Mon Sept 28, 2026,
 Previously: Ep 25 ended on a New York street the night of the launch. Nia had worked Dre's key off her ring, kept it, and told Julian "yes" to Manila and Tokyo. Then an unknown number called Dre: "Coleman. Gil Serrano. New head coach… We need to talk about your role." Dre, alone: "Role."
 
 ## Scene 1: The Pinnie · @HRCoachOffice · Dre, Coach Serrano (@HRCoach)
-Mon Sept 28, 2026, 9 a.m., NBA media day. The head coach's glass-walled office off the shared practice facility. Flat bright desert daylight comes through the window behind the desk. Through the glass wall, the hardwood practice court below: the floor Dre owned last season. Serrano is behind the walnut desk in a navy quarter-zip, a dry-erase marker behind his ear, a laptop open with its screen turned away from us and the sound low: the same squeak and whistle we heard behind his call in Ep 25. He doesn't get up. Dre stands in front of the desk in a black hoodie (@Dre25 alt) with a cap in his hand. **The gray pinnie is the only gray in the frame.**
+Mon Sept 28, 2026, 9 a.m., NBA media day. The head coach's glass-walled office off the shared practice facility. Flat desert daylight comes through the window behind the desk as a cool backlight (colorist: grade a stop under, Act 3 "Dre's fall", keep skin saturation). Through the glass wall, the hardwood practice court below: the floor Dre owned last season. On the wall, a rack of folded practice pinnies, **navy only**. Serrano is behind the walnut desk in a navy quarter-zip, a dry-erase marker behind his ear, a laptop **open with its screen turned away from us** and the sound low: the same squeak and whistle we heard behind his call in Ep 25. He doesn't get up. Dre stands in front of the desk in a black hoodie (@Dre25 alt) with a cap in his hand. **The gray pinnie is the only gray in the frame.**
 
 [0-3s] HOOK. Serrano, without looking up from his laptop:
 SERRANO: "Catch."
@@ -27,38 +27,39 @@ Hold on Dre with the pinnie in his hands. CUT.
 Hook: Does the max player put the gray pinnie on?
 
 ## Scene 2: The Tip · @CourtlineBooth (Ep 26 navy-and-silver dressing) · Walt (@Walt), Ren (@Ren, no lines), Dre, Coach Serrano
-Tue Oct 20, 2026, NBA opening night. **The booth's first time on camera, in one setup.** The broadcast table is built into the end of the scorer's table, right beside the end of the High Rollers bench, so one frame holds both: Walt and Ren in the foreground (Walt left, Ren right), and behind them, soft but readable, Dre in the last chair at the end of the bench in a navy warm-up shirt, elbows on his knees. Serrano stands further down the sideline, arms folded. Low and slightly behind the table: the booth is the foreground, the bench the middle layer, the bright floor and dark stands above. Navy LED on the scorer's table, arena haze, phone lights in the stands. **One set piece: the table and the bench. The game is heard, not shown.**
+Tue Oct 20, 2026, NBA opening night. **The booth's first time on camera, in one setup.** The broadcast table is built into the end of the scorer's table, right beside the end of the High Rollers bench, so one frame holds both. **Two planes only:** Walt and Ren in the foreground (Walt left, Ren right); behind them, soft but readable, Dre in the last chair at the end of the bench, the seat beside him empty, in a **navy High Rollers warm-up shirt** (silver trim, no crest; number hidden, or #7), elbows on his knees, and **Serrano standing a step in front of the end of the bench**, arms folded, back half to Dre, eyes on the floor. Low and slightly behind the table: the booth is the foreground, Dre-and-Serrano the second plane, the bright floor and dark stands above. Navy LED on the scorer's table, arena haze, phone lights in the stands. **One set piece: the table and the bench. The game is heard, not shown.**
 
-[0-4s] HOOK. Close on the strip of gaffer tape beside Walt's monitor, holding **a small framed photo of a smiling older woman**. Walt kisses two fingers and touches them to the glass.
-WALT (soft, to the photo, then pulling on his headset and going on air, one continuous turn): "Here we go, Martha. … Hello, hello, HELLO, Las Vegas! Opening night! New coach, new rotation, new pocket square, and off the bench tonight, Dre Col— and here's the tip!"
-[4-14s] Walt is mustard double-breasted suit, pocket square, all joy, leaning into the call. Ren is beside him in emerald, slim reading glasses on, writing in **a small black notebook**, and doesn't look up. On "off the bench", **her pen stops** for one beat. Then it moves again. Behind them, at the end of the bench, Dre hears his name start and get cut off. He doesn't move.
-[14-20s] The tip is **sound only**: a whistle, the crowd swell, sneakers biting the floor. The camera stays on the table and the bench. Insert, hands only: Ren's pen moving across the notebook page (nothing readable), then her glasses set down on it.
-[20-27s] Rack focus past the booth to the end of the bench. Dre, without looking up, low enough that only one man can hear:
+[0-3s] HOOK. Close on the strip of gaffer tape beside Walt's left monitor, holding **a small framed photo of a smiling older woman**. Walt kisses two fingers and touches them to the glass. His one continuous turn starts here and **runs 0-14s**: "Here we go, Martha." lands soft in 0-3s; he pulls on his headset and the sign-on runs 3-13s; "and here's the tip!" hits at 13-14s, straight into the sound-only tip.
+WALT (soft, to the photo, then going on air, one continuous turn): "Here we go, Martha. … Hello, hello, HELLO, Las Vegas! Opening night! New coach, new rotation, new pocket square, and off the bench tonight, Dre Col— and here's the tip!"
+[3-14s] Walt is mustard double-breasted suit, pocket square, all joy, leaning into the call. Ren is beside him in emerald, slim reading glasses on, writing in **a small black notebook**, and doesn't look up. On "off the bench", **her pen stops** for one beat. Then it moves again. Behind them, at the end of the bench, Dre hears his name start and get cut off. He doesn't move.
+[14-20s] The tip is **sound only**: a whistle, the crowd swell, sneakers biting the floor. The camera stays on the table and the bench. Insert, hands only: Ren's pen moving across the notebook page (nothing readable), then her glasses set down on it. **(Nia's V.O. lands here: required. See below.)**
+[20-27s] Rack focus past the booth to the second plane: Dre and, a step in front of him, Serrano's back. Walt's call ducks in the mix. Dre, without looking up, low enough that only one man can hear:
 DRE: "When?"
-Serrano, without looking at him either, eyes on the floor:
+Serrano, without turning, eyes on the floor:
 SERRANO: "Ask me in February."
-[27-30s] Dre looks up at Serrano's back. In the foreground, out of focus, Walt keeps calling a game nobody in this frame is watching. Hold on Dre. CUT.
+[27-30s] Dre looks up at Serrano's back. In the soft foreground, Ren's pen stops again: she has seen him look up (she can't hear them; she reacts to the look, not the word). Walt keeps calling a game nobody in this frame is watching. **FCPX super, large, lower third: TRADE DEADLINE · FEBRUARY.** Hold on Dre. CUT.
 Cliffhanger: "Ask me in February." Dre looks up. February is the trade deadline.
 
-Word count (live dialogue): 93 (Scene 1: 59; Scene 2: 34, of which Walt's one turn is 29).
+Word count (live dialogue): 93 (Scene 1: 59; Scene 2: 34, of which Walt's one turn is 29). Booth audio is counted as live dialogue (pending Will's sign-off).
 
-Booth: on camera (this is the Ep 26 exception). **One booth line** (Walt's single continuous turn; the Martha aside runs straight into his sign-on with no one speaking between). Ren is on camera but silent, so Scene 2 has three on-screen speakers (Walt, Dre, Serrano), within house rule 4. If the mixer splits Walt's aside and his sign-on into two turns, that's two booth lines, still within the cap.
+Booth: on camera (this is the Ep 26 exception). **One booth line** (Walt's single continuous turn, retimed to 0-14s; the Martha aside runs straight into his sign-on with no one speaking between). Ren is on camera but silent, so Scene 2 has three on-screen speakers (Walt, Dre, Serrano), within house rule 4. No second booth line: if the mixer splits Walt's aside and sign-on, that is already two, the cap, so the deadline is carried by Ren's pen and the super instead.
 
 V.O. opportunities (proposals; not in the Seedance prompt; both scenes are hindsight because Nia isn't in them):
 - Scene 1 (hindsight):
   - 0-3s: **no V.O.** The slap of the pinnie is the hook.
-  - 10-17s, under "I don't read posts. I watch film.": *"Everybody thought it was about New York. Dre told me later it was worse. It was about his feet."*
-  - 25-30s, closing over the pinnie: *"Six years he wore navy. He didn't put the gray on till the door closed."*
+  - 10-17s: **no V.O.** (The "It was about his feet" line is cut: Serrano's dialogue already says it.)
+  - 25-30s, closing over the pinnie: *"Six years he started. He didn't put the gray on till the door closed."* (The run's one explicit door line.)
 - Scene 2 (hindsight):
-  - 4-14s, over Ren writing: *"I watched opening night on a hospital TV in Gardena, sound off. My daddy made me turn it up."* (Ray is between the heart attack and bypass surgery, Oct–Nov in the calendar. This is the episode's only line of Nia, and the romance lives in it: she watched.)
-  - 14-20s: **no V.O.** The tip plays as sound. This is the scene's silence.
-  - 27-30s: **no narration.** End on Dre looking up.
+  - **14-20s, REQUIRED, over the sound-only tip:** *"South LA, my daddy's hospital room. Sound low, so he could sleep. I watched the bench."* The episode's one Nia line and its romance: after the key, she still watches him. Ray sleeps; he doesn't watch a game before February (bible).
+  - 20-27s: **no V.O.** Let "When?" / "Ask me in February." play clean.
+  - 27-30s: **no narration.** End on Dre looking up and the super.
 
 New assets needed (existing tags):
-- **@HRCoachOffice** (needed; prompt ready). The pinnie rack and the "only gray in the frame" are already in the brief. Laptop screen always turned away from camera.
-- **@CourtlineBooth** (needed; prompt ready), using the **Ep 26 navy-and-silver variant**. The gaffer-tape strip beside the left monitor is where Martha's photo goes.
+- **@HRCoachOffice** (needed; prompt ready). Location scout: **the pinnie rack is navy only** (no gray on the rack), and the laptop is **open with its screen turned away**, not closed.
+- **@CourtlineBooth** (needed; prompt ready), using the **Ep 26 navy-and-silver variant**. The gaffer-tape strip beside the left monitor is where Martha's photo goes. Update the brief's Ep 26 blocking: Serrano a step in front of the end of the bench, not further down. (@HighRollersBench is not used in Ep 26.)
 - **@Walt**, **@Ren** (needed; first on-camera use). **@HRCoach** (Gil Serrano; needed; first on-camera use).
-- **@Dre25**: the black hoodie alt (Scene 1) and a **navy High Rollers warm-up shirt** over the uniform (Scene 2; wardrobe stylist, no crest or logo).
+- **@Dre25**: the black hoodie alt (Scene 1) and a **navy High Rollers warm-up shirt** over the uniform (Scene 2; new wardrobe note, silver trim, no crest; any visible number is #7).
 - **Props:** a plain gray practice pinnie (no number, no marks); Martha's small framed photo (prop, no tag); Ren's small black notebook and slim reading glasses (prop, no tag).
-- **Sound:** the faint game-tape audio from Serrano's laptop (the same bed as behind his Ep 25 call).
+- **FCPX:** one large super, TRADE DEADLINE · FEBRUARY, in the final hold.
+- **Sound:** the faint game-tape audio from Serrano's laptop (the same bed as behind his Ep 25 call). Duck Walt under "Ask me in February."
 - No phone, no screen insert.

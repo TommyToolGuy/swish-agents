@@ -112,7 +112,7 @@ The month-by-month calendar is in `bible/calendar.md`.
 ## Format rules (every episode)
 
 1. **0:00–0:03 hook.** Open on a line, a slam, a buzzer or a reveal. No logos first.
-2. **0:03–0:50:** one scene, two at most. **90–120 spoken words total** (live dialogue).
+2. **0:03–0:50:** one scene, two at most. **90–120 spoken words total** (live dialogue, including off-camera booth and announcer audio; approved by Will). Nia's V.O. does not count.
 3. **0:50–0:60 cliffhanger.** Cut on an unanswered question, then the title card.
 4. The shot clock graphic (24 to 0) runs under tense moments. It is added in FCPX.
 5. From Ep 2 on, every episode is **two stand-alone 30-second scenes**. No conversation runs across the cut. Each scene has its own setting or moment, its own dialogue and its own ending. Scene 1 ends on a small hook; Scene 2 ends on the episode's cliffhanger.
