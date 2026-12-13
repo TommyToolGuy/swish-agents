@@ -674,7 +674,7 @@ Notes:
 
 ---
 
-## 2. Locations
+#### Trailer 2. Locations
 
 ### @RowleyPark2011 (Season 1 trailer: K1, K2, K3, K4; @PlateA_Nia10 and @PlateB_Dre10)
 Story purpose: the warmest memory in the show. The court where Nia learned to pass because nobody gave her the ball back, where Ray built Dre's jumper, where they first played for popsicles. It must be instantly the same place as @RowleyPark and @Rooftop, just younger and more worn in a different way: same court, same roof, same palms, same light pole, seven years before the promise.
@@ -744,7 +744,7 @@ Notes:
 
 ---
 
-## 3. Match plates (GPT Image edits, used as Seedance end frames, not character references)
+#### Trailer 3. Match plates (GPT Image edits, used as Seedance end frames, not character references)
 
 General method for both:
 1. Generate the pro clip first and lock the take.
