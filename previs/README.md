@@ -6,6 +6,7 @@ Grey-box blocking for checking shots before spending Seedance credits: stand-in 
 - `ep02/build_ep02_sc1.py`: builds Ep 2 Scene 1 (`ep02_sc1_previs.blend`, all three shots).
 - `ep02/build_ep02_hands.py`: cuts it down to "The Hands", the 14-second standalone (`ep02_hands_previs.blend`, Scene 1 16–30s, Will's rescript: Dre reaches to answer and the man pushes his hands down).
 - `ep02/ep02_hands_previs_animatic.mp4`: the low-res animatic of The Hands.
+- `ep02/build_ep02_lookdown.py`: builds "Dre looks down" (`ep02_lookdown_previs.blend`), a 35mm medium close-up on Dre as Nia's call lights his phone (scene 16–20s). His head drops toward the phone on his left thigh after the first buzz.
 
 ## Open in your own Blender
 Download the `.blend` file and open it. Press Numpad 0 to look through the active camera, and Space to play. Grey boxes stand in for people and props:
