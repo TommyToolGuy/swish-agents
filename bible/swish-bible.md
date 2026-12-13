@@ -88,8 +88,11 @@ The month-by-month calendar is in `bible/calendar.md`.
 - **Dates:** the flashback is Sat Aug 11 to Sun Aug 12, 2018. The present day runs from May 2026 to Mon Oct 18, 2027. "Eight years" is the rounded gap (really 7 years 9 months).
 - **Dre:** class of 2018. Signs the shoe deal on the night of Aug 11, 2018, which clears his father's debt. A prep year back East (2018–19), a pro year overseas (2019–20, never name the league or country), then the first round of the Nov 2020 draft to the High Rollers. **Never went to college.** Max extension through 2026–27; signature shoe from 2023–24 (the Ep 16 bonus is its renewal). Benched in Oct 2026, dropped by the shoe brand at the Feb 2027 deadline, a free agent from June 30, 2027 at 6 p.m. ET.
 - **Nia:** class of 2019. A prep year (2019–20), then college 2020–26, including the COVID year and an ACL redshirt in 2022–23 (**right knee**). Drafted #2 by the Seattle Rain in April 2026, traded to the Vipers. Off-season in Manila as an import, Jan–Feb 2027. Season Two is summer 2027.
-- **Coach Ray:** heart attack Fri Sept 25, 2026, then bypass surgery. Home in November, cleared to watch games in Feb 2027, at Finals Game 1 in person.
+- **Coach Ray:** heart attack Fri Sept 25, 2026, then bypass surgery. Home in November, cleared to attend games in Feb 2027 (he can watch on TV before that), at Finals Game 1 in person.
 - **Injuries:** Nia's right ankle, from Ep 36.
+- **Travel, Sept 25–27, 2026:** Ep 22's airport is Las Vegas. Dre drives Las Vegas → the South LA hospital on Friday, flies LA → JFK on Saturday for the launch, and flies home to Vegas overnight into Sunday.
+- **Nia's signature shoe:** low-cut, teal knit upper, black heel and laces, white midsole, no logo.
+- **Dre's 2025–26 season:** 78 games, about 26 points a game, one charge taken (Ep 26).
 - **Relationship:** broken up after the money fight (Ep 17). Privately together again from spring 2027. Made public by Dre courtside in Ep 37.
 - **Simone:** the arrangement lasted six weeks (late Aug to early Oct 2026). Her unfollow (Nov 2026 to Jan 2027) is V.O. only. She doesn't appear on screen after Ep 22.
 

@@ -34,3 +34,48 @@ The row's action says **DRE: "...My role."**, but its cliffhanger column says **
 
 ## Cliffhanger
 Hit (see the discrepancy above). No alternative beyond the one-word / two-word choice.
+
+---
+
+# Reconcile (final pass, Writer A)
+
+Inputs: Writer B's `script.md` and `writer-b-notes.md`, `analyst.md` (PASS, 8.3), `continuity.md` (PASS WITH NOTES, 0 blocking, dependent on Ep 24 N1), the bible, beat sheet, calendar and tags. Kept: the door-bang hook, "You wore that. Here." / "It was clean.", "That's not why I—", the silent key beat, Julian's "Sorry." and "Professionally.", Dre's thumb on decline, and Serrano's rewinding tape.
+
+**Live words: 91** (Scene 1: 40; Scene 2: 51, of which Serrano's call is 24), recounted line by line. No dialogue changed. It's one word above the floor, so the script now says: no trims in the mix without adding a word back.
+
+## Analyst notes applied
+1. **The key beat is built from two close-ups** cut in FCPX: (a) a 4s ECU of the thumbnail holding the ring's gap with the key halfway round; (b) a 3s close-up of the key sliding free and dropping flat onto her palm. The two-shot fills the rest. Silence is held over the cuts, and the ring's scrape, the bass and her breath carry the duration. The key is to be generated as a prop reference now.
+2. **"Twenty minutes later. Manila called back."** Scene 2 opens on a **new, live call**, which Julian lowers from his ear to his chest to pitch her. I dropped "Manila still holding" and the hold tone, so no call crosses the cut. Added "He waited." for Dre in the far door.
+3. **The cliff is tied to a door.** The street shot now sits just outside the loft door, which eases shut on its closer through the call and **latches on "Role."** The launch light goes out behind him. I chose the door over the hoodie pocket because it also breaks the run's "hold on Dre's face" pattern (the analyst's run note) and belongs to the 23–25 family of door thunks.
+
+## Continuity notes applied
+- **N1:** Dre's phone is in the hoodie pouch since Ep 24 (stated in the Scene 1 slug, and the call buzzes in the pouch).
+- **N4:** the hold is dropped (above).
+- **N5:** Serrano is "in Las Vegas, watching tape late on a Saturday night", not midnight.
+- **N6:** retimed. The walk is 12-17s, Serrano's call 17-28s and "Role." 28-30s.
+- **N7:** the street is a new **@ShoeLaunchNY street variant** (the sidewalk just outside the loft door, one shot). No new tag; the location scout adds it.
+- **N8:** the key travels loose with Nia, not tied to this blazer (in the asset note).
+- **N9:** logged in the knowledge state. Dre doesn't hear the Manila and Tokyo terms.
+- **N10:** the word-floor warning is in the script.
+- **N11:** the airport V.O. is placed here "and nowhere else in the season".
+- **Travel:** Dre flies home to Vegas overnight Sat into Sun, off screen.
+
+## Writer B's changes: accepted or rejected
+| B change | Decision | Reason |
+| --- | --- | --- |
+| Two fingers flicked at the mark | **Accept** | "That" needs a target the camera can see. |
+| "Ray said go get me, so you came." → "My daddy said go get me. So you came." | **Accept (pending Will's sign-off)** | Nia never calls him "Ray" on screen. The possessive is the knife. The event is unchanged. |
+| "It takes too long, and she doesn't stop." | **Accept, re-staged** | Kept as character. Now rendered as two close-ups plus sound, not a 10s continuous hand action. |
+| Julian: "...Sorry." | **Accept** | One word makes him a person. |
+| "a thin hold tone leaks from it" (Manila still holding) | **Reject** | It threads one call across the cut. Replaced by "Twenty minutes later. Manila called back." |
+| "She says it to Julian, and it's meant for the door." | **Accept** | The subtext note the builder needs. |
+| Thumb on decline, stops | **Accept** | It shows "for once". |
+| "Yeah. Who's this?" → "Yeah." | **Accept** | Dre's register. The picture carries the rest. |
+| Serrano's tape and rewind squeal, "Click. No goodbye." | **Accept** | Gives Serrano a world in a phone call. Ep 26 now uses the same bed. |
+| "Role." plus the foreign-word delivery note | **Accept (pending Will's sign-off)** | It matches the row's cliffhanger column ("repeats one word"). Fallback "...My role." (92 words). |
+
+## Decisions for Will (this episode)
+- **"Role."** (one word) over "...My role.": **pending Will's sign-off.** Record it in the beat sheet (row 25 contradicts itself).
+- **"My daddy said go get me. So you came."** over the row's "Ray said go get me, so you came.": **pending Will's sign-off.** The season tracker's Coach Ray thread should be updated to match.
+- **Booth and phone audio count toward 90–120:** **pending Will's sign-off** (Serrano's 24 phone words are in the 91).
+- New asset: the **@ShoeLaunchNY street variant**. Prop canon: the condo key (brass, worn navy rubber head, no marks).

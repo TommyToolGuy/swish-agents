@@ -38,3 +38,50 @@ Read: the role file, `bible/swish-bible.md`, `bible/beat-sheet.md` (house rules 
 
 ## Cliffhanger
 Hit exactly: Coach Ray tells Dre, "Go get her." The breath from the phone makes it a question in two directions: will he go, and what will she do with having heard it? No alternative proposed.
+
+---
+
+# Reconcile (final pass, Writer A)
+
+Inputs: Writer B's `script.md` and `writer-b-notes.md`, `analyst.md` (PASS, 8.6), `continuity.md` (PASS WITH NOTES, 0 blocking), the bible, beat sheet, calendar and tags. Everything that earned the PASS stays: the THUNK hook, the trap made audible, the first ring, the humor before the turn, "Yeah. I did.", the wrist hold and the breath.
+
+**Live words: 100** (Scene 1: 56; Scene 2: 44), recounted line by line. No dialogue changed in this pass.
+
+## Writer B's changes: accepted or rejected
+| B change | Decision | Reason |
+| --- | --- | --- |
+| Dre cruising in the slow lane, then taking the westbound ramp on "Let me drive" | **Accept** | Fixes my logic slip (he had no reason to be heading west before the call) and makes the turn his answer. |
+| "He doesn't take his eyes off the road" cut; "one line each, no cutaways" | **Accept** | Keeps the exchange tight for the clip. |
+| "without scrolling: her thumb knows where it is" | **Accept** | Behavior, not a line. |
+| "Don't promise me anything." → "Don't promise me." | **Accept** | Shorter, sharper, more Nia; leaves Dre the last and longest line. |
+| The jet moved to the side window | **Reject (jet cut entirely)** | Analyst note 2: her plane hasn't pushed back, so any jet reads as hers. The light leaving his face says "opposite directions" alone. |
+| Vending-machine coffee by his foot | **Accept** | Hours in a chair, told by an object. |
+| "Son." → "Boy." | **Accept (pending Will's sign-off)** | Ray's own word for Dre, said to his face; "Son." is banked for Ep 36. Added the delivery note (low, soft, not sharp). |
+| Hand stays on Dre's wrist through "Go get her", then lets go | **Accept** | The blessing is in the hand; no extra line. |
+| No narration over the closing breath (fallback kept) | **Accept** | The breath is her V.O. |
+
+## Analyst notes applied
+1. **Intercut split into two prompts.** Scene 1 is now written as Prompt A (@PlaneCabin only) and Prompt B (@DreCar only), intercut in FCPX.
+2. **The @RowleyPark insert is dropped.** Ray and the kid are audio only.
+3. **The sun move is light on his face.** He is front-lit through the windshield, and on the ramp the light swings off his face, the car goes cool and the sun becomes a flare in the rear-view mirror.
+4. **"About two minutes after"** Ep 22's freeze, not "seconds". She walked on with the phone at her ear. The optional V.O. "I don't remember walking onto that plane." is offered as an alternative.
+5. **The jet in the window is cut.**
+6. **The breath is protected in the mix,** with a sound note under the cliff: clear the room tone, duck the monitor beep, keep the breath dry and close with phone-speaker EQ.
+
+## Continuity notes applied
+- **N1 timing:** fixed as above.
+- **N2 cabin sound:** a cabin bed (engine whine, a seat-belt chime) runs under Nia's side of the call, loudest under "I'll be with him before you land". The V.O. must not have her notice the clue.
+- **N3 at most three on-screen speakers:** with the insert gone, Scene 1 has two (Nia, Dre).
+- **N4 caller ID:** kept as the deliberate Ep 2 mirror, with a blank-glow fallback. **Flagged for Will.** The phone on the blanket is now written as a small glow, not a second readable insert.
+- **N5 Ep 22 wardrobe:** pull it from the footage into `wardrobe.md` before the build (restated in assets).
+- **N6 @GreenRoom:** the insert is re-dressed as a New York launch backstage (teal accents, the low-cut signature shoe on a rack, no bulb-mirror wall). It explicitly says not to use @GreenRoom as-is.
+- **N7 time:** Scene 2 is about 8:30 p.m. PT, now in the slug.
+- **N8 "Boy.":** logged as pending. **N9:** "four months" stays out of everything; it's about two to three months since the Ep 17 breakup.
+- **N10 hospital place:** a public hospital in South LA, now in the slug. Ep 26's V.O. is fixed to match. `calendar.md` Sept 25 says Dre "drives the four hours to Gardena". Read it as "to Gardena-area LA" or change it to "to the hospital in South LA" (bible edit for Will).
+- **Ep 22's airport is Las Vegas.** The slug now places the freeway outside Las Vegas and the curb at the Las Vegas airport. Dre drives Vegas to LA on Friday (here), flies out of LA on Saturday (Ep 24) and flies home overnight Sat into Sun (Ep 25, off screen).
+
+## Decisions for Will (this episode)
+- **"Boy."** (not "Son."): **pending Will's sign-off.** "Son." is banked for Ep 36.
+- **The NIA caller-ID insert** as Ep 23's one exception under house rule 5. Fallback: a blank glow.
+- **Booth and phone audio count toward 90–120:** **pending Will's sign-off** (Ep 23's 100 includes 23 phone and PA words).
+- Bible: the hospital is in South LA (and the calendar's "to Gardena" wording).

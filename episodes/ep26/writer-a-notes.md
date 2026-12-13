@@ -34,3 +34,53 @@ Read: everything listed in `episodes/ep23/writer-a-notes.md`, plus my Ep 24 and 
 
 ## Cliffhanger
 Hit exactly: "Ask me in February." Dre looks up. February is the trade deadline, which Ep 27 opens on (Thu Feb 4, 2027).
+
+---
+
+# Reconcile (final pass, Writer A)
+
+Inputs: Writer B's `script.md` and `writer-b-notes.md`, `analyst.md` (PASS, 8.0, plus the run review), `continuity.md` (PASS WITH NOTES, 0 blocking), the bible (Coach Ray timeline), the beat sheet, the calendar (Sept 28, Oct–Nov, Oct 20) and tags. Kept: "Catch." and the late hands, the stats argument, "I don't read posts. I watch film." / "I did.", "Gray's not my color." / "It is now.", Walt's pocket-square sign-on over "Dre Col—", Ren's pen stop, and the game heard, not shown.
+
+**Live words: 93** (Scene 1: 59; Scene 2: 34, of which Walt's one turn is 29), recounted line by line. No dialogue changed.
+
+## Analyst notes applied
+1. **The Nia V.O. is mandatory, and fixed.** It's marked REQUIRED in Scene 2: *"South LA, my daddy's hospital room. Sound low, so he could sleep. I watched the bench."*
+   - **"Gardena" → South LA,** to match Ep 23's hospital.
+   - **Ray no longer watches.** He sleeps, and Nia watches alone, because the bible has him cleared to watch games only in Feb 2027.
+   - **Moved from 4-14s to 14-20s** (over the sound-only tip), because Walt's retimed turn now fills 0-14s and the two would collide. The tip is no longer silent, but its picture and sound still play.
+   - "I watched the bench." keeps the romance: after the key, she still watches him.
+   - Cut the "It was about his feet" line, as the analyst asked.
+2. **Serrano is within earshot.** He stands a step in front of the end of the bench, back half to Dre, arms folded, eyes on the floor. The frame is now two planes (the booth, then Dre-and-Serrano), and the empty seat beside Dre marks the last chair. Walt ducks in the mix under "Ask me in February."
+3. **"February" is made audible as a deadline: Ren's pen plus a super,** not Walt's second line. Walt's turn already reads as two booth lines if the mixer splits the Martha aside from the sign-on (continuity's own count, and the 0-14s retime effectively splits it). A deadline line would then be a third, over the cap. So, in the final hold, Ren's pen stops again, reacting to Dre **looking up** and not to the word (she can't hear it: continuity N10), and a large FCPX super reads **TRADE DEADLINE · FEBRUARY**. Ep 27's writers can echo the super at their top.
+4. **Walt's 29-word turn is retimed to 0-14s:** "Here we go, Martha." at 0-3s, the sign-on at 3-13s, and "and here's the tip!" at 13-14s, straight into the tip.
+
+## Continuity notes applied
+- **N1:** Serrano's blocking (above). The @CourtlineBooth brief's Ep 26 blocking is to be updated.
+- **N2:** the retime (above).
+- **N3:** **no gray pinnies on the rack.** The rack is navy only, and the laptop is open with its screen turned away (asset note for the location scout).
+- **N4:** a grade note (a stop under, the window as a cool backlight, skin saturation kept).
+- **N5:** the stats are logged as canon, unchanged.
+- **N6:** the **navy warm-up shirt** is a new wardrobe note on @Dre25: silver trim, no crest, number hidden or #7.
+- **N7:** @HighRollersBench is not used in Ep 26 (in the assets).
+- **N8:**
+  - (a) Gardena is fixed.
+  - (b) Ray isn't watching.
+  - (c) "Six years he wore navy" → *"Six years he started. He didn't put the gray on till the door closed."* (the run's one explicit door line). The narration agent should confirm he started all six seasons (2020–21 to 2025–26); if not, use "Six years in navy, and starting."
+- **N10:** handled (Ren reacts to the look).
+
+## Writer B's changes: accepted or rejected
+| B change | Decision | Reason |
+| --- | --- | --- |
+| Serrano's laptop tape audio, stopped to talk and restarted to dismiss | **Accept** | His habit, and the sound ties Ep 25 to Ep 26. The screen is turned away. |
+| "So who starts?" → "Then watch it again." / "I did." | **Accept** | Dre confident and wrong. "I did." ends the argument and pays "I watched your tape. All of it." |
+| "I need five guys who guard" (profile line, word for word) | **Accept** | Canon voice. |
+| "this building is LOUD" → "new pocket square" | **Accept** | It's Walt, not any announcer, and two words shorter. |
+| Ren's pen stops on "off the bench" | **Accept** | Her character in one beat; it plants Ep 27's COLEMAN: UNPROVEN. |
+| Removed the 27-30s "He started counting" V.O. | **Accept** | A line that says "counting" answers the cliff. The super does the job without narration. |
+| B's Alt 1 (Ren's pen stops again on "February") | **Accept, modified** | It's the user-preferred fallback once Walt's line is ruled out. It reacts to Dre's look, not the word, per continuity N10. |
+
+## Decisions for Will (this episode)
+- **Booth audio counts toward 90–120:** **pending Will's sign-off** (Walt's 29 words are in the 93).
+- The deadline is carried by Ren's pen plus the **TRADE DEADLINE · FEBRUARY super**, not Walt's proposed second booth line. Reverse this only if Will counts Walt's Martha-plus-sign-on as one booth line.
+- Bible: change Ray's "cleared to watch games in Feb 2027" to "cleared to attend games", or keep it and keep Ray asleep, as written.
+- New wardrobe: Dre's navy High Rollers warm-up shirt.
