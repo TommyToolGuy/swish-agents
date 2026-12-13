@@ -89,6 +89,33 @@ No subtitles, no text. No phone visible in frame, only its light.
 Audio: no music, no score, no soundtrack. Natural ambient sound only: cabin hum, road, the phone's buzz.
 ```
 
+### "Dre looks down" v2 (4–6s): fixes for Will's first take
+Will's take 1 (Dec 13) had two problems:
+- Dre sat in the **middle** seat, centered, with empty seats on both sides.
+- The rear window showed the **same yellow house, static**, so the car read as parked.
+
+v2 puts him in the right rear seat against the door, makes the street visibly move, and removes Ep 1's house: the car has already driven a few blocks.
+
+**References:**
+- **@Dre17Hoodie**
+- **@SUVBackSeat2018**
+- **@PrevisLookDown,** for timing and head movement only, not framing.
+- **Optional @Ep1Dre073,** for face continuity.
+
+```
+Vertical 9:16, photorealistic cinematic, 35mm film grain, soft hazy early-morning light through dark tinted glass. Use @PrevisLookDown only for the timing and the head movement, not for the framing. Location @SUVBackSeat2018: the rear seat of a black SUV that is DRIVING at a steady 25 miles per hour down a residential street a few blocks from where it started. @Dre17Hoodie, the 17-year-old boy, sits in the RIGHT rear seat, against the door, NOT in the middle: his right shoulder is close to the door panel and the tinted side window at the left edge of the frame. The empty middle seat and the far seat's headrest are visible on the right side of the frame. Medium close-up from between the front seats, angled toward his side of the car, 35mm lens, shallow depth of field, focus on his face; he sits slightly left of center in the frame. Plain soft-black heavyweight fleece pullover hoodie, hood down, short fade with a fuller curly top, no jewelry, rich natural dark skin tones. The car is moving the whole time: through the side window at the left edge of the frame, palm trunks, power poles and parked cars streak past continuously; through the rear window behind him, a different stretch of street (gray and beige stucco houses, chain-link fences, palms, power lines, no yellow house) pulls steadily away and shrinks into the haze, and nothing in the rear window stays in the same place. Bands of warm sun and tree shadow sweep across his face and hoodie every second or two, and the cabin sways gently with the road. Inside, the cabin is cool, deep shadow with no lights on.
+[0-0.6s] He sits still, looking straight ahead, jaw set, eyes forward, the street moving behind him.
+[0.6-1.4s] A phone buzzes once on his left thigh, just below the frame. A cold, faint plum-white glow comes up from below and lights the underside of his chin and the front of the hoodie. His eyes drop first, then his head tips down about thirty degrees and turns slightly toward the middle seat, to the light on his left thigh.
+[1.4-4s] Hold: he looks down at the glow, still, mouth closed, the cold light on his face, the street still sliding past the windows. The phone buzzes again. He doesn't look away.
+No subtitles, no text. No phone visible in frame, only its light.
+Audio: no music, no score, no soundtrack. Natural ambient sound only: cabin hum, road, the phone's buzz.
+```
+
+**Checks for this take:**
+- He's against the door on the left of the frame, with the empty middle seat on the right.
+- The street keeps moving in both windows, and there's no yellow house.
+- The glow comes from his left thigh, toward the middle seat.
+
 ### "The Hands" (14s, scene 16–30s)
 **References:**
 - **@PrevisHands** = `previs/ep02/ep02_hands_previs_animatic.mp4` (motion and framing only)
