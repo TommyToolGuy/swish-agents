@@ -106,3 +106,21 @@ All prompts below are written: characters and wardrobe in `reference/new-assets/
 | @ArenaServiceCorridor | location | 37 Sc 1 | optional, or an @ArenaTunnel dressing |
 
 No tag needed: the Vipers coach (hands and voice only), Boyet (voice), phone UIs (FCPX), Martha's photo and Ren's notebook (props), the ring engraving (FCPX or a GPT Image macro), the young-Ray photo (a GPT Image prop).
+
+## Season 1 trailer (basketball inserts)
+
+Prompts: `reference/new-assets/kids-2011.md`, `reference/new-assets/trailer-assets.md`; video prompts in `trailer/seedance.md`. Never attach a kid sheet and a teen or adult sheet to the same clip.
+
+| Tag | Type | Used in | Status and notes |
+| --- | --- | --- | --- |
+| @Nia10 | character | Season 1 trailer (2011 flashback) | needed. Prompt in `reference/new-assets/kids-2011.md`; generate as an edit of @Nia17 |
+| @Dre10 | character | Season 1 trailer (2011 flashback) | needed. Oversized #7 with no name; edit of @Dre17 (after the curly-top update) |
+| @CoachRay2011 | character | Season 1 trailer (2011 flashback) | needed. Early 50s, less gray, fuller build, same maroon polo and whistle; edit of @CoachRay |
+| @RowleyBoys2011 | character (group) | Season 1 trailer (K1, K4) | needed. Three boys 11–13: heavy-set in faded blue tee (the swiper and K4 defender), lanky in black tank over white tee, compact in gray tee. Prompt in `reference/new-assets/trailer-assets.md` |
+| @RoadTeamW | character (pair) | Season 1 trailer (P1) | needed. White with charcoal trim, numbers only: guard #14 (5'10"), center #44 (6'5") |
+| @RoadTeamM | character (pair) | Season 1 trailer (P2, P3) | needed. Same kit: wing #9 (6'6"), big #31 (7'0") |
+| @RowleyPark2011 | location | Season 1 trailer (K1–K4) | needed. Day and late-afternoon versions; old bent rims with chain nets, faded court, unrusted AC unit |
+| @ArenaHighRollers | location | Season 1 trailer (P2, P3) | needed. Game-night navy-and-silver dressing of @Arena, home crowd in navy |
+| @RowleyParkGolden2018 | location | Season 1 trailer (T1, T2) | optional. Only if the night plate won't relight |
+| @PlateA_Nia10 | match plate | Season 1 trailer (K4 end frame) | needed after P1. Edit of P1's crossover frame |
+| @PlateB_Dre10 | match plate | Season 1 trailer (K2 end frame) | needed after P2. Edit of P2's release frame |
