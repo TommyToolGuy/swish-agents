@@ -58,7 +58,7 @@ Full profiles, sample lines and GPT Image sheet prompts are in `bible/characters
 
 | Character | Born / age | Role | Tag | Voice direction (ElevenLabs) |
 | --- | --- | --- | --- | --- |
-| Walt Fennimore | 1958 | Courtline play-by-play; coached 16 years at a historically Black college. Talks to his late wife Martha ("Martha, you seeing this?"). "Walter" is said once (Ep 39) and mentioned once (Ep 36). | @Walt | Warm Southern baritone, preacher's cadence; climbs to a joyful near-squeal on big plays |
+| Walt Fennimore | 1958 | Courtline play-by-play; Italian-American from South Philadelphia; coached 16 years at a small Catholic college in Philadelphia. Talks to his late wife Martha ("Martha, you seeing this?"). "Walter" is said once (Ep 39) and mentioned once (Ep 36). | @Walt | Warm South Philly baritone, Sunday-dinner cadence; climbs to a joyful near-squeal on big plays |
 | Renata "Ren" Whitcomb | 1975 | Courtline analyst, Hall of Fame wing from Gary, Indiana (1997–2008, three Finals, no titles). "Respectfully? No." Keeps a notebook. | @Ren | Low, measured alto, flat Midwestern vowels; lowers her voice instead of raising it |
 | Maria Estela "Tala" Macaraeg | spring 1998 (mid-Feb to April) | Elite Filipina guard, #8 for the Malabon Mariners; Nia's rival turned friend | @Tala | Bright, quick Taglish; drops and slows when serious. Filipino voice actor |
 | Lola Ising | — | Tala's grandmother (Ep 29) | @LolaIsing | Tagalog only; soft, teasing, absolute. Elderly Filipina voice |
