@@ -39,3 +39,33 @@ Read: as for Ep 28, plus Lola Ising's profile, Julian Castell's profile, the @Ba
 
 ## Cliffhanger
 Hit exactly: she closes her fist on the key; "And do what?" hangs on the line.
+
+---
+
+# Reconcile (final pass, Writer A)
+
+Inputs: Writer B's `script.md` and `writer-b-notes.md`, `analyst.md` (PASS, 8.4), `continuity.md` (PASS WITH NOTES, 0 blocking), the run review in `ep30/analyst.md`. **No dialogue changed.**
+
+**Live words: 97** (Scene 1: 40, Lola 13; Scene 2: 57, Julian 6). Corrected from B's 98 (continuity N1: Scene 2 is 57). "Ten all. Last one." stays: it's the only stakes in Scene 1.
+
+## Analyst notes applied
+1. **Nia defends the floater correctly and still loses.** She doesn't bite on the walking-pace dribble, doesn't lunge on the burst, arrives in position with a hand up, and the floater goes over her anyway from the waterline. This is the floater's hero frame; Ep 28's plays at real speed.
+2. **Scene 1 is two generations:** A (0-16s: plate, banter, check, blackout and relight, "Y'all just do this?") and B (16-30s: the possession, the mano, Tala's line), cut on the relight's settle. **In B, the tricycle headlight is the key light** (low, warm, directional, raking the waterline); the phones are fill.
+3. **The cliff:** her **thumb rubs the worn navy rubber head once** before the fist (B's Alt 1). Julian's "The brand remembers." is directed as **a friend's warning**, and "And do what?" as a real question. **No V.O. after "Cancel Tokyo."** (22-30s marked).
+
+## Continuity notes applied
+- **N1:** the count is 97.
+- **N3:** **Tala's Scene 2 wardrobe is written out:** same oversized faded tee, cargo shorts and basketball shoes, the black sleeve still on her left knee, the headband off, the bucket hat on. Nia: same practice tee and teal shorts under the jacket.
+- **N4:** the warm-up jacket is from the @Nia24Manila sheet (registry: add Ep 29). "Comets" removed from the stage text.
+- **N5:** **"dozens" everywhere:** the picture, the relight V.O. ("Here, dozens of them gave the court back.") and the brownout variant. The Manila notes in `characters-season-v2.md` §5 still say "two hundred"; bible wording to follow.
+- **N2, N6–N9:** no change needed (mano placement approved; résumé vague; the barangay name and Dinukot/Inagaw left open).
+
+## Writer B's changes: accepted or rejected
+| B change | Decision | Reason |
+| --- | --- | --- |
+| Scene 1 ends on Tala's line after the mano | **Accept** | The scene ends on a question; continuity approved the mano there. |
+| Cut "Ate na pala ako." | **Accept** | The smile and the hat tip do it, with one less unreviewed Tagalog line. |
+| "They're saying he's finished." → "TV says he's finished." | **Accept** | Answers "Sa TV." in Tala's frame. |
+| Possession logic (Tala's ball) | **Accept** | It was wrong in my draft. |
+| Alt 1, the thumb on the rubber head | **Accept** | Analyst note 3. |
+| Contingency line for "Inagaw" | **Not in the script** | Only if the native-speaker review flips Boyet's word (decisions file). |
