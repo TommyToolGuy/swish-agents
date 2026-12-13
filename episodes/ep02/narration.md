@@ -6,7 +6,7 @@ Sources: `script.md` (FINAL), `writer-a-notes.md` (Reconcile), `analyst.md`, `co
 
 ---
 
-**Scene 1: The Back Seat** (hindsight)
+**Scene 1: The Back Seat** (hindsight) *(rescripted Dec 13: Dre reaches to answer and is stopped)*
 Cut from the prompt: nothing. No Nia line moves to V.O. The old Ep 2 Scene 1 cut ("Okay, Dre. I'm here.") belonged to the SUV scene that's now in the locked Ep 1 and is retired here.
 
 | Time | On screen | Audio |
@@ -14,10 +14,10 @@ Cut from the prompt: nothing. No Nia line moves to V.O. The old Ep 2 Scene 1 cut
 | 0–3s | Hook. Through the tinted rear glass, Nia sprints at us, close, empty hand reaching. Dre's head is a soft shape in the foreground. | Live (muffled, through the glass): "Dre!" **No V.O.** |
 | 3–11s | She recedes. Focus racks to Dre. His eyes slide to his right shoulder, stop, and come back. | **No V.O.** Engine and tires. Her mouth moves; we hear nothing. |
 | 11–16s | She stops dead, steps toward the curb, passes behind his head and doesn't come out. Empty street. | **No V.O.** Tires, engine, nothing else. *(The scene's required silence.)* |
-| 16–19s | Insert: the phone lights on his thigh and buzzes. His eyes drop to it. His hand doesn't. | NIA (V.O.), *optional*: My phone was back with the bike. I'd left it in the street. |
-| 19–24s | The hand with the gold watch takes the phone without looking at it and sets it face down. | Live: MAN: "No calls. No distractions." |
-| 24–27s | Phone face down, still buzzing, a halo of light leaking across the leather. Six inches from his hand. | NIA (V.O.): He told me, years later, he counted every one. |
-| 27–30s | The fingertip lifts and presses flatter. The buzz stops and the halo dies. Silence. Then the light leaks out again and the buzz starts. | **No V.O.** Clean: the buzz dying, dead air, the relight, the new buzz. CUT. |
+| 16–19s | Insert: the phone lights on his left thigh, Nia's call. His eyes drop to it. | NIA (V.O.), *optional*: My phone was back with the bike. I'd left it in the street. |
+| 19–24s | He picks it up to answer. The hand with the gold watch reaches back and pushes his hands and the phone down. | Live: MAN: "No calls. No distractions." |
+| 24–27s | The hand lifts away. His hands stay pushed down over the phone; it keeps ringing between his fingers. | NIA (V.O.): He told me, years later, he counted every one. |
+| 27–30s | The ringing stops and the screen dims. Silence. Then it lights again under his fingers. | **No V.O.** Clean: the buzz dying, dead air, the relight, the new buzz. CUT. |
 
 **Mirror (marked for the editor):** Scene 1 ends on *his* phone, face down in the morning car, lighting up again. Scene 2 opens on *her* phone, ringing out under the floodlight that night. It's the same gesture at both ends of the day, not one continuous call. Hard cut, no super. Her first line in Scene 2 ("I called eleven times. Then I stopped counting.") bridges the hours.
 

@@ -193,3 +193,7 @@ Levels are LUFS short-term unless marked "pk" (dBFS peak). "—" means nothing o
   4. Approve the departure from "one music bed across the minute" (#1) and the music-level wording in `creative-references.md` (#2).
   5. Approve the "Dre!" word-count ruling (#17).
 - **Season library (new, from this episode):** `SWISH_LOGO` (every title card) and `EP02_CABIN_BG` (with its phone-speaker air layer, for any return to this car, including the Eps 31/33 watch reveal). These sit alongside the foley artist's `ROWLEY_CHAIN_OLD`, `ROWLEY_NIGHT_BG`, `DRE_PHONE_2018` and `VICTOR_WATCH`.
+
+> **Rescripted Dec 13 (Will), from 16s on:** the phone rests screen up on Dre's LEFT thigh. Dre picks it up to answer, and the man's hand pushes Dre's hands and the phone back down. The phone is never turned face down. Revisit any cue below that assumes the flip or a face-down phone.
+
+Re-time: the man's line now plays while his hand holds Dre's down (about 22–26s). The phone buzzes muffled under two hands. The 27–29.2s near-silence is now the call ringing out under his fingers, then the relight and buzz.

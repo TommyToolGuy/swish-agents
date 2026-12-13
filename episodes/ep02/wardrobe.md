@@ -57,3 +57,7 @@ Tag if used: **@Nia17WhiteTee** (wardrobe, Ep 2 Sc 1 and any Aug 12, 2018 flashb
 2. **Nia's shoes in Scene 1** are never visible in the locked frames. "Worn white high-tops" is a proposal; at rear-window size it will hardly read, so it is safe to leave out of the prompt.
 3. **Dre's pants:** the script says "plain dark pants". This file uses **plain black straight-leg jeans** to agree with `Dre17-black-hoodie.md`. Dark joggers would also work if you prefer, as long as they have no stripes.
 4. **Man's cuff:** the script says "a charcoal suit cuff". That is the sleeve. The shirt cuff under it is **black** (from his sheet), as the hand panel locks it.
+
+> **Rescripted Dec 13 (Will), from 16s on:** the phone rests screen up on Dre's LEFT thigh. Dre picks it up to answer, and the man's hand pushes Dre's hands and the phone back down. The phone is never turned face down. Revisit any cue below that assumes the flip or a face-down phone.
+
+Dre's hands are now the focus at 19–28s: a bare left wrist and no rings, with the fleece cuffs visible. The man's watch hand lands over Dre's knuckles.

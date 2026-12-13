@@ -165,3 +165,7 @@ Apply the wording fixes in section 6 first. Then run short, cheap tests of the r
 | 8 | Optional | The watch "on a gold link bracelet". |
 
 No new tags are needed. @Dre17Hoodie, @VictorHand and @SUVBackSeat2018 are already registered as "prompt ready". @Nia17WhiteTee stays unregistered unless it's used.
+
+> **Rescripted Dec 13 (Will), from 16s on:** the phone rests screen up on Dre's LEFT thigh. Dre picks it up to answer, and the man's hand pushes Dre's hands and the phone back down. The phone is never turned face down. Revisit any cue below that assumes the flip or a face-down phone.
+
+Visual checks for the new beat: Dre's hands reach first; the man's light-skinned hand arrives second; there's no phone flip; the screen is visible 16–22s, then glows between Dre's fingers.

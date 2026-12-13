@@ -151,3 +151,7 @@ The trailer promises **"New episodes daily"**, so Ep 2 is **day 2**, the day aft
 1. **Trailer and teaser labels are stale.** `reference/trailer.md` cites "Ep 2 Sc 1" for the chase (trailer 0:00 and 0:07, teaser 0:00). That footage is now in the **locked Ep 1**. Relabel before anyone cuts from it, or the editor will look for a shot that isn't in Ep 2.
 2. **Clips 1 and 2 wait for Scene 1.** None of its three assets is generated yet. Re-check every timecode above against the locked Ep 2 cut, especially if the oner falls back to the 11s cut (Clip 1 then ends on the cut, which still works).
 3. **The optional 16–19s V.O.** changes Clip 2's captions (see its notes).
+
+> **Rescripted Dec 13 (Will), from 16s on:** the phone rests screen up on Dre's LEFT thigh. Dre picks it up to answer, and the man's hand pushes Dre's hands and the phone back down. The phone is never turned face down. Revisit any cue below that assumes the flip or a face-down phone.
+
+Clip 2 "The Flip" becomes **"The Hands"** (19–26s): Dre reaches to answer, and the hand with the gold watch pushes him down: "No calls. No distractions." Same spoiler rules: never refer to the man.

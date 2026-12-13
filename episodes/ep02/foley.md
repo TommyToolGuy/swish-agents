@@ -115,3 +115,7 @@ As filmed, so sync every contact to the footage. Times are ≈ and the action is
 3. **The Seedance clips will carry generated "natural ambient sound".** Replace it wholesale in Sc 1: generated audio will probably put street sound or footsteps through the glass and break decision 1. In Sc 2, use the generated audio as a guide track only. Seedance's ball and net sounds won't be the old chain.
 4. **No call-ended beep** at Sc 2 ≈4s, and **no ringtone** in Sc 1 (vibrate only). Both avoid recognisable branded tones and keep each phone's sound to one idea.
 5. The brief mentions the SUV turning a corner. The FINAL script and the asset are a **straight street with no corner**, so there's no turn, no indicator and no cornering tire load.
+
+> **Rescripted Dec 13 (Will), from 16s on:** the phone rests screen up on Dre's LEFT thigh. Dre picks it up to answer, and the man's hand pushes Dre's hands and the phone back down. The phone is never turned face down. Revisit any cue below that assumes the flip or a face-down phone.
+
+New cues: both hands grabbing the phone (fleece cuffs, a quick denim scuff), the man's palm landing over Dre's knuckles (a soft, heavy skin-on-skin press, with the watch bracelet clinking against Dre's hand), the phone buzzing muffled under two hands on denim. Drop the phone-on-leather set-down.
