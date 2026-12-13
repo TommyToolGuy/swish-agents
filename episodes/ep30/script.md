@@ -3,12 +3,12 @@ Beat: | 30 | Get Up **[CHANGED: merges old 28 Home and 29 The Grind]** | (Wed Fe
 Previously: Ep 29 ended under the sari-sari store's bulb in Malabon. Tala had called Nia's boyfriend slow and told her, "Walang iwanan." Nia told Julian, "Cancel Tokyo." He asked, "And do what?" She took Dre's condo key out of her pocket and closed her fist on it.
 
 ## Scene 1: The Couch · @DreCondo · Nia, Dre; Walt (audio, from the TV)
-Wed Feb 17, 2027, about 4 p.m., Las Vegas. Thirteen days since the deadline. The high-rise condo, black and cream, the framed jersey on the wall, **the blinds down**: hard desert daylight leaks through the slats in thin bars. The only other light is the TV's glow (we never see the screen; it faces away from us), playing the *Courtline Tonight* segment on a loop. Takeout containers on the coffee table, and **the plain black shoe box from Ep 27, lid still on, unopened.** Dre on the couch in the black hoodie (@Dre25 alt), hood up, not moving. Nia arrives straight from the airport: @Nia24 in the oversized gray hoodie and black joggers, a travel bag on her shoulder.
+Wed Feb 17, 2027, about 4 p.m., Las Vegas. Thirteen days since the deadline. The high-rise condo, black and cream, the framed jersey on the wall, **the blinds down**: hard desert daylight leaks through the slats in thin bars. The only other light is the TV's glow (we never see the screen; it faces away from us), playing the *Courtline Tonight* segment on a loop. Takeout containers on the coffee table, and **the plain black shoe box from Ep 27, the lid put back on** (he opened it once, in the locker room, and hasn't since; the shoes are inside, never worn). Dre on the couch in the black hoodie (@Dre25 alt), hood up, not moving. Nia arrives straight from the airport: @Nia24 in the oversized gray hoodie and black joggers, a travel bag on her shoulder.
 
-[0-3s] HOOK. ECU: **the brass key with the worn navy rubber head** slides into the deadbolt. It turns. CLACK. The payoff of Eps 25 and 29, in one sound.
-[3-9s] The door swings in on dark and bars of daylight. From the TV, mid-loop, Walt at full joy:
-WALT (audio, from the TV): "Finished? The man is twenty-six! I got neckties—"
-Nia's hand finds the remote on the counter. Click. The TV dies mid-word. Silence, and the slats of light.
+[0-3s] HOOK. ECU: **the brass key with the worn navy rubber head** slides into the deadbolt. Under it, muffled through the closed door, the loop is already running, Walt at full joy, one turn that starts here and clears as the door opens:
+WALT (audio, from the TV, muffled, then clear): "Finished? The man is twenty-six! I got neckties—"
+The key turns on "twenty-six": CLACK. The payoff of Eps 25 and 29, in one sound, landing on the word that called him finished.
+[3-9s] The door swings in on dark and bars of daylight, and Walt is suddenly loud in the room. Nia's hand finds the remote on the counter. Click. The TV dies on "neckties—". Silence, and the slats of light.
 [9-16s] Dre doesn't turn around.
 DRE: "There's one key to that door."
 NIA: "I know."
@@ -35,12 +35,12 @@ DRE: "You said I was late."
 RAY: "Boy ain't never been early in his life."
 Dre stands and holds out his hands for the ball. Nia tucks it tighter under her arm.
 DRE: "Ball?"
-NIA: "Not today. Defense."
+NIA: "Earn it."
 [9-17s] **The drill (purpose: the scorer learns to guard; Nia teaches with Tala's move).** Nia puts him in a stance and attacks him one-on-one from the top: low, tight dribble, **walking pace, bored**, then slow-fast, gone by a step. Dre lunges and is left reaching at the air. Again. Same result.
 NIA: "Lower."
 [17-24s] She stops at the elbow, the ball on her hip, and tells him the secret plainly.
 NIA: "Let me go by. Then take it."
-One continuous rep: she drives, and this time **he lets her go by**, turns, trails her hip and pokes the ball loose **from behind**. It skips toward the bench. Ray traps it under his shoe, and before he can stop himself, blows the whistle once: a sharp blast in the empty park.
+One continuous rep: she drives, and this time **he lets her go by**, turns, trails her hip and pokes the ball loose **from behind**: the first ball he has touched all morning, and he took it ("Earn it." paid, without a word). It skips toward the bench. Ray traps it under his shoe, and before he can stop himself, blows the whistle once: a sharp blast in the empty park.
 NIA: "Daddy."
 RAY (innocent): "I ain't coaching. I'm whistling."
 [24-30s] **Blue hour** comes up behind the rec center: cobalt brightening at the roofline, the floodlight weaker against it. Dre bent over, hands on his knees, breath smoking, looking at the ground, then up at her.
@@ -48,7 +48,7 @@ DRE: "Is this what it felt like? Being invisible?"
 Nia doesn't answer. Hold on her face in the last of the floodlight and the first of the blue. CUT.
 Cliffhanger: Dre, hands on his knees: "Is this what it felt like? Being invisible?"
 
-Word count (live dialogue): 94 (Scene 1: 53, of which Walt's TV loop is 8; Scene 2: 41, of which Ray is 13). Booth audio counts toward live words (approved by Will).
+Word count (live dialogue): 94 (Scene 1: 54, of which Walt's TV loop is 8; Scene 2: 40, of which Ray is 13). Writer B pass. Booth audio counts toward live words (approved by Will).
 
 Booth: one line in Scene 1 (Walt's loop, cut off by the remote), reusing the Ep 27 recording, so it's the same voice the audience already heard call him finished. Scene 2 has no booth.
 

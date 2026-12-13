@@ -6,12 +6,12 @@ Previously: Ep 26 ended on NBA opening night. At the end of the High Rollers ben
 Thu Feb 4, 2027, about 12:15 p.m. in Las Vegas: fifteen minutes after the NBA trade deadline (3 p.m. ET). The team is upstairs on the practice floor; the locker room is empty, overheads at half, the navy and silver gone dull (look bible, Act 3: Dre's fall, a stop under). Dre's stall: the #7 jersey on its hanger, and the shelf beneath it stacked with **navy shoe boxes carrying a large tonal silver-gray open-diamond mark** (the same unbranded mark as Ep 24's hoodie; his own signature shoe). Across the room, one wall-mounted screen: a blank glow (FCPX adds the insert). Dre is in the black hoodie and cap (@Dre25 alt), a gym bag on his shoulder. **The brand rep is shot chest-down or from behind only:** a plain navy polo with the same tonal mark, bare wrists, a hand truck and a tape gun. **Three speakers: the rep, Dre, Serrano.**
 
 [0-4s] HOOK. FCPX super, large, 0-3s: **TRADE DEADLINE · 3:00 P.M. ET** (the Ep 26 super, answered). On the super, a tape gun **shrieks** across the lid of a navy shoe box. Close: the sealed box lands on top of a stack on the hand truck, the mark facing us.
-REP (face out of frame, not stopping): "That's the last of them."
+REP (face out of frame, not stopping): "Last box."
 [4-10s] Wider, low across the bench: Dre in the doorway behind the stall, bag still on his shoulder. The shelf under his jersey is bare: a clean rectangle in the dust where the boxes stood.
 DRE: "Those are mine."
 REP: "They're ours. You just wore them."
 [10-16s] The rep sets **one plain black shoe box with no mark** on the bench in front of the stall and taps the lid once.
-REP: "Legal says we can't leave you barefoot."
+REP (polite, already turning the hand truck): "Your deal says shoes. Doesn't say ours."
 The rep wheels the hand truck out past Dre. Dre doesn't step aside; the boxes brush his shoulder. **Insert, 2 s: the wall screen across the room (FCPX, large): DNP – COACH'S DECISION.**
 [16-24s] Serrano in the doorway: navy quarter-zip, marker behind his ear, laptop closed under his arm. Faint game-tape audio still leaks from it (his Ep 25–26 bed). He doesn't come in.
 DRE: "You said ask you in February."
@@ -22,7 +22,7 @@ He's gone. The tape audio goes with him.
 [24-30s] Dre alone at the bare stall. Phone to his ear: two rings, then a generic voicemail tone (sound only; no screen).
 DRE: "Vic. It's me. Call me back."
 He lowers the phone, looks at it, puts it in the hoodie pocket. He lifts the lid of the plain box: **plain black low-top shoes, black laces, black soles, no logo, no stitching.** He takes them out and holds them in both hands, the way he held the gray pinnie in Ep 26. Hold. CUT.
-Hook: The brand is gone, the league passed, and his agent isn't picking up. What's a max player in plain black shoes?
+Hook: The brand, the league and his agent all passed on him in one afternoon. Does he put the plain black shoes on?
 
 ## Scene 2: Finished? · @ManilaLockerRoom · Nia; a Comets teammate (voice only, through the door); Walt and Ren (audio, from Nia's phone)
 Sun Feb 14, 2027, late afternoon in Manila (the *Courtline Tonight* segment aired Saturday night in the US), before the evening final. The visiting-import side of a Metro Manila arena locker room: white lockers with orange trim, a long orange bench, a slow ceiling fan, a frosted high window with warm late light against clean overheads. **Nia in a uniform we've never seen** (@Nia24Manila: Makati Comets white #3 with orange trim), alone on the bench, her phone on speaker held low in one hand (we see her face, not the screen). Her signature shoes (low-cut, teal knit upper, black heel, white midsole, no logo) on the tile at her feet, unlaced. **The booth is audio only, two lines (the cap). Its picture is two hands-only inserts from @TVStudio, generated separately.**
@@ -34,12 +34,12 @@ Nia doesn't blink.
 [11-17s] **Insert 2, hands only:** a pen writes in a small black notebook. FCPX lays the handwriting, large: **COLEMAN: UNPROVEN.** Under it, flat and low:
 REN (audio, from the phone): "Peach. Lattice top. Talent is a rumor until you guard somebody."
 [17-24s] Back on Nia. She locks the phone and drops it into the gym bag beside her, not face down, just gone. She pulls her right shoe on and laces it hard: the double knot, a sharp tug, the left one next. Through the door, muffled, a building filling up: drums starting somewhere above.
-TEAMMATE (voice only, through the door): "Import! She's out there already. Shooting from your spot."
+TEAMMATE (voice only, through the door): "Nia! She's out there already. Shooting from your spot."
 NIA (not looking up, finishing the knot): "Let her warm it up for me."
 [24-30s] The door swings ajar on its own weight. A bright gold glow and shadowed movement in the corridor beyond, and the sound floods in: 15,000 people chanting a name in two hard beats, TA-LA! TA-LA!, with the drums on every beat. Nia stands, and looks toward the light. **FCPX super, large: MANILA, PHILIPPINES.** Hold on Nia's face in the gold spill. CUT.
 Cliffhanger: Outside the locker room, 15,000 people chant a name that isn't hers: "TA-LA! TA-LA!" Super: MANILA, PHILIPPINES. Who is Tala?
 
-Word count (live dialogue): 95 (Scene 1: 51, of which the rep is 18 and Serrano 18; Scene 2: 44, of which the two booth lines are 28 and the teammate through the door is 9). Booth audio counts toward live words (approved by Will).
+Word count (live dialogue): 92 (Scene 1: 48, of which the rep is 15 and Serrano 18; Scene 2: 44, of which the two booth lines are 28 and the teammate through the door is 9). Writer B pass. Booth audio counts toward live words (approved by Will).
 
 Booth: off camera, audio only, two lines in Scene 2 (the cap): Walt runs long, Ren lands short. Ren's line names her stakes, then her verdict, per her profile. The booth faces are never shown, only Ren's hands. Scene 1 has no booth audio. The TA-LA chant is crowd sound and is not counted as dialogue.
 

@@ -10,12 +10,11 @@ TALA (light, friendly, merciless): "Nice shoes." (beat) "Sayang."
 [3-10s] Two-shot from behind and below, the gold mouth of the tunnel filling the upper frame. Nia looks down at the tap, then over.
 NIA: "They're new."
 TALA: "The shoes, yes."
+Tala holds up two fingers, low, by her hip, where only Nia can see them: oh-and-two.
 NIA: "Those were January. This is a final."
 TALA: "Lola counts January. On the fridge."
 [10-17s] Closer on the two of them, Tala's grin, Nia not giving her one.
-TALA: "She came two hours early. For you."
-NIA: "For me?"
-TALA: "To watch you lose. In person."
+TALA: "She came two hours early. To watch you lose. In person."
 NIA: "Then let's not keep her waiting."
 [17-23s] The PA booms down the tunnel. Tala leans in at Nia's ear, warm, almost kind:
 TALA: "Smile, import. They love you here."
@@ -23,8 +22,8 @@ NIA (not smiling): "I am smiling."
 BOYET (arena PA, audio): "Ang import from Compton, California… NIA BROOKS!"
 A real, warm roar: Manila loves its imports. Nia jogs out of the tunnel into the gold light.
 [23-30s] Reverse, from deep in the tunnel: Nia small in the blazing mouth, turning back to look.
-BOYET (arena PA, audio): "At ang pride ng Malabon… TALA MACARAEG!"
-He never finishes the last name over the sound. The roar for Tala is **twice the size**, a physical thing; the heart balloons shiver on the railing. Tala walks out toward it **slowly, almost bored**, as if she has all night. Nia watches her come. Hold.
+BOYET (arena PA, audio): "At ang pride ng Malabon… TALA MACA—"
+The roar for Tala swallows the rest of her surname, and he never gets to finish it: it is **twice the size** of Nia's, a physical thing; the heart balloons shiver on the railing. Tala walks out toward it **slowly, almost bored**, as if she has all night. Nia watches her come. Hold.
 Hook: Fifteen thousand people came two hours early for one woman, and Nia has to guard her. Can she?
 
 ## Scene 2: Dinukot · @ManilaArena · Tala, Nia; Boyet (play-by-play, audio only)
@@ -35,15 +34,15 @@ BOYET (play-by-play, audio): "Dinukot! Dinukot ni Tala!"
 [8-15s] Possession 2 (**purpose: the one-foot floater, shown as a lesson**). Tala walks it up at walking pace, bored, the ball pounded tight and low below her knee (the baha handle).
 TALA (to Nia, conversational, mid-dribble): "Relax ka lang, import."
 Then she's gone: slow to fast in one step. Nia recovers in time and stays in front, a hand up. Tala stops at twelve feet (her waterline) and floats a high, soft teardrop **off her left foot**, over Nia's reach. Swish. **Slow motion on the release only** (the episode's one).
-Backpedaling past Nia, Tala taps her own left knee, the one in the black sleeve:
-TALA: "Left foot. Libre."
+Backpedaling past Nia, Tala taps her own left knee, the one in the black sleeve, twice, and smiles:
+TALA: "Libre."
 [15-21s] Possession 3 (**purpose: Nia answers with who she is**). Nia brings it up. She drives the lane hard, draws Tala and the help, and in the air wraps the ball around her back, **no-look**, to a cutting Comets teammate for the layup. The gold bokeh jumps to its feet; the sound doubles, for the import.
 BOYET (play-by-play, audio): "Grabe! Ang galing ng import!"
 Nia, jogging back past Tala, without looking at her:
 NIA: "That one's free too."
 [21-24s] The final horn. Blue and gold streamers drift down through the gold light. Tala's club has won the title. Tala gives the crowd one small bow, only now that she's won.
-[24-30s] Center court, the handshake. Both faces fill the frame.
-NIA: "Good game."
+[24-30s] Center court, the handshake. Both faces fill the frame. Nia, streamers in her hair, gives her the hand and a dry half-smile:
+NIA: "Tell Lola I said congrats."
 Tala holds on a beat too long.
 TALA (quiet, every word landing): "Bukas. My court. No refs."
 She lets go and walks away into her team, then, over her shoulder:
@@ -51,7 +50,7 @@ TALA: "Bring your left."
 Nia, alone in the streamers. **Under her, very faint and dry, the as-filmed line from Ep 1's roof: @Nia17, "Bet you can't do it with your left."** Push-in on her face. Hold. CUT.
 Cliffhanger: At the handshake Tala holds on a beat too long: "Bukas. My court. No refs." Then, over her shoulder: "Bring your left." Nia hears the roof in Ep 1.
 
-Word count (live dialogue): 95 (Scene 1: 65, of which Boyet's two PA lines are 14; Scene 2: 30, of which Boyet's two play-by-play lines are 9). Booth and arena audio count toward live words (approved by Will). Scene 2 is light by design: it is the game, and the game is the dialogue.
+Word count (live dialogue): 92 (Scene 1: 61, of which Boyet's two PA lines are 14; Scene 2: 31, of which Boyet's two play-by-play lines are 9). Writer B pass. Booth and arena audio count toward live words (approved by Will). Scene 2 is light by design: it is the game, and the game is the dialogue.
 
 Booth: Boyet is the booth here (house rule 6 counts him). Scene 1: two PA lines (the cap). Scene 2: two play-by-play lines (the cap). The archival Ep 1 line at 24-30s is the as-filmed recording, laid in as a sound memory: not new dialogue, not counted, and not in the Seedance prompt.
 
@@ -61,7 +60,7 @@ V.O. opportunities (proposals; not in the Seedance prompt):
   - 10-17s, optional: *"Valentine's Day in Manila. Couples in matching shirts, heart balloons in the concourse. And me, oh-and-two."*
   - 23-30s, over the roar for Tala, finished before the hold: *"Fifteen thousand people, two hours early, for a women's game. Somebody should've told the league."* (The pay fight, Eps 16–17, carried without a line of dialogue.)
 - Scene 2:
-  - 8-15s: **no V.O.** Let the floater and "Left foot. Libre." play clean.
+  - 8-15s: **no V.O.** Let the floater, the knee tap and "Libre." play clean.
   - 15-21s, optional, light: *"Nobody at Rowley ever gave me the ball back. So I learned to pass. She learned to take it."*
   - 24-30s: **no narration.** The archival line is the V.O. here. Let it sit.
 
@@ -73,4 +72,4 @@ New assets needed (existing tags):
 - **Comets teammate** (Scene 2, 15-21s): an extra in Makati Comets white, a back or a blurred shape only, no face, no line, no tag.
 - **Voices:** Boyet Santiago (a Filipino male play-by-play voice, Stability 35), once on arena PA reverb and once as broadcast play-by-play; the archival @Nia17 line from Ep 1 (as filmed; no re-record).
 - **Sound:** drums and brass on the downbeats in the tunnel; the roar for Tala noticeably bigger than the one for Nia; the slow-motion release in the floater beat.
-- **Native-speaker review** (required before recording): "Sayang.", "Relax ka lang, import.", "Left foot. Libre.", Boyet's four lines (including "At ang pride ng Malabon…" and "Ang galing ng import!").
+- **Native-speaker review** (required before recording): "Sayang.", "Relax ka lang, import.", "Libre." (Writer B: cut down from "Left foot. Libre."; check that "Libre." alone reads as "on the house", a gift, not "free throw" or "free time"), Boyet's four lines (including "At ang pride ng Malabon… TALA MACA—", cut off by the roar, and "Ang galing ng import!").
