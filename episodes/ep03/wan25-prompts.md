@@ -8,8 +8,8 @@ HappyWan generates 2 to 45 seconds in one pass (presets 5/10/15/20/30/45) with n
 (The earlier version of this file split them into 10-second clips; that limit belongs to plain Wan 2.5, not HappyWan.)
 
 - **References:** attach @Nia24Seattle and @SeattleGym for the cold open and Scene 1, and @Nia24, @Tasha and @PracticeFacility for Scene 2. The prompts also describe each character and location in full, so wardrobe holds even if the references are only loosely followed.
-- **Voice references:** attach Nia's voice reference to Scene 1 and Scene 2, and her agent's to Scene 1. The prompts name the speaker on every line ("in Nia's voice", "in her agent's voice") so HappyWan maps each line to the right reference. Name the reference files the same way, e.g. `Nia_voice` and `Agent_voice`.
-- **Voices without a reference:** Tasha (Scene 2) and the trainer (cold open, "That's time.") will get generated voices. If Tasha's voice needs to match later episodes, add a Tasha voice reference before generating Scene 2.
+- **Voice references:** attach Nia's voice reference to Scene 1 and Scene 2, her agent's to Scene 1, and Tasha's to Scene 2. The prompts name the speaker on every line ("in Nia's voice", "in her agent's voice", "in Tasha's voice") so HappyWan maps each line to the right reference. Name the reference files the same way, e.g. `Nia_voice`, `Agent_voice` and `Tasha_voice`.
+- **Voices without a reference:** only the trainer (cold open, "That's time.") gets a generated voice.
 - **Audio:** dialogue is in quotes for HappyWan's lip-sync.
 - **Narration:** Nia's V.O. is not in any prompt (see `narration/higgsfield-narration-eps-01-26.md`, Ep 3).
 - **FCPX supers:**
@@ -48,9 +48,9 @@ Sound: the ball and net echoing in the empty gym, the phone buzzing, the agent's
 ## Scene 2: Number 7 (generate at 30s)
 ```
 Vertical 9:16, photorealistic cinematic, 35mm film grain, bright and glossy. A high-end pro basketball practice facility in Las Vegas shared by two pro teams: two full courts of polished hardwood, glass backboards, tall glass walls onto a weight room and cold plunge tubs, sleek black and silver walls with teal and navy accent lighting, and an open locker-room door along the hallway. Characters: a 25-year-old Latina pro basketball forward, 6'1", strong athletic build, light tan skin, big curly dark hair in a puff, expressive brows, long colorful nails, in a bright matching tracksuit with chunky sneakers; she is the guide, walking in front. A 24-year-old Black woman, 5'9", lean athletic build, warm medium-brown skin, long knotless braids in a high ponytail, in an oversized gray hoodie, black joggers and white sneakers, a gym bag over her shoulder; she follows behind, looking around. No logos or text anywhere.
-[0-10s] Tracking shot moving backward ahead of them. The curly-haired woman walks backward in front, gesturing proudly at the facility, and says with a big grin: "Welcome to the desert! We share this building with the High Rollers. NBA money, baby." The woman with braids stays silent, taking it all in.
+[0-10s] Tracking shot moving backward ahead of them. The curly-haired woman walks backward in front, gesturing proudly at the facility, and says with a big grin, in Tasha's voice: "Welcome to the desert! We share this building with the High Rollers. NBA money, baby." The woman with braids stays silent, taking it all in.
 [10-14s] The woman with braids stops walking and asks, wary, in Nia's voice: "The High Rollers?"
-[14-18s] The curly-haired woman turns, points at her playfully and says: "Don't get distracted." She keeps walking ahead.
+[14-18s] The curly-haired woman turns, points at her playfully and says, in Tasha's voice: "Don't get distracted." She keeps walking ahead.
 [18-24s] The woman with braids slows at the open locker-room door and looks inside. Close-up: a navy and silver basketball jersey with a large number 7 on the front, lying across a wooden bench under a soft overhead light. No name, no logos.
 [24-30s] Slow push-in on her face in the doorway as recognition hits: her breath catches, her face goes still, her eyes fixed on the jersey. She whispers, in Nia's voice: "No."
 Sound: footsteps echoing, a distant ball bouncing, air handling, then locker-room hum and near silence before her whisper. No music, no score. No subtitles, no on-screen text.
