@@ -56,3 +56,25 @@ Vertical 9:16, photorealistic cinematic, 35mm film grain, bright and glossy. A h
 Sound: footsteps echoing, a distant ball bouncing, air handling, then locker-room hum and near silence before her whisper. No music, no score. No subtitles, no on-screen text.
 ```
 FCPX: at about 0:21 of Scene 2, cut in a half-second of Dre at 17 in his #7 from the Ep 1 rooftop footage, between the jersey close-up and the push-in.
+
+---
+
+## Optional: Cold open + Scene 1 as one 45s generation
+Use this instead of the separate cold-open and Scene 1 prompts. Attach @Nia24Seattle, @SeattleGym, Nia's voice reference and the agent's voice reference. Generate at 45s.
+```
+Vertical 9:16, photorealistic cinematic, 35mm film grain. A bright modern women's pro basketball practice gym in Seattle, early morning: polished light hardwood, glass backboards, white nylon nets, clean white walls, tall windows with a gray overcast sky and evergreen trees outside, cool daylight with a slight haze. Five orange training cones in a tight line, a plain folding chair at the top of the key, and on the wooden sideline bench a water bottle and a phone lying face down. A 24-year-old Black woman, a professional point guard, 5'9", lean athletic build, warm medium-brown skin, high cheekbones, sharp focused eyes, long knotless braids in a high ponytail, no earrings, wearing a forest green crew T-shirt, white athletic shorts, forest green compression sleeves on both arms and plain forest green and white sneakers. Two adult trainers in plain black T-shirts and black joggers, each holding a black rectangular foam contact pad; they bump her body and swipe at the ball but never grab her arms. No logos or text anywhere.
+[0-2s] Low frontal shot from floor level, head to toe. She pounds two basketballs at once at knee height, alternating hard, then crossing both in front of her shins, eyes up. A trainer's pad swipes at the right-hand ball; she snatches it back behind her heel so the pad slaps empty floor. Sudden crash zoom into her calm eyes.
+[2-4.5s] Fast whip pan to a low tracking shot beside the cones. She weaves them at full speed, ball below her knee: crossover, between the legs, a behind-the-back in slow motion, then full speed with an in-and-out. At the chair she hesitates, then explodes past it.
+[4.5-7s] FPV drone shot chasing her from behind her heels, low and fast, banking over the bench past the face-down phone, threading between the two trainers as they raise their pads.
+[7-9s] Low handheld from the baseline. She euro steps around a pad and lays it in high off the glass with her left hand.
+[9-10.5s] She jump-stops, shot-fakes so the pad flies up, and scoops it underhand with her left hand under the pad, off the glass.
+[10.5-12s] Fast whip pan to the baseline. A trainer slams a pad into her hip in midair, the contact in slow motion, the ball held high; back to full speed, she finishes a reverse layup on the far side.
+[12-13.5s] From under the rim: both pads up high; she jump-stops on two feet and floats a soft shot in a high arc over them. Dolly zoom on her face, the gym stretching behind her. Swish.
+[13.5-15s] Locked wide shot. The trainers drop their pads; one says, out of breath: "That's time." She backpedals to the three-point line, hand up for another ball. The trainers walk off and the gym empties.
+[15-21s] Wide shot from behind the basket. Alone at the three-point line, she rises into a smooth, high-release jump shot; swish. She holds her follow-through, breathing hard. On the bench, the phone buzzes against the wood.
+[21-27s] She jogs to the bench, picks up the phone, wipes her forehead and answers in Nia's voice, out of breath: "Yeah?" Her agent's voice, a calm man, through the phone, off screen: "Nia, you've been traded."
+[27-37s] Medium shot, slow push-in. Her face drops from easy to confused. She says, in Nia's voice: "Traded? I just got here." Her agent, through the phone: "It's a better fit. Pack tonight." She looks out across the empty court, jaw tight.
+[37-45s] Slow push-in to a close-up on her face, the gym soft behind her. Her agent, through the phone: "You're going to the Vegas Vipers." Her expression drops into shock: lips parted, eyes still, the phone at her ear. Hold.
+Sound: balls on hardwood, sneakers, pad hits, the net, her breathing, the trainer's two words, the phone buzzing, the agent's voice thin and compressed through the phone, then near silence and the hum of the gym lights. No music, no score. No subtitles, no on-screen text.
+```
+FCPX supers: SEATTLE, WASHINGTON · 8 YEARS LATER at 0:02–0:05; NIA BROOKS · GUARD · SEATTLE RAIN at 0:15–0:19 on the three.
