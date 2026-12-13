@@ -78,3 +78,26 @@ Vertical 9:16, photorealistic cinematic, 35mm film grain. A bright modern women'
 Sound: balls on hardwood, sneakers, pad hits, the net, her breathing, the trainer's two words, the phone buzzing, the agent's voice thin and compressed through the phone, then near silence and the hum of the gym lights. No music, no score. No subtitles, no on-screen text.
 ```
 FCPX supers: SEATTLE, WASHINGTON · 8 YEARS LATER at 0:02–0:05; NIA BROOKS · GUARD · SEATTLE RAIN at 0:15–0:19 on the three.
+
+---
+
+## Scene 2: Number 7, v2 (fixes for Will's first HappyWan take, Dec 13)
+Problems in take 1:
+1. A second Tasha in a #21 uniform walks in the background. This comes from the uniform panel on her reference sheet.
+2. There are swoosh-style logos on her tracksuit and on the #7 jersey, plus a league patch at the jersey's hem.
+3. Tasha ghosts through a glass wall at about 4–5s.
+4. Nia's head blocks the frame at 18–21s.
+5. The ending is overacted: eyes bulging, mouth hanging open.
+
+Attach Tasha's reference cropped to her face and the tracksuit panel only; drop the #21 uniform panel.
+```
+Vertical 9:16, photorealistic cinematic, 35mm film grain, bright and glossy. A high-end pro basketball practice facility in Las Vegas shared by two pro teams: polished hardwood, glass backboards, solid black and silver wall panels with teal and navy accent lighting; any glass walls stay far in the background, never between the camera and the characters. The facility is empty except for two women: no other players, no one in a uniform, no one in the background. Characters: a 25-year-old Latina pro basketball forward, 6'1", strong athletic build, light tan skin, big curly dark hair in a puff, expressive brows, long colorful nails, in a bright teal tracksuit that is completely plain, with a blank chest and no logo, check mark or emblem anywhere; she appears only once and walks in front as the guide. A 24-year-old Black woman, 5'9", lean athletic build, warm medium-brown skin, long knotless braids in a high ponytail, in a plain oversized gray hoodie, black joggers and plain white sneakers, a black gym bag over her shoulder; she is in frame from the first second, walking a step behind. No logos, emblems or text on any clothing, shoe, wall or object.
+[0-10s] Tracking shot moving backward ahead of them, both women in frame head to toe. The curly-haired woman walks backward in front, gesturing proudly at the facility, and says with a big grin, in Tasha's voice: "Welcome to the desert! We share this building with the High Rollers. NBA money, baby." The woman with braids stays silent, looking around.
+[10-14s] The woman with braids stops walking and asks, wary, in Nia's voice: "The High Rollers?"
+[14-18s] The curly-haired woman turns, points at her playfully and says, in Tasha's voice: "Don't get distracted." She keeps walking ahead and out of frame.
+[18-22s] The woman with braids slows at an open locker-room door. Over her left shoulder, her head small at the left edge of the frame, the room in clear view on the right: a navy and silver basketball jersey with a large number 7 lying across a wooden bench under a soft overhead light. The camera never lets her head fill the frame.
+[22-24s] Close-up of the jersey on the bench: navy with silver trim and a large silver number 7. The jersey is completely plain: no maker's logo, no league patch, no tag, no name.
+[24-30s] Slow push-in on her face in the doorway. Restrained and natural: her breath catches, her face goes still, her eyes stay a normal size, soften and glisten slightly, lids relaxed, gaze fixed on the jersey. Her lips barely part as she whispers, in Nia's voice: "No." Then her mouth closes.
+Sound: footsteps echoing, a distant ball bouncing, air handling, then locker-room hum and near silence before her whisper. No music, no score. No subtitles, no on-screen text.
+```
+Negative prompt (if your HappyWan build has the field): extra people, duplicate character, number 21, logos, swoosh, check mark, league patch, brand emblem, transparent body, ghosting, wide bulging eyes, mouth hanging open, cross-eyed.
