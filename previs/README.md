@@ -1,0 +1,21 @@
+# Previs (Blender)
+
+Grey-box blocking for checking shots before spending Seedance credits: stand-in figures, set blocks and 9:16 cameras with real lenses and focus. It's for framing, staging, eyelines, timing and camera moves only, not the look.
+
+- `tools/swish_previs.py`: the helpers (figures, cameras, materials, keyframes, shot markers). Built for Blender 4.x.
+- `ep02/build_ep02_sc1.py`: builds Ep 2 Scene 1 (`ep02_sc1_previs.blend`, all three shots).
+- `ep02/build_ep02_flip.py`: cuts it down to "The Flip", the 8-second standalone (`ep02_flip_previs.blend`, Scene 1 16–24s).
+- `ep02/ep02_flip_previs_animatic.mp4`: the low-res animatic of The Flip.
+
+## Open in your own Blender
+Download the `.blend` file and open it. Press Numpad 0 to look through the active camera, and Space to play. Grey boxes stand in for people and props:
+- **Dark figure:** Dre.
+- **Gray arm with the gold ring:** the man's forearm and watch.
+- **Glowing slab:** the phone (its screen is on the front only; the back is matte black).
+
+## Rebuild or change a shot (in the cloud session)
+```
+blender -b -P previs/ep02/build_ep02_sc1.py
+blender -b previs/ep02/ep02_sc1_previs.blend -P previs/ep02/build_ep02_flip.py
+```
+Axes: the SUV faces +Y and the camera looks back (-Y), so frame left is +X (the curb side, Dre's side) and frame right is -X (the sun side). The street group slides -Y to read as driving.
