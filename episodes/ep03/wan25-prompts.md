@@ -8,7 +8,9 @@ HappyWan generates 2 to 45 seconds in one pass (presets 5/10/15/20/30/45) with n
 (The earlier version of this file split them into 10-second clips; that limit belongs to plain Wan 2.5, not HappyWan.)
 
 - **References:** attach @Nia24Seattle and @SeattleGym for the cold open and Scene 1, and @Nia24, @Tasha and @PracticeFacility for Scene 2. The prompts also describe each character and location in full, so wardrobe holds even if the references are only loosely followed.
-- **Audio:** dialogue is in quotes for HappyWan's lip-sync. If you use ElevenLabs instead, replace the audio in FCPX.
+- **Voice references:** attach Nia's voice reference to Scene 1 and Scene 2, and her agent's to Scene 1. The prompts name the speaker on every line ("in Nia's voice", "in her agent's voice") so HappyWan maps each line to the right reference. Name the reference files the same way, e.g. `Nia_voice` and `Agent_voice`.
+- **Voices without a reference:** Tasha (Scene 2) and the trainer (cold open, "That's time.") will get generated voices. If Tasha's voice needs to match later episodes, add a Tasha voice reference before generating Scene 2.
+- **Audio:** dialogue is in quotes for HappyWan's lip-sync.
 - **Narration:** Nia's V.O. is not in any prompt (see `narration/higgsfield-narration-eps-01-26.md`, Ep 3).
 - **FCPX supers:**
   - SEATTLE, WASHINGTON · 8 YEARS LATER at 0:02–0:05 of the cold open
@@ -37,20 +39,20 @@ Sound: balls hammering hardwood, sneaker squeaks, pad hits, the net, her breathi
 ```
 Vertical 9:16, photorealistic cinematic, 35mm film grain, cool natural daylight. The same bright modern Seattle practice gym, now empty: polished light hardwood, glass backboards, tall windows with gray sky and evergreens, a wooden sideline bench with a water bottle and a phone face down on it. The same 24-year-old Black woman point guard, 5'9", lean athletic build, warm medium-brown skin, long knotless braids in a high ponytail, no earrings, forest green crew T-shirt, white athletic shorts, forest green compression sleeves, forest green and white sneakers. No logos or text anywhere.
 [0-6s] Wide shot from behind the basket. Alone at the three-point line, she rises into a smooth, high-release jump shot; the ball drops clean through the net with a crisp swish. She holds her follow-through, breathing hard. On the bench, the phone buzzes against the wood.
-[6-12s] She jogs to the bench, picks up the phone, wipes her forehead with her wrist and answers, out of breath: "Yeah?" A calm man's voice through the phone, off screen: "Nia, you've been traded."
-[12-22s] Medium shot, slow push-in. Her face drops from easy to confused. She says: "Traded? I just got here." The man's voice through the phone: "It's a better fit. Pack tonight." She looks out across the empty court, jaw tight.
-[22-30s] Slow push-in to a close-up on her face, the gym soft behind her. The man's voice through the phone: "You're going to the Vegas Vipers." Her expression drops into shock: lips parted, eyes still, the phone still at her ear. Hold.
-Sound: the ball and net echoing in the empty gym, the phone buzzing, the man's voice thin and compressed through the phone, then near silence and the hum of the gym lights. No music, no score. No subtitles, no on-screen text.
+[6-12s] She jogs to the bench, picks up the phone, wipes her forehead with her wrist and answers in Nia's voice, out of breath: "Yeah?" Her agent's voice, a calm man, comes through the phone, off screen, in the agent's voice: "Nia, you've been traded."
+[12-22s] Medium shot, slow push-in. Her face drops from easy to confused. She says, in Nia's voice: "Traded? I just got here." Her agent, through the phone: "It's a better fit. Pack tonight." She looks out across the empty court, jaw tight.
+[22-30s] Slow push-in to a close-up on her face, the gym soft behind her. Her agent, through the phone: "You're going to the Vegas Vipers." Her expression drops into shock: lips parted, eyes still, the phone still at her ear. Hold.
+Sound: the ball and net echoing in the empty gym, the phone buzzing, the agent's voice thin and compressed through the phone, then near silence and the hum of the gym lights. No music, no score. No subtitles, no on-screen text.
 ```
 
 ## Scene 2: Number 7 (generate at 30s)
 ```
 Vertical 9:16, photorealistic cinematic, 35mm film grain, bright and glossy. A high-end pro basketball practice facility in Las Vegas shared by two pro teams: two full courts of polished hardwood, glass backboards, tall glass walls onto a weight room and cold plunge tubs, sleek black and silver walls with teal and navy accent lighting, and an open locker-room door along the hallway. Characters: a 25-year-old Latina pro basketball forward, 6'1", strong athletic build, light tan skin, big curly dark hair in a puff, expressive brows, long colorful nails, in a bright matching tracksuit with chunky sneakers; she is the guide, walking in front. A 24-year-old Black woman, 5'9", lean athletic build, warm medium-brown skin, long knotless braids in a high ponytail, in an oversized gray hoodie, black joggers and white sneakers, a gym bag over her shoulder; she follows behind, looking around. No logos or text anywhere.
 [0-10s] Tracking shot moving backward ahead of them. The curly-haired woman walks backward in front, gesturing proudly at the facility, and says with a big grin: "Welcome to the desert! We share this building with the High Rollers. NBA money, baby." The woman with braids stays silent, taking it all in.
-[10-14s] The woman with braids stops walking and asks, wary: "The High Rollers?"
+[10-14s] The woman with braids stops walking and asks, wary, in Nia's voice: "The High Rollers?"
 [14-18s] The curly-haired woman turns, points at her playfully and says: "Don't get distracted." She keeps walking ahead.
 [18-24s] The woman with braids slows at the open locker-room door and looks inside. Close-up: a navy and silver basketball jersey with a large number 7 on the front, lying across a wooden bench under a soft overhead light. No name, no logos.
-[24-30s] Slow push-in on her face in the doorway as recognition hits: her breath catches, her face goes still, her eyes fixed on the jersey. She whispers: "No."
+[24-30s] Slow push-in on her face in the doorway as recognition hits: her breath catches, her face goes still, her eyes fixed on the jersey. She whispers, in Nia's voice: "No."
 Sound: footsteps echoing, a distant ball bouncing, air handling, then locker-room hum and near silence before her whisper. No music, no score. No subtitles, no on-screen text.
 ```
 FCPX: at about 0:21 of Scene 2, cut in a half-second of Dre at 17 in his #7 from the Ep 1 rooftop footage, between the jersey close-up and the push-in.
