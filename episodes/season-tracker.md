@@ -30,7 +30,7 @@ Maintained by the story analyst. Last updated: **round 2** re-review of beat she
 | 20 | Mic Drop | The reporter's question | "He's the one who doesn't know people." | as filmed | "Doesn't know people" | — |
 | 21 | Rival Shoe | "Your own signature shoe." | Dre types five letters, deletes them | as filmed | **The unsent five-letter text**; the shoe war | — |
 | 22 | Airport | Dre in the car at the curb | Coach Ray collapses; Nia's phone rings on the jet bridge | as filmed | **Coach Ray's health** | — |
-| 23 | Hospital | Cabin door thunks shut; Ray: "Don't you dare get off that plane." | Ray to Dre: "Go get her." | 7.78 → **8.22** | — | Who holds the phone (Dre); Ep 2's unanswered calls (first ring). **Fix:** Nia can't know Dre is in a car; use "I'm at the airport. I'm already driving." |
+| 23 | Hospital | Cabin door thunks shut; Ray: "Don't you dare get off that plane." | Ray to Dre: "Go get her." | 7.78 → **8.22** | — | Who holds the phone (Dre); Ep 2's unanswered calls (first ring). **Fix:** Nia can't know Dre is in a car; use "I'm already driving. (He never says he was at the airport; Nia doesn't know.)" |
 | 24 | New York | Victor's voicemail in the cab: "no shoe left to save" | Julian's hand on her back; "Want me to have him removed?"; Nia doesn't answer | 7.22 → **7.89** | **Julian Castell**; the hoodie's cost | — |
 | 25 | Too Late | "You wore *that*. Here." | Serrano's call: "We need to talk about your role." / "...My role." | 7.44 → **8.00** | Manila and Tokyo; **the condo key**; Serrano | — |
 | 26 | Benched | The second-unit pinnie hits his chest | "When?" / "Ask me in February." | 7.56 → **8.11** | **Martha's photo**; **Ren's notebook**; the trade-deadline clock | — |
