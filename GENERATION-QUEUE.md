@@ -16,6 +16,8 @@ Every image and video prompt that's ready to generate, with its tag, in the orde
 | 4 | New characters | @Walt, @Ren, @Tala, @LolaIsing, @BrandExec, @HRCoach, @Book, @Zay, @Smoke | Eps 10–40 |
 | 5 | New wardrobe | @Nia24Manila, @Dre25GotNext, @Dre25Courtside, @Dre25NYHoodie | Eps 24–37 |
 | 6 | New locations | 23 tags (listed in Part 3) | Eps 23–40 |
+| 7 | Trailer reference images | @Nia10, @Dre10, @CoachRay2011, @RowleyBoys2011, @RoadTeamW, @RoadTeamM, @RowleyPark2011, @ArenaHighRollers, (@RowleyParkGolden2018), @PlateA_Nia10, @PlateB_Dre10 | Season 1 trailer |
+| 8 | Trailer video | (video) K1–K4, T1–T2, P1–P3 | Season 1 trailer |
 
 Image settings: character sheets are 16:9 on light gray. Locations are 1024×1536 vertical, as empty sets. Save each image under its tag name so it matches the Seedance prompts. Generate each sheet about 4 times and keep the one with the most consistent face.
 
@@ -85,12 +87,6 @@ Source: `reference/new-assets/SUVBackSeat2018.md` (blocking notes are there).
 ```
 Photorealistic cinematic still, vertical 9:16 composition. The interior of a black full-size SUV in early morning, seen from between the two front seats looking straight back at an empty rear bench seat in black leather. The seat is smooth, with subtle stitched panels and soft creases. The right-side rear seat, on the left of the frame, is slightly worn, and the middle cushion beside it is bare and empty. Black door panels, a black headliner and black seatbelts with plain unmarked buckles. On the left edge of the frame, the closed rear side window has dark privacy tint, with a thin chrome trim line visible along the outside of the window sill. Above the headrests, past a third row folded completely flat into a dark, empty load floor, with no headrests or seatbacks blocking the glass, the wide rear window frames a straight residential street receding behind the car toward a vanishing point in the upper middle of the frame: on the left side of the street, a modest single-story pale yellow stucco house with white trim and a basketball hoop over the garage, a low chain-link fence, patchy grass, a cracked sidewalk and a few parked cars along the curb, tall thin palm trees and wooden power poles with sagging power lines, all fading into soft morning haze under a pale peach and lavender sky. Low warm sun comes from the side of the street, raking across the road and lighting the front of the yellow house and the parked cars warm from the side; the sun is not in the rear window and nothing outside is backlit or in silhouette. Seen through the dark tint, the street is muted, darker and slightly cooler, a dim amber-gray picture of the warm, side-lit morning, still clearly lit from the side, while the cabin sits in cool, deep shadow, lit only by soft window light that catches the leather seams, with a faint sliver of warm sun through the closed far-side window on the right of the frame. Shallow depth of field: the seat is sharp and the street is softly out of focus. Quiet, closed-in, heartbreaking mood. Shot on 35mm, soft film grain. No people, no text, no logos, no badges, no visible license plates.
 ```
-
-**Variants** (add to the prompt above):
-
-- **Insert, the seat and the phone gap (Ep 2 Sc 1 phone beat):** add "Tighter, lower angle at seat height: a close view of the black leather middle cushion and the edge of the right-side rear seat, with a palm-sized empty space on the smooth leather between the seat crease and the stitched seam where a phone will lie face down. Soft window light rakes across the leather from the right, and the tinted side glass is a dark blur at the top of the frame. No phone, no hands, no objects." *(If Will wants the prop baked in for the hand-off frame, swap the last sentence for "A black smartphone in a plain black case lies face down on the cushion, a faint cool glow leaking out around the edges of the case onto the leather." Never show the screen side: the NIA caller ID goes on in FCPX.)*
-- **Continuity dressing (the red bike):** add "Down the street in the rear window, in front of the yellow house, a small red bicycle lies on its side by the curb." This matches Ep 1's dropped bike (0:79 to 0:80.5) and the script, where she walks back to it at the end.
-- **After she's gone (the quiet beat):** add "The street in the rear window is empty and hazier, the yellow house now tiny, the parked cars along the curb, the low side light unchanged." Use this as the end frame after she has passed behind Dre's head (11 to 16s), and for the FCPX fallback shot.
 
 ## 3. Ep 2 Scene 1 video (Seedance)
 
@@ -532,3 +528,471 @@ Photorealistic cinematic still, vertical 9:16 composition. An outdoor public bas
 ```
 Variants: for the insert, add: "Close and low on the chain net on the rim, the painted letters soft and glowing in the lower frame." For the final wide, add: "Seen from the rec-center rooftop parapet looking down onto the lit court, the painted name readable below, the palms and the dark city beyond."
 Blocking notes for Seedance: Nia and Dre on the free-throw line, the painted name in the lower foreground of a camera at half court, the rim and chain net above them in the upper frame. Same lamp direction as Ep 2 Sc 2 and Ep 30. The ring engraving is a separate FCPX or GPT Image macro insert. No phones, no cameras, no crowd. The rooftop wide is the bookend to Ep 1.
+
+---
+
+# Part 4: Season 1 trailer basketball inserts
+
+The 1:18 trailer (Will's choice) adds nine new basketball inserts across three eras, plus four kid-to-adult match cuts. Shot list: `trailer/trailer-v2.md`. Choreography: `trailer/choreography.md`. **Never attach a kid sheet and a teen or adult sheet to the same clip.** Do the @Dre17 curly-top hair fix before @Dre10, T1 and T2.
+
+## 7. Trailer reference images (GPT Image)
+
+Sources: `reference/new-assets/kids-2011.md` (the kid sheets) and `reference/new-assets/trailer-assets.md` (everything else). Make each kid sheet as a de-aged edit of the teen sheet using the edit line, and keep the full prompt as the fallback.
+
+### @Nia10
+
+Story purpose: the first time we ever see her on that court. She's the coach's daughter from Compton, the smallest player at Rowley, wearing clothes she'll grow into, and already the one nobody can stop. Her red starts here (the faded red tank at 17).
+
+### Full prompt (house format)
+
+```
+Character reference sheet, photorealistic cinematic style, soft even studio lighting, plain light gray background, 16:9 landscape layout, consistent face and body across every panel, no text, no labels, no logos. Subject: 10-year-old Black girl from Compton, California, the coach's daughter who plays pickup basketball at a public park, about 4'7", small and wiry with skinny arms and knobby knees, warm medium-brown skin, an oval face with soft childhood fullness, high rounded cheekbones, full softly arched dark brows, bright dark brown almond-shaped eyes, a wide smile with full lips, a small softly rounded nose, hair parted down the center in two thick feed-in braids running straight back from the hairline and hanging to her shoulder blades, tiny silver stud earrings. Top row: full-body front, three-quarter, side profile, back, wearing modest hand-me-down basketball clothes that are a little too big: an oversized faded red crew-neck t-shirt with the sleeves past her elbows and the hem to mid-thigh, long baggy black basketball shorts reaching below her knees, white crew socks, and worn white high-top sneakers a size too big with the laces double-knotted. Bottom row: four headshots showing a fierce competitor's game face with her jaw set and eyes narrowed, delighted and laughing with her whole face after a made shot, a sly sideways look with a half smile like she's about to pull a trick, and concentrating with her lips pressed together while she lines up a shot. Right panel: a plain white t-shirt with knee-length denim shorts and the same worn high-tops, holding a scuffed basketball against her hip.
+```
+
+### One-line edit of the @Nia17 sheet (preferred)
+
+```
+Edit this character sheet to show the same girl at 10 years old: keep her exact face shape, high cheekbones, brows, dark brown almond eyes, smile, warm medium-brown skin, center-parted two feed-in braids and tiny silver studs, but make her a small, wiry 10-year-old about 4'7" with soft childhood fullness in the cheeks and braids to her shoulder blades, dressed in an oversized faded red crew-neck t-shirt to mid-thigh, long baggy black basketball shorts below the knees, white crew socks and worn white high-tops a size too big, with the four headshots changed to fierce game face, delighted laugh, sly sideways half smile and lips-pressed concentration, and the right panel changed to a plain white t-shirt with knee-length denim shorts holding a scuffed basketball.
+```
+
+Generation notes:
+- Reject any take that reads older than about 11, has a fitted or cropped top, or loses the center part and two braids (box braids, a puff or beads break the match to 17 and 24).
+- Lay the best take next to `ep01_61s.jpg` (smile) and `ep01_79s.jpg` (shock): the smile and brow line must match.
+- The red tee is the bridge to her 17-year-old red tank; keep it faded brick red, not bright cherry, and no print.
+
+### @Dre10
+
+Story purpose: the tall skinny kid from Gardena with the jumper already in him. The oversized hand-me-down #7 means the number is hers to recognize long before it's on an NBA jersey.
+
+### Full prompt (house format)
+
+```
+Character reference sheet, photorealistic cinematic style, soft even studio lighting, plain light gray background, 16:9 landscape layout, consistent face and body across every panel, no text, no labels, no logos. Subject: 10-year-old Black boy from Gardena, California, a park basketball kid already tall for his age at about 5'0", skinny and long-limbed with narrow shoulders and big hands and feet he hasn't grown into, deep brown skin, a longish boyish oval face, soft straight brows, warm dark brown eyes with slightly heavy lids, a broad rounded nose, full lips, short faded sides with a soft curly top, no earrings, no chain. Top row: full-body front, three-quarter, side profile, back, wearing an oversized hand-me-down white sleeveless basketball jersey with black trim and a large black number 7 on the front and back and no name, the hem hanging to mid-thigh and the armholes loose, over a plain gray crew-neck t-shirt, long gray basketball shorts reaching below his knees, white crew socks, and slightly scuffed black high-top sneakers. Bottom row: four headshots showing a cocky little grin, wide-eyed and impressed watching someone else's shot, a focused shooter's stare with his eyes up at the rim, and a sheepish laugh with his head ducked after losing. Right panel: an oversized plain navy zip-up hoodie open over the same number 7 jersey and gray t-shirt, with knee-length jean shorts and the same black high-tops.
+```
+
+### One-line edit of the @Dre17 sheet (preferred)
+
+```
+Edit this character sheet to show the same boy at 10 years old: keep his exact face, warm dark brown eyes, brows, nose, lips and deep brown skin, with short faded sides and a soft curly top, but make him a skinny, long-limbed 10-year-old about 5'0" with a narrower, more boyish face, dressed in an oversized white sleeveless jersey with black trim and a large black number 7 on the front and back with no name, hanging to mid-thigh over a plain gray crew-neck t-shirt, long gray basketball shorts below the knees, white crew socks and scuffed black high-tops, with the four headshots changed to cocky little grin, wide-eyed impressed, focused shooter's stare and sheepish laugh, and the right panel changed to an oversized open navy zip-up hoodie over the jersey with knee-length jean shorts.
+```
+
+Generation notes:
+- **No name on the back.** The teen jersey reads COLEMAN 7; at 10 it is only the number, which also keeps readable text off the sheet.
+- The gray tee under the jersey makes it read as a hand-me-down and keeps the sheet modest. Reject takes where the jersey fits.
+- Check the hair against `ep01_73s.jpg`: a fade with a soft curly top. A bald fade or a flat-top breaks the match.
+- If the @Dre17 sheet still shows the plain "short fade", first apply the curly-top update that `bible/tags.md` already calls for, then de-age from the updated sheet.
+
+### @CoachRay2011: decision
+
+**Its own sheet, @CoachRay2011.** A wardrobe note on @CoachRay won't hold, for the same reason @Dre17Hoodie got its own tag: in Seedance the reference image beats the text. Attach the built @CoachRay sheet (gray hair, gray goatee, slight belly) and the gray comes back whatever the prompt says "less gray". The kid shots also put him next to two de-aged kids, so a 60-something Ray would date the scene wrong. 2011 is about 15 years back, which is too much for a text tweak.
+
+Age flag: his sheet says "mid-60s" in 2026, which makes him about 50 in 2011. "About 53" would make him 68 in 2026, still inside the bible's "60s" but older than "mid-60s". The prompt says **early 50s**, which works either way. If Will wants an exact birth year for Ray, it belongs in the bible.
+
+Not the Ep 40 photo: the young-Ray frame on @RecCenterWall is "thirty years younger" (mid-30s, a GPT Image prop). @CoachRay2011 sits between that photo and the built sheet. Keep all three faces in line.
+
+### Full prompt (house format)
+
+```
+Character reference sheet, photorealistic cinematic style, soft even studio lighting, plain light gray background, 16:9 landscape layout, consistent face and body across every panel, no text, no labels, no logos. Subject: Coach Ray Brooks in his early 50s, Black man from Compton, California, youth basketball coach at a public park, 6'2", a sturdy, fuller build that is broad and strong through the chest, shoulders and arms with a thick but firm middle, dark brown skin, short black hair with gray only at the temples, a black goatee with a few flecks of gray, fewer lines around the eyes, reading glasses hanging from his collar, a whistle on a lanyard. Top row: full-body front, three-quarter, side profile, back, wearing a maroon coach's polo that is newer and less faded, khaki pants and white sneakers. Bottom row: four headshots showing a stern coaching look, a proud small smile, laughing, and the whistle in his teeth mid-blow with his eyes on the court. Right panel: the same polo with a clipboard tucked under one arm and a basketball held against his hip.
+```
+
+### One-line edit of the @CoachRay sheet (preferred)
+
+```
+Edit this character sheet to show the same man about 15 years younger, in his early 50s: keep his exact face, features, dark brown skin, height, whistle, glasses on his collar and outfit, but make his short hair black with gray only at the temples, his goatee black with a few gray flecks, his face firmer with fewer lines, and his build fuller and stronger through the chest, shoulders and arms instead of a soft belly, with the maroon polo newer and less faded and the white sneakers cleaner, with the four headshots changed to stern coaching look, proud small smile, laughing, and whistle in his teeth, and the right panel changed to the same polo with a clipboard under one arm and a basketball on his hip.
+```
+
+## How to use them in the trailer shots
+
+- **Generate as edits.** Upload the teen sheet (or @CoachRay), paste the one-line edit, and generate 4 takes. Keep the take whose face matches best. Use the full prompt as an edit too if the one-liner doesn't stick. Generate from scratch only as a last resort.
+- **Order:** @Dre17 curly-top update first (already flagged), then @Dre10, @Nia10 and @CoachRay2011.
+- **References per shot:** @Nia10 and/or @Dre10, plus @CoachRay2011 if he's in it, plus @RowleyPark with the daylight and era described in the text: summer afternoon, cracked faded asphalt, old bent rims with chain nets (before the Ep 11 rims). **Never attach a teen or adult sheet in the same shot.** Two Nias split the vote and the 17-year-old wins.
+- **Descriptor lines for the Seedance text:** "the small girl with two braids in the oversized red tee", "the tall skinny boy in the oversized #7 jersey", "the coach in the maroon polo with the whistle".
+- Kids stay in the modest outfits above in every shot. No fitted, cropped or sleeveless-only tops.
+
+## Proposed registry rows (for `bible/tags.md`; not edited here)
+
+| Tag | Type | Episodes | Notes |
+| --- | --- | --- | --- |
+| @Nia10 | character | Season 1 trailer (2011 flashback) | needed. Prompt in `reference/new-assets/kids-2011.md`; generate as an edit of @Nia17 |
+| @Dre10 | character | Season 1 trailer (2011 flashback) | needed. Oversized #7 with no name; edit of @Dre17 (after the curly-top update) |
+| @CoachRay2011 | character | Season 1 trailer (2011 flashback) | needed. Early 50s, less gray, fuller build, same maroon polo and whistle; edit of @CoachRay |
+
+## Flags for Will
+
+- **Trailer canon:** `reference/trailer.md` currently says "nothing new needs to be generated except the title card". These kid shots change that. The trailer doc needs a new line, and 2011 at Rowley becomes canon: Nia and Dre knew each other at about 10, and Ray coached them both.
+- **Ray's age:** "about 53" in 2011 against "mid-60s" in 2026 (see above). The prompt uses "early 50s".
+- **Nia's earrings at 10:** the tiny silver studs are kept so she matches at 17. Drop them if you'd rather she gets them later. That's the only optional detail.
+
+### @RowleyBoys2011
+Episodes or slots: Season 1 trailer only, 2011 flashback. K1 (the pickup run: the swiper, the wing boy clapping for the ball, bodies in the lane) and K4 (the defender). Also the left-foreground hip and hand in @PlateA_Nia10.
+Purpose: the bigger neighborhood boys who won't give the ball back. They make Nia look small without making anyone look bad: ordinary kids at a Saturday run, three silhouettes you can tell apart at a glance even when soft in the background.
+
+```
+Character reference sheet, photorealistic cinematic style, soft even studio lighting, plain light gray background, 16:9 landscape layout, consistent face and body across every panel, no text, no labels, no logos. Subject: a group of three ordinary neighborhood boys from Gardena, California, in the summer of 2011, pickup basketball regulars at a public park, each clearly bigger and older than a small 10-year-old girl, three distinct silhouettes, each with an original face. Boy one: 13 years old, Black, about 5'6", tall and heavy-set with broad shoulders, a soft round middle and thick arms, dark brown skin, a round full face with heavy brows and a bored half-lidded look, a short low haircut with a soft edge-up, wearing a loose faded royal-blue crew-neck t-shirt, long baggy black mesh basketball shorts below the knee, white crew socks and plain gray high-top sneakers. Boy two: 12 years old, Mexican-American, about 5'5", lanky and narrow with long thin arms and bony shoulders, light tan-brown skin, a long narrow face with a few faint freckles across the nose, a fresh buzz cut, wearing a black sleeveless basketball tank layered over a plain white crew-neck t-shirt, long loose olive-green basketball shorts below the knee, white crew socks and plain black-and-white sneakers. Boy three: 11 years old, Black, about 5'1", compact and quick-looking with a stocky little frame, medium-brown skin, a wide cheerful face with dimples and metal braces, short two-strand twists, wearing a plain heather-gray crew-neck t-shirt, long black basketball shorts below the knee, tall white socks and plain white high-top sneakers. Modest, age-appropriate, slightly worn everyday clothes with no prints. Top row: all three boys standing side by side in a lineup in the same order, tallest to shortest, shown as full-body front view, three-quarter view, side profile and back view, so their relative heights stay fixed. Bottom row: four close-up headshots: boy one bored and reaching with a smug little smirk, boy one stunned with his mouth open, boy two shouting and clapping for the ball, boy three laughing. Right panel: boy one alone, full body, in a crouched defensive stance with his feet flat and his right hand reaching forward low, and boy two alone mid-clap with his hands together.
+```
+
+Notes:
+- Ages: K1's brief says "boys of 12 and 13"; the trailer brief allows 11–13. The 11-year-old (boy three) is still half a head taller than @Nia10 (4'7"); if Will wants all of them 12–13, change "11 years old, about 5'1"" to "12 years old, about 5'3"".
+- Boy one is the swiper in K1 and the defender in K4 (and the "biggest boy from the run"). Use "the heavy-set boy in the faded blue tee" in Seedance text. Boy two is the wing boy clapping for it in K1 ("the lanky boy in the black tank over a white tee"). Boy three is a body in the lane.
+- No red (Nia's color), no navy (High Rollers), no white uniform look (the road teams): the palette keeps the kids from echoing anything else in the trailer.
+- The lanky boy's tank is layered over a tee on purpose, per the kids-2011 modesty rule ("no sleeveless-only tops"). Reject takes where the tee disappears.
+- The right panel is a pose panel rather than an alt outfit: these boys never change clothes, and the reaching stance is the exact K4 action and the @PlateA_Nia10 foreground.
+- Reject any take with fitted athletic gear, modern phones, visible brand marks on shoes or a face that resembles a real child actor or athlete. Generate four takes; keep the one where all three faces stay consistent across the lineup panels.
+- In Seedance, never attach @RowleyBoys2011 to a shot with a teen or adult sheet. K1 references: @Nia10, @RowleyBoys2011, @RowleyPark2011.
+
+### @RoadTeamW
+Episodes or slots: Season 1 trailer only. P1 (Nia's hero possession at @Arena): #14 the guard she crosses over, #44 the center she scoops over. Also the "now" side of Pair A.
+Purpose: elite, believable WNBA opponents who make Nia's possession mean something. They have to read as real pros (real size, real defensive posture) while staying anonymous and neutral against teal and black.
+
+```
+Character reference sheet, photorealistic cinematic style, soft even studio lighting, plain light gray background, 16:9 landscape layout, consistent face and body across every panel, no text, no labels, no logos. Subject: two anonymous professional women's basketball players from the same visiting team, each with an original face, shown together so their heights stay fixed. Player one, the guard: about 27 years old, Black woman, 5'10", quick and compact with strong athletic legs and defined shoulders, deep brown skin, a heart-shaped face with a strong jaw, sharp intense eyes, short natural hair in a neat tapered cut, no jewelry. Player two, the center: about 29 years old, white woman, 6'5", long and powerful with broad shoulders, long arms and a strong frame, fair skin with light freckles, a long angular face, steady pale green eyes, dark blonde hair pulled into a tight braided low bun, no jewelry. Both wear the same away uniform: a plain white sleeveless basketball jersey with charcoal gray collar and armhole trim and a large charcoal block number on the front and back with no name, white basketball shorts with a charcoal side stripe, plain white socks and plain white-and-charcoal basketball shoes with no logos, no crest, no lettering, no manufacturer marks; the guard wears number 14 and the center wears number 44. Top row: both players standing side by side, guard on the left and center on the right, shown as full-body front view, three-quarter view, side profile and back view. Bottom row: four close-up headshots: the guard in a fierce defensive stare, the guard frustrated after being beaten, the center calm and focused, the center straining upward contesting a shot. Right panel: the guard alone in a low defensive stance with her hands active and her weight slightly on her heels, and the center alone jumping straight up with both arms fully raised, vertical, contesting at the rim.
+```
+
+Notes:
+- Seedance descriptors: "the guard from @RoadTeamW in white number 14", "the tall white-uniformed center number 44".
+- Jewelry is off for game footage (the choreography's §5 rule), so no earrings, no chains.
+- Distinct from our women at a glance: no braids, no ponytail (Nia), no curly puff (Tasha), and neither wears teal.
+- White with charcoal trim is neutral against both the Vipers' teal and the High Rollers' navy. Charcoal, not black: black trim would read as a Vipers alternate.
+- The right panel is a pose panel (the P1 defensive stance and the center's verticality), not an alt outfit; they never appear off the court.
+- Reject takes with any crest, wordmark, sponsor patch or swoosh-like mark on jersey or shoes, or a number in a font that mimics a real league's.
+
+### @RoadTeamM
+Episodes or slots: Season 1 trailer only. P2 (the catch-and-shoot) and P3 (the step-back three) at @ArenaHighRollers: #9 the wing who trails and contests, #31 the big in drop coverage. The "now" side of Pairs B and D.
+Purpose: the men's version of the same visiting team: a long, elite defender who does almost everything right, and a true 7-foot big sitting in the paint, so Dre's shots are made over real NBA size.
+
+```
+Character reference sheet, photorealistic cinematic style, soft even studio lighting, plain light gray background, 16:9 landscape layout, consistent face and body across every panel, no text, no labels, no logos. Subject: two anonymous professional men's basketball players from the same visiting team, each with an original face, shown together so their heights stay fixed. Player one, the wing defender: about 26 years old, mixed Black and Puerto Rican man, 6'6", long and lean with a long wingspan, wiry defined arms and narrow hips, light brown skin, a narrow face with high cheekbones and a thin mustache, alert hooded eyes, short dark two-strand twists, no jewelry. Player two, the big: about 28 years old, white man, 7'0", massive and heavy-shouldered with a thick chest and long powerful arms, pale skin, a broad square face with a short brown beard, deep-set gray eyes, close-cropped brown hair, no jewelry. Both wear the same away uniform: a plain white sleeveless basketball jersey with charcoal gray collar and armhole trim and a large charcoal block number on the front and back with no name, white basketball shorts with a charcoal side stripe, plain white socks and plain white-and-charcoal basketball shoes with no logos, no crest, no lettering, no manufacturer marks; the wing wears number 9 and the big wears number 31. Top row: both players standing side by side, wing on the left and big on the right, shown as full-body front view, three-quarter view, side profile and back view. Bottom row: four close-up headshots: the wing locked in on defense, the wing reaching late with a grimace, the big calm and watchful, the big shouting a defensive call. Right panel: the wing alone lunging forward to contest a jump shot with one hand straight up, no contact, and the big alone in a deep drop-coverage stance in the paint with his arms wide.
+```
+
+Notes:
+- Same uniform wording as @RoadTeamW, word for word, so the two sheets read as one club.
+- Seedance descriptors: "the defender from @RoadTeamM in white number 9", "the 7-foot center in white number 31".
+- Distinct from Dre at a glance: no low fade with full beard, no navy. The big's beard is short and brown; Dre's is full and black.
+- The right panel poses are the P3 contest (late, straight up, no foul) and the P2 drop coverage.
+- The choreography lists "a 6'6" wing, #9, and a 7'0" big, #31". The user brief calls them a defender and a big; it's the same pair.
+
+---
+
+## 2. Locations
+
+### @RowleyPark2011 (Season 1 trailer: K1, K2, K3, K4; @PlateA_Nia10 and @PlateB_Dre10)
+Story purpose: the warmest memory in the show. The court where Nia learned to pass because nobody gave her the ball back, where Ray built Dre's jumper, where they first played for popsicles. It must be instantly the same place as @RowleyPark and @Rooftop, just younger and more worn in a different way: same court, same roof, same palms, same light pole, seven years before the promise.
+Real-world grounding: a South LA city-park outdoor court beside a one-story stucco rec center, the kind with chain nets, weeds in the cracks and a gap in the fence the kids use; a time variant of @RowleyPark, not a new build.
+
+Daytime (K1 pickup run, K2 morning-to-midday lesson, K4 one-on-one):
+```
+Photorealistic cinematic still, vertical 9:16 composition. An outdoor public basketball court at a neighborhood park in Gardena, California, on a bright summer afternoon in 2011. Old weathered steel rims, one slightly bent down at the front, hanging chain nets, one net with a few snapped links dangling loose, on steel poles with rectangular steel backboards in chipped white paint. The green and red painted court surface sun-faded and cracked, thin weeds growing in the cracks, the white lines worn almost away. A tall chain-link fence around the court with one corner curled back into a gap at child height, a weathered green metal bench along the sideline. Directly behind the court, the one-story tan stucco rec center with its flat roof, low parapet, a newer clean white metal AC unit with no rust, and a metal access ladder at one corner. One tall floodlight pole on the rec-center side, switched off. Tall palm trees behind the building, power lines, a pale bleached blue sky. High summer sun, hard bright light with soft halation in the highlights, short crisp shadows, faded warm colors with only the court's green and red holding their color. Nostalgic, warm, sunlit memory. Shot on 35mm film, soft film grain. No people, no text, no logos.
+```
+
+Late afternoon (K3 H-O-R-S-E for popsicles; also usable for K4):
+```
+Photorealistic cinematic still, vertical 9:16 composition. An outdoor public basketball court at a neighborhood park in Gardena, California, in the late afternoon of a summer day in 2011, the game over and the court empty. Old weathered steel rims, one slightly bent down at the front, hanging chain nets, one net with a few snapped links dangling loose, on steel poles with rectangular steel backboards in chipped white paint. The green and red painted court surface sun-faded and cracked, thin weeds in the cracks, worn white lines. A tall chain-link fence with one corner curled back into a gap, a weathered green metal bench along the left baseline in the foreground. Behind the court, the one-story tan stucco rec center with its flat roof, low parapet, a newer clean white metal AC unit with no rust and a metal access ladder at one corner; one tall floodlight pole on the rec-center side, switched off; tall palm trees and power lines. Warm, lower afternoon sun from the side, long soft shadows of the fence and palms stretching across the court, a warm amber haze in the air, the sky still pale and bright, not yet sunset. Lazy, warm, end-of-summer-day mood. Shot on 35mm film, soft film grain. No people, no text, no logos.
+```
+
+Variants: for the K1 opening, add: "Seen from just outside the chain-link fence at a child's eye height, about 1.1 m, the fence links soft in the foreground, the curled-back gap at the left edge of the frame." For K4's background, add: "Low frontal view at about 40 cm from the top of the key, the tan stucco rec-center wall and fence filling the background, no rim in frame."
+
+Blocking notes for Seedance:
+- K1: the run is on the full court; the camera starts outside the fence and enters through the curled-back gap. Rim and chain net at the top of the 9:16 frame, kids below.
+- K2: Dre at the right elbow, about 12 feet out; Ray crouches beside him. The hero angle ends directly behind Dre, slightly low, the bent rim and chain net centered at the top against the bleached sky. A small girl soft on the bench in the far background.
+- K3: the green bench on the left baseline holds the popsicles (props added in Seedance). Locked side-on camera along the left baseline at a child's hip height, the rim top-left. Match to the Ep 5 Sc 2 fadeaway frame first.
+- K4: top of the key, rim off frame, the rec-center wall behind Nia.
+
+Notes:
+- Geography matches `locations-season-v2.md`: the court directly below the rec center (the @Rooftop roof, parapet and ladder), palms behind, chain-link fence, one floodlight pole on the rec-center side. Lay the result next to the built @RowleyPark and @Rooftop images; the roofline, pole position and palm silhouettes must line up.
+- The AC unit is the dating detail: clean and unrusted in 2011, rusty in 2018 (@Rooftop). The rims are old with chain nets; never the shiny Ep 11 rims.
+- **Flag:** the brief asks for a court that is *more* faded in 2011 than in 2018. Read literally, that implies a cheap repaint somewhere between 2011 and 2018. It's invisible on screen and fits the sun-bleached memory grade, so the prompt follows the brief. Will can drop "sun-faded" if he'd rather it be fresher.
+- Daytime is not golden hour: golden hour belongs to 2018 and the rooftop. 2011 is high sun, bleached and halated (the proposed "Memory: Gardena 2011" look). The late-afternoon version is warmer but still bright, with no orange sunset sky.
+- The backboards (chipped white steel) aren't specified in the built @RowleyPark prompt. If the built image shows a different backboard, edit this line to match it before generating.
+
+### @ArenaHighRollers (Season 1 trailer: P2, P3; @PlateB_Dre10 is painted from a P2 frame)
+Story purpose: Dre at the peak, at home. The audience has never seen him play a real game; this is the building at full volume in navy and silver, bright and electric, the opposite of the muted @HighRollersBench of his fall.
+Real-world grounding: an NBA regular-season home game in spring; the same Las Vegas arena as @Arena (one building, per the continuity anchors), dressed for the men's team.
+
+```
+Photorealistic cinematic still, vertical 9:16 composition. A packed professional basketball arena in Las Vegas on a regular-season game night, seen from courtside. The same arena building, now dressed for its men's team: polished hardwood court with a deep navy and metallic silver color scheme, a navy center circle and navy painted lane, glass backboards with silver-padded stanchions, a large scoreboard cube hanging overhead glowing navy and white with no readable numbers, navy and silver LED ribbon boards around the upper fascia showing only abstract light, a scorer's table with an LED front glowing navy. Bright white arena lights with haze hanging in the beams, cool silver highlights on the hardwood. A full home crowd in the stands blurred into the background, most of them in navy shirts, phone lights glittering, the lower rows lit and the upper deck falling into shadow. Electric, loud, high-energy home-team mood. Shot on cinema camera, slight haze in the lights. No recognizable faces, no readable text, no logos.
+```
+
+Variants:
+- P2 hero angle, add: "Seen from behind the left-wing three-point line, low, looking at the basket, the rim and net centered high in the frame against the haze and LED glow."
+- P3 hero angle, add: "Seen side-on from the right wing at hip height, the basket just off the right edge of the frame, the crowd behind the baseline rising in bokeh."
+
+Blocking notes for Seedance: Dre's shots come from the left wing (P2) and the right wing (P3). The navy bench is in the deep background on the sideline (teammates blurred navy, no sheet). Opponents wear white with charcoal (@RoadTeamM). Hero angle: low, the rim and lights in the upper frame, Dre in the lower half.
+
+Notes:
+- Navy is a deep blue, never purple or black; silver stays neutral, not blue (look-bible rule 7). Navy lives on the set, crowd and light, never on faces.
+- Not the @HighRollersBench look (muted, underexposed, Ep 26). Not playoff or Finals dressing: the High Rollers missed the 2026 playoffs, so no bunting, no gold, no special floor.
+- Grade note for the colorist: the "Arena" row of the look bible with navy and silver in place of teal and black (`arena LEDs with haze, navy and silver accents`).
+- Crowd only as blur, phone lights and shirt color. No banners, signs or readable boards.
+
+### @RowleyParkGolden2018 (optional; Season 1 trailer: T1, T2)
+Story purpose: the hour before the promise. The same court in the same sun that will light the rooftop above it an hour later, so the trailer can light-match from T2's chain net straight up to the Ep 1 rooftop close-up.
+Real-world grounding: the built @RowleyPark (2018, old rims, chain nets) at golden hour; a time-of-day variant, generated only if Seedance can't relight the night plate convincingly with "golden hour" in the text.
+
+```
+Photorealistic cinematic still, vertical 9:16 composition. An outdoor public basketball court at a neighborhood park in Gardena, California, at golden hour on a summer evening. Old weathered steel rims with hanging chain nets on steel poles, the cracked green and red painted court surface with faded white lines, a tall chain-link fence around the court, a weathered green metal bench along the sideline. Directly behind the court, the one-story tan stucco rec center with its flat roof, weathered parapet wall, an old rusty AC unit and a metal access ladder at one corner. One tall floodlight pole on the rec-center side, not yet switched on. Tall palm trees behind the building with a low warm orange sun sitting just above the rooftops between them, long shadows of the poles, fence and palms stretching across the court, warm orange light raking the asphalt, rim light glowing on the chain links and the fence, power lines and distant South Los Angeles rooftops. The sky warm gold and orange, just beginning to blush pink at the top. Nostalgic, warm, hopeful, last-hour-of-summer mood. Shot on 35mm film, soft film grain. No people, no text, no logos.
+```
+
+Variants: for T2's make, add: "Looking up at the rim from below, the chain net backlit gold against the low sun, a soft flare through the links, the rec-center parapet at the bottom edge of the frame."
+
+Blocking notes for Seedance: T1 is a one-on-one from the top of the key to the left block; T2 is on the right wing. Hero angle: low, rim and chain net in the upper frame against the gold sky, the parapet (the Ep 1 roof) behind; the sun behind the palms so it can flare between them. Wardrobe as Ep 1 (@Nia17 red tank, @Dre17 white #7).
+
+Notes:
+- Matches the Ep 1 rooftop light (`35mm film grain, golden hour`; "Memory: Gardena rooftop" in the look bible): warm orange sun, honey and copper skin, rim light on hair and shoulders. It's slightly earlier than the rooftop's "orange fading into pink and purple", so the sky here is still gold with only a hint of pink.
+- 2018 details: the AC unit is rusty (as on @Rooftop); the rims are the old ones with chain nets, never the Ep 11 rims.
+- Lay it next to @Rooftop and the built @RowleyPark: the parapet, ladder corner, pole and palms must sit where they do in those images.
+
+---
+
+## 3. Match plates (GPT Image edits, used as Seedance end frames, not character references)
+
+General method for both:
+1. Generate the pro clip first and lock the take.
+2. In FCPX, step to the exact match frame (spec below) and export a full-resolution still at the clip's native vertical size.
+3. In GPT Image, upload three images in this order: (1) the pro frame, (2) the kid's sheet, (3) the @RowleyPark2011 daytime image, plus (4) @RowleyBoys2011 for Plate A. Paste the edit instruction.
+4. Keep the plate's aspect identical to the clip. If GPT Image returns 1024x1536 (2:3), crop it to 9:16 so the eyes, ball and rim land on the same pixels as the pro frame. Check by stacking the plate over the pro frame at 50% opacity in FCPX: eyes, hands, ball and rim must overlay within a few pixels.
+5. Generate four takes; keep the one with the best face match to the kid's sheet *and* the closest overlay. Attach the plate as the **end frame** of the kid clip (K4 for A, K2 for B).
+
+The scale rule from the choreography: the kid is smaller, so the "camera" is closer; the kid's body fills the same frame height as the pro's. Match eyes, hands and ball, not lens distance.
+
+### @PlateA_Nia10 (Pair A: K4 end frame → P1)
+Source frame: P1 at about [3.5–4.5s], the real crossover, on the frame where the ball is at its lowest point mid-cross.
+Frame spec (from the choreography): low and frontal, lens at ball height (about 40 cm), just behind the defender's right hip. The defender's hip and reaching right hand soft in the left foreground. Nia's face on the upper-third line, frame center, eyes straight down the lens line. The ball at its lowest point mid-crossover, between her feet, crossing from frame left to frame right at about 80% of frame height. Rim off frame.
+
+```
+Repaint this exact frame, keeping the composition, camera height, lens angle, framing and every key position identical: the player's eyes on the upper-third line at frame center, the ball at its lowest point between her feet at about 80% of the frame height moving from left to right, the defender's hip and reaching hand soft and out of focus in the left foreground. Replace the professional player with the girl from the second image: the same small 10-year-old with her face, warm medium-brown skin, center-parted two thick braids tied with red, tiny silver studs, oversized faded red t-shirt, long baggy black shorts and worn white high-tops, scaled so her body fills the same space in the frame as the player did, in the same low crossover pose, eyes up and fierce, the ball switching from her right hand to her left. Change the ball to a worn, scuffed outdoor rubber basketball that is a little big for her hands. Replace the white-uniformed defender in the foreground with the heavy-set boy in the faded royal-blue t-shirt and long black shorts from the fourth image, only his right hip and his reaching right hand and forearm visible, soft and blurred, in the same place. Replace the arena with the outdoor court from the third image: the sun-faded, cracked green and red asphalt under her feet, and behind her the tan stucco rec-center wall and chain-link fence, no rim in frame. Relight the whole frame as a bright, sun-bleached summer afternoon in 2011 with high sun, soft halation, faded warm colors and soft 35mm film grain, her skin rich and warm, not washed out. Keep the same slight motion blur on the ball. No text, no logos, no numbers.
+```
+
+Notes:
+- Reject any take that moves her eyes off the upper-third line, moves the ball out of the bottom fifth, flips the crossover direction or brings the rim into frame.
+- Her face must match @Nia10 (lay it next to the sheet and `ep01_61s.jpg`). Center part and two braids, never a ponytail: the pro's high ponytail is the thing most likely to survive the repaint.
+- Kids stay in the modest outfit; reject takes where the tee becomes fitted.
+- The grade jump (bleached 2011 to clean arena LED) is intended; it's the eight years.
+
+### @PlateB_Dre10 (Pair B: K2 end frame → P2)
+Source frame: P2 at about [3.5–5s], on the release: the ball just off his fingertips.
+Frame spec (from the choreography): from directly behind the shooter, camera slightly low. His head and shoulders in the lower-middle, his right shooting arm extended up the right side of the frame, wrist snapped, the ball just off his fingertips at frame center, the rim and net centered at the top of the 9:16 frame.
+
+```
+Repaint this exact frame, keeping the composition, the low camera directly behind the shooter, the lens angle, framing and every key position identical: his head and shoulders in the lower middle of the frame, his right arm fully extended up the right side of the frame with the wrist snapped and fingers pointing at the rim, the ball just leaving his fingertips at the exact center of the frame, the rim centered at the top of the frame. Replace the professional player with the boy from the second image, seen from behind: the same skinny, long-limbed 10-year-old with deep brown skin and short faded sides with a soft curly top, wearing his oversized white sleeveless jersey with black trim and a large black number 7 on the back with no name over a plain gray t-shirt whose sleeve shows on his raised upper arm, scaled so his head, shoulders and arm fill the same space in the frame as the player's did, in the same release pose with his elbow tucked under the ball. Change the ball to a worn, scuffed outdoor rubber basketball. Replace the arena with the outdoor court from the third image: the old weathered steel rim, slightly bent, with a hanging chain net and a chipped white steel backboard centered at the top of the frame, a pale, bleached summer sky behind it, the tops of palm trees and the tan stucco rec-center roofline low in the background. Remove the defender, the crowd, the arena lights and the haze. Relight the frame as a bright, sun-bleached summer morning in 2011 with soft halation, faded warm colors and soft 35mm film grain, warm light on the back of his neck and arm. No text, no logos, no name on the jersey.
+```
+
+Notes:
+- Jersey: this follows the locked @Dre10 sheet in `kids-2011.md` (oversized white jersey with black trim and a black 7, no name, over a gray tee). **Flag:** the choreography's K2 Seedance text and its @Dre10 brief still say "a white tank top with a 7 drawn in marker". The sheet wins in the image; update K2's text to "the oversized #7 jersey" so the clip and its end frame agree.
+- From behind, the face is hidden, so the match lives in the hair (fade with a soft curly top, never the pro's low fade with a line-up), the narrow kid shoulders, the gray sleeve and the 7. Reject any take with a beard line, a gold chain or a name on the back.
+- Remove the trailing defender who flies past in P2; in K2 Dre shoots alone. If he can't be removed cleanly, the frame keeps him off the left edge.
+- K2 ends on the release with no net sound; the make belongs to P2. The rim in the plate is empty.
+- The same plate also serves the Movement 2 cut (K2 → Ep 4's existing shot from behind), but that cut isn't plate-matched; the editor eyeballs it.
+
+---
+
+## 8. Trailer video inserts (Seedance)
+
+Source: `trailer/seedance.md`, which also has the generation-order table and notes. Generate the pro clips P1 and P2 **first**, then make the match plates @PlateA_Nia10 and @PlateB_Dre10 from their frames, then generate the kid clips K4 and K2 with those plates attached as end frames.
+
+### K1 · "Nobody gave her the ball back" · References: @Nia10, @RowleyBoys2011, @RowleyPark2011
+
+- Choreographed length **8 s**. Generate at **10 s**. **Trim 0:00–0:08**; [8-10s] is a tail handle.
+- Slow motion: none in the clip. (In the trailer, a 2x slow on the bounce pass is allowed if K2's release isn't used in the same movement.)
+- Trailer slot: v2 0:03–0:05, cut on the pass, out before the layup.
+
+```
+Vertical 9:16, photorealistic cinematic, 35mm film grain, sun-bleached summer afternoon, soft halation, faded warm colors. Location @RowleyPark2011, a bright Saturday afternoon in summer 2011: old, slightly bent steel rims with chain nets, the faded and cracked green and red court with weeds in the cracks, the chain-link fence with a curled-back gap, the tan stucco rec center and palms behind; the high sun over the rec-center roof throws short, hard shadows under the players and bounces warm light up off the asphalt into their faces. @Nia10, the small girl with two braids in the oversized red tee, wears the outfit from her sheet; the boys from @RowleyBoys2011 wear plain tees and tanks. One continuous shot, no cuts. No dialogue.
+[0-2s] Handheld street-level camera at a child's eye level, starting just outside the chain-link fence with the links soft in the foreground, the rim and chain net at the top of the vertical frame and @Nia10 small and low in the center. A long shot clanks off the back of the rim and the chain net rattles; two bigger boys from @RowleyBoys2011 go up flat-footed under the rim, while @Nia10, a small 10-year-old girl with two braids tied in red, the only girl in a pickup game of bigger boys on a sun-bleached outdoor court, reads the long rebound off the chain-net rim from the free-throw line and catches it on the first bounce at chest height with two hands.
+[2-4s] The camera pushes through the gap in the fence onto the court. The tall heavy-set boy in the faded blue tee from @RowleyBoys2011, a head and a half taller, swipes down at the ball with his right hand; @Nia10 tucks the ball tight under her chin with her elbows out and pivots away on her left foot, the left foot staying planted, and his hand slaps her elbow, not the ball. She fills the lower half of the frame; he looms over her from frame left, his shoulders cut off by the top of the frame, sun flaring past his head.
+[4-6s] Handheld, holding low on her. A teammate on the right wing claps for the ball; @Nia10 turns her head and stares straight at him, and every defender's hips and eyes lean toward him.
+[6-7s] Without turning her eyes back, @Nia10 whips a one-handed left-hand bounce pass the other way, low between two boys' legs, to a cutter on the far baseline; the camera whips left with the pass, the rim now upper left.
+[7-8s] The cutter, soft in the background, lays it in off the glass and the chain net jangles. The tall boy spins around with his mouth open while @Nia10 jogs back on defense without smiling, sharp in the foreground, passing close by the lens.
+[8-10s] The handheld camera holds at a child's eye level as the boys turn and jog upcourt past it, the chain net still swaying under the old rim at the top of the frame in the bleached afternoon sun.
+Real game speed throughout, no slow motion. No subtitles, no text.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
+```
+
+### K2 · "One summer at a time" · Pair B "then" · References: @Dre10, @CoachRay2011, @RowleyPark2011 · End frame: @PlateB_Dre10
+
+- Choreographed length **8 s**. Generate at **10 s**. **Trim 0:02–0:10**; [0-2s] is a head handle, so the clip still **ends on the release** and the attached end frame lands on the last frame.
+- **End frame:** attach @PlateB_Dre10 as the end frame (the way @RooftopSpin was attached to Ep 1's establishing shot). **Generate P2 first**, pull its release frame, make the plate, then generate this clip.
+- Slow motion: the release, [8.5-10s] (choreography [6.5-8s] plus the 2 s head).
+- Trailer slots: v2 0:06.5–0:08 (Ray's fingers on the elbow only, source 0:02–0:05); v2 0:25–0:26.5 (the slow-motion release, cut to Ep 4 Sc 2); optional flash before P2 (Pair B).
+- The small girl on the bench is never tagged and never sharp. Do **not** attach @Nia10 here.
+
+```
+Vertical 9:16, photorealistic cinematic, 35mm film grain, sun-bleached summer morning, soft halation, faded warm colors. Location @RowleyPark2011 on a quiet weekday morning in summer 2011, no game: the old, slightly bent steel rim with its chain net, the faded cracked green and red court, the green metal bench, the tan stucco rec center and palms; bright morning sun from the side, the sky pale and bleached. @Dre10, the tall skinny boy in the oversized number 7 jersey over a gray t-shirt, wears the outfit from his sheet; @CoachRay2011, the coach in the maroon polo with the whistle, is in his early fifties with gray only at his temples. One continuous shot, no cuts. No dialogue.
+[0-2s] Three-quarter front close-up at the boy's height on a gimbal, the morning sun side-lighting his face: @Dre10 stands alone at the right elbow, wipes his palms on his shorts and holds his hands out for the ball, eyes on the rim; far in the background a small girl sits on the green bench spinning a ball on her finger, out of focus.
+[2-5s] On a sun-bleached outdoor court, @Dre10, a skinny 10-year-old boy in an oversized white number 7 jersey, catches a bounce pass from a man's hands entering the frame, sets his feet with his knees bent and holds the basketball up to shoot with his right elbow flaring out to the side; @CoachRay2011, the coach in the maroon polo, crouches to his height, his big hand on the skinny elbow filling the lower frame, taps the elbow in under the ball with two fingers, turns the ball onto his fingertips and sets his left hand on its side.
+[5-7s] @CoachRay2011 stands and steps away out of frame right without a word. @Dre10 exhales, eyes on the front of the rim, as the camera arcs slowly and steadily around his right side to directly behind him, slightly low.
+[7-8.5s] From directly behind and slightly low, @Dre10 bends his knees and rises into one smooth jump shot with his elbow tucked under the ball, the ball rising from his forehead up the right side of his face, his guide hand coming off clean.
+[8.5-10s] Slow motion: the shot ends on the release, his right arm fully extended up the right side of the frame, wrist snapped, fingers pointing at the rim, the ball just leaving his fingertips at frame center toward the old chain-net rim centered at the top of the frame, the pale bleached sky above it. Hold on the release; the ball never reaches the rim.
+Real speed except the one slow-motion release. No subtitles, no text.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
+```
+
+### K3 · "Popsicles" · Pair C "then" · References: @Nia10, @Dre10, @RowleyPark2011
+
+- Choreographed length **9 s**. Generate at **10 s**. **Trim 0:00–0:09**; [9-10s] is a tail handle.
+- **Before generating:** pull the Ep 5 Sc 2 fadeaway frame (about [22–27s]) and match this camera to it: side, angle, which way she fades, where the rim sits. As written, beat [5-7s] is side-on from the left baseline with the rim top-left over her fading body. **If Ep 5's frame is frontal, replace only the camera sentence of [5-7s]** with "Low frontal camera at a child's hip height, facing her, the rim at the top of the frame behind her" and keep everything else.
+- Slow motion: the peak of the fadeaway, [5.5-6.5s].
+- Trailer slots: v2 0:05–0:06.5 (Dre's popsicle point, source 0:00–0:01.5); v2 0:32.5–0:33.5 (the fade's peak, match cut to Ep 5 Sc 2).
+- The popsicle wrappers are plain paper with no print.
+
+```
+Vertical 9:16, photorealistic cinematic, 35mm film grain, sun-bleached summer afternoon, soft halation, faded warm colors. Location @RowleyPark2011, late afternoon in summer 2011, the pickup run over: the old chain-net rim, the faded cracked green and red court, the green metal bench, palms; the lower, warmer sun comes from behind the palms and lays long soft shadows across the court, with soft halation on the chain net. @Nia10, the small girl with two braids in the oversized red tee, and @Dre10, the tall skinny boy in the oversized number 7 jersey, wear the outfits from their sheets. One continuous shot, no cuts. No dialogue.
+[0-3s] Locked side-on camera along the left baseline at a child's hip height, the rim and chain net in the upper frame, the kids below, the green bench at the frame's edge: @Dre10 grins and points at two wrapped popsicles waiting on a green bench, then at himself, then tries a showy one-handed hook shot from the right block that rolls around the chain-net rim and out.
+[3-5s] Same locked camera. @Nia10 takes the ball from him without a word and walks to the left baseline about ten feet out; @Dre10 jogs out and holds one hand up in front of her, teasing.
+[5-7s] Locked side-on camera, the rim at the top left over her fading body, the sun rimming her braids: @Nia10 jab-steps with her right foot and rises off both feet into a small fadeaway jumper, leaning back with her legs kicked forward, releasing it high over @Dre10's teasing raised hand; in slow motion at the peak of the fade, the ball arcs up toward the rim at the top of the frame.
+[7-8s] Back to real speed: the ball drops through the chain net. @Dre10's jaw drops.
+[8-9s] The camera tracks a few steps with them to the bench: @Nia10 picks up both popsicles from the bench and hands him one, and @Dre10 takes it, laughing in disbelief.
+[9-10s] Hold the side-on frame on the two kids at the bench in the low warm sun, the old rim and chain net above them.
+Real speed except the one slow-motion moment. No subtitles, no text.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
+```
+
+### K4 · "The crossover, age 10" · Pair A "then" · References: @Nia10, @RowleyBoys2011, @RowleyPark2011 · End frame: @PlateA_Nia10
+
+- Choreographed length **5 s**. Generate at **5 s**. **Trim 0:00–0:05** (all of it). No handle: the clip must end exactly on the crossover bounce, which is the attached end frame.
+- **End frame:** attach @PlateA_Nia10 as the end frame. **Generate P1 first**, pull its crossover frame (the ball at its lowest point mid-cross, about 0:03.5–0:04.5 of P1), make the plate, then generate this clip.
+- Slow motion: none (the editor may ramp the last 6 frames into the cut).
+- Trailer slot: v2 0:45–0:45.5, cutting on the bounce to P1's crossover on the beat drop.
+
+```
+Vertical 9:16, photorealistic cinematic, 35mm film grain, sun-bleached summer afternoon, soft halation, faded warm colors. Location @RowleyPark2011, a bright afternoon in summer 2011: the faded cracked green and red court at the top of the key, the tan stucco rec-center wall behind her, the rim off frame; high sun from behind the camera, warm light bouncing up off the asphalt onto her face. @Nia10, the small girl with two braids in the oversized red tee, wears the outfit from her sheet; the tall heavy-set boy in the faded blue tee is from @RowleyBoys2011. One continuous shot, no cuts. No dialogue.
+[0-2s] Low frontal shot at ball height on a sun-bleached outdoor court, the lens just behind the boy's right hip: @Nia10 dribbles low with her right hand at knee height at the top of the key against a much taller boy from @RowleyBoys2011, his hip and reaching hand blurred in the left foreground, her face on the upper third at frame center and her eyes up on his chest, not the ball.
+[2-3.5s] Same low frontal frame. @Nia10 hesitates with her shoulders and eyes as if she's going right; he straightens and reaches in with his right hand from the left foreground.
+[3.5-5s] Same low frontal frame. @Nia10 snaps a low, hard crossover from her right hand to her left under his reach, the ball crossing low from frame left to frame right; the shot ends on the ball's low bounce between her feet as his hips turn the wrong way, her eyes still up, held on that frame.
+Real speed throughout, no slow motion. No subtitles, no text.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
+```
+
+---
+
+## Era 2: TEENS · summer 2018 · Rowley Park at golden hour · both 17
+
+Look words: `35mm film grain, golden hour` ("Memory: Gardena rooftop (golden hour)" brought down to court level). Wardrobe is Ep 1's. **Do the @Dre17 curly-top sheet fix before generating T1 or T2.** If Seedance won't relight the night @RowleyPark plate convincingly, the fallback is a golden-hour still, `@RowleyParkGolden2018` (choreography §6).
+
+### T1 · "Next bucket" · References: @Nia17, @Dre17, @RowleyPark
+
+- Choreographed length **9 s**. Generate at **10 s**. **Trim 0:00–0:09**; [9-10s] is a tail handle.
+- Slow motion: the reverse leaving her left fingertips, [6.5-7.5s].
+- Trailer slot: v2 0:08–0:10, from the hesitation to the reverse (source about 0:02–0:08).
+
+```
+Vertical 9:16, photorealistic cinematic, 35mm film grain, golden hour. Location @RowleyPark at golden hour in summer 2018, low sun behind the palms, long shadows across the green and red court; the old steel rims with chain nets, the tan stucco rec center with its parapet and roofline behind the court. @Nia17 wears the faded red tank top, black shorts with white trim and worn high-tops, two long braids; @Dre17 wears the white sleeveless number 7 jersey with black trim, gray shorts and black high-tops. One continuous shot, no cuts. No dialogue.
+[0-2s] Handheld low tracking shot at hip height, backpedaling ahead of her, @Dre17's back soft in the foreground, @Nia17's face sharp, the rim top right of the frame, the low sun rimming her braids and shoulders: golden hour at @RowleyPark, long shadows on the old court with chain nets; after the check ball, @Nia17 in her red tank top attacks @Dre17 in his white number 7 jersey in a one-on-one with a low right-hand dribble at knee height and a quick in-and-out dribble; his feet shuffle and he holds.
+[2-4s] Same backpedaling handheld. At the elbow @Nia17 hesitates, stopping her feet and lifting her eyes and shoulders to the rim, and the hesitation makes @Dre17 rise out of his stance to contest, hands up.
+[4-5.5s] As he comes up, @Nia17 snaps a quick between-the-legs crossover from right to left and explodes low past his right hip, the ball on her left side away from him; @Dre17 turns and recovers with two long strides.
+[5.5-6.5s] The operator swings to the left baseline under the basket, looking up: the backboard and rim fill the top third against the golden sky and the rec-center parapet. @Nia17 gathers with two hands on her right foot at the left block, takes off off her left foot and carries the ball under the rim to the right side, rising in the lower left.
+[6.5-8s] Slow motion as @Nia17 finishes a left-handed reverse layup high off the glass and the ball leaves her fingertips, @Dre17's long right arm reaching from the other side and entering from the left, the rim shielding the ball; back to real speed as the ball kisses the glass.
+[8-9s] Camera at eye level on her: the ball drops through the chain net, @Nia17 lands balanced and backpedals grinning with her eyebrows up, the low sun flaring behind her; @Dre17, soft beside her, laughs with his hands on his head.
+[9-10s] Hold at eye level on @Nia17's grin, backlit gold, the sun flare drifting across the lens.
+Real game speed except the one slow-motion moment. No subtitles, no text.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
+```
+
+### T2 · "The answer" · Pair D "then" · References: @Dre17, @Nia17, @RowleyPark
+
+- Choreographed length **8 s**. Generate at **10 s**. **Trim 0:00–0:08**; [8-10s] is a tail handle.
+- **Pair D:** generate P3 first and pull its landing frame (P3 about 0:04.0); check that this clip's landing (about 0:04.5–0:05) has the same composition: hip height, perpendicular, his shooting-hand side, rim off frame right, landing in the lower third, defender lunging in from frame right. The editor finds the frames; there is no plate.
+- Slow motion: the ball dropping through the chain net with the low sun flaring through the links, [6.5-7.5s].
+- Trailer slots: v2 0:10–0:12 (the step-back and the slow-motion net, then the light-match cut to the Ep 1 rooftop); v2 1:00–1:00.5 (the landing only, into P3).
+
+```
+Vertical 9:16, photorealistic cinematic, 35mm film grain, golden hour. Location @RowleyPark at golden hour in summer 2018, low sun behind the palms, long shadows across the green and red court; the old steel rims with chain nets, the rec-center parapet behind. @Dre17 wears the white sleeveless number 7 jersey with black trim, gray shorts and black high-tops; @Nia17 wears the faded red tank top, black shorts with white trim and worn high-tops, two long braids. One continuous shot, no cuts. No dialogue.
+[0-2.5s] Camera at hip height, side-on from his shooting-hand side about four meters away, the low sun raking across both of them: golden hour at @RowleyPark; @Dre17 in his white number 7 jersey, a cocky little smile, shows off with a right-hand dribble and a behind-the-back dribble from right to left and straight back with a crossover to his right on the right wing against @Nia17 in her red tank top, who stays in front, laughing, hands active.
+[2.5-4s] The camera glides sideways with the drive: @Dre17 drives with two hard right-hand dribbles toward the right elbow and @Nia17 slides with him, low.
+[4-5s] Same perpendicular hip-height frame, the rim off frame right: @Dre17 plants his right foot, gathers the ball with both hands on the last dribble and hops back behind the three-point line, landing on both feet square to the rim, centered, his landing in the lower third.
+[5-6.5s] @Nia17 lunges in from frame right to contest with a high hand, no contact, and @Dre17 rises over her into a smooth jump shot with his elbow tucked and his follow-through held, the ball's arc leaving the top right of the frame as the camera tilts up after it.
+[6.5-8s] Tilted up to the rim and chain net at the top of the frame, backlit gold: slow motion as the ball drops through the chain net with the low sun flaring through the links; back to real speed as the camera tilts down to the two of them, @Dre17 holding his follow-through a beat too long and looking at her, and @Nia17 shoves his shoulder, laughing.
+[8-10s] Hold at hip height on the two of them laughing in the low gold sun, long shadows stretching across the court.
+Real game speed except the one slow-motion moment. No subtitles, no text.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
+```
+
+---
+
+## Era 3: PROS · 2026
+
+Game wardrobe rule (choreography §5): no jewelry in a game. **@Dre25 plays without the gold chain and the diamond stud** (keep the low fade, line-up and full beard); **@Nia24 plays without earrings, braids in a high ponytail.** Uniforms show numbers only. Opponents are @RoadTeamW / @RoadTeamM: plain white uniforms with charcoal trim, numbers only. Every pro prompt says "no readable text, no logos" (rule 8).
+
+### P1 · "The hero possession" · Pair A "now" · References: @Nia24, @RoadTeamW, @Arena
+
+- Choreographed length **10 s**. Generate at **10 s**. **Trim 0:00–0:10** (all of it).
+- **Generate first.** Pull the Pair A frame (the ball at its lowest point mid-crossover, crossing frame left to frame right, about 0:03.5–0:04.5) for @PlateA_Nia10.
+- Slow motion: the scoop leaving her left fingertips above the center's hand, [7.5-8.5s]. Nothing else is slowed.
+- Trailer slot: v2 0:45.5–0:49.5, on the beat drop.
+- The teal teammate in the right corner is untagged and out of focus (it reads as Tasha only in the alt ending, which attaches @Tasha).
+
+```
+Vertical 9:16, photorealistic cinematic, arena LEDs with haze, saturated teal and black, high energy. Location @Arena on game night in summer 2026, third quarter: the teal and black court, polished hardwood reflecting the overhead LED lights, haze hanging in the light, the crowd in shadow and bokeh. @Nia24 wears her teal and black number 3 game uniform, her long braids up in a high ponytail, no earrings and no jewelry; the opponents from @RoadTeamW wear plain white uniforms with charcoal trim, numbers only. One continuous shot, no cuts. No dialogue.
+[0-2.5s] Low-angle tracking shot on a gimbal at ball height, just behind the defender's right hip, her hip and reaching hand soft in the left foreground, the overhead LEDs giving a hard top light and a sheen on foreheads: arena lighting with haze in @Arena; @Nia24, the woman with braids in a high ponytail in the teal and black number 3 jersey, sizes up a defender from @RoadTeamW (white uniform, number 14) at the top of the key with two low between-the-legs dribbles, ball below the knee, eyes up on the rim; her face sits on the upper third at frame center and the defender crouches, hands active, shading her right.
+[2.5-3.5s] Same low frame. @Nia24 hesitates, stopping her feet and lifting her eyes and shoulders to the rim, to freeze her; the defender in white freezes, weight on her heels.
+[3.5-4.5s] Same low frame. @Nia24 fakes with an in-and-out and snaps a hard, low crossover from right to left that turns the defender's hips, the ball crossing low from frame left to frame right at its lowest point; the defender is beaten by half a step.
+[4.5-7s] The camera swings with her down the left side of the lane as @Nia24 drives left at full speed, ball in her left hand, shoulder low, the beaten defender sliding out of focus and out of frame; the tall white-uniformed center, number 44 from @RoadTeamW, steps up to the edge of the restricted area with her arms straight up.
+[7-7.5s] Low under the left side of the basket looking up, the backboard and rim in the top third against the arena LEDs and haze, the center's raised hands mid-frame: @Nia24 gathers at the left block on her right foot and takes off early off her left foot, rising in the lower left.
+[7.5-8.5s] Slow motion only as the ball leaves her fingertips: @Nia24 lifts a high left-handed scoop off the glass at a steep angle over the raised hands of the tall white-uniformed center, who jumps a fraction late, straight up, no contact.
+[8.5-10s] Back to full speed: it drops through the net and @Nia24 lands balanced, left foot then right, and turns upcourt without looking back as the crowd erupts; medium shot holding on her face turning upcourt, crowd bokeh behind.
+Real game speed except the one slow-motion moment. Low-angle tracking camera at ball height, then low under the basket with the rim and arena lights at the top of the frame; no readable text, no logos. No subtitles, no text.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
+```
+
+### P1-ALT (optional) · "The no-look dime" · Pair A "now" · References: @Nia24, @Tasha, @RoadTeamW, @Arena
+
+- **Generate only if Will picks the pass** over the scoop (choreography §9, item 3; the choreographer recommends the scoop). Beats [0-7s] are P1's, unchanged, so the Pair A crossover frame is identical; if this replaces P1, pull @PlateA_Nia10 from this clip instead.
+- Choreographed length **10 s**. Generate at **10 s**. **Trim 0:00–0:10**.
+- Slow motion: the choreography's alt gives none, so I moved P1's one slow moment to the pass leaving her hand, [7.5-8.5s]. Tasha's finish plays at real speed.
+- Wardrobe: @Tasha's gold nameplate necklace comes off for the game (the same no-jewelry rule).
+
+```
+Vertical 9:16, photorealistic cinematic, arena LEDs with haze, saturated teal and black, high energy. Location @Arena on game night in summer 2026, third quarter: the teal and black court, polished hardwood reflecting the overhead LED lights, haze hanging in the light, the crowd in shadow and bokeh. @Nia24 wears her teal and black number 3 game uniform, her long braids up in a high ponytail, no earrings and no jewelry; @Tasha wears her teal and black number 21 game uniform with her big curly puff and no necklace; the opponents from @RoadTeamW wear plain white uniforms with charcoal trim, numbers only. One continuous shot, no cuts. No dialogue.
+[0-2.5s] Low-angle tracking shot on a gimbal at ball height, just behind the defender's right hip, her hip and reaching hand soft in the left foreground, the overhead LEDs giving a hard top light and a sheen on foreheads: arena lighting with haze in @Arena; @Nia24, the woman with braids in a high ponytail in the teal and black number 3 jersey, sizes up a defender from @RoadTeamW (white uniform, number 14) at the top of the key with two low between-the-legs dribbles, ball below the knee, eyes up on the rim; her face sits on the upper third at frame center and the defender crouches, hands active, shading her right; @Tasha, the woman with the big curly puff in number 21, is spaced in the right corner, out of focus.
+[2.5-3.5s] Same low frame. @Nia24 hesitates, stopping her feet and lifting her eyes and shoulders to the rim, to freeze her; the defender in white freezes, weight on her heels.
+[3.5-4.5s] Same low frame. @Nia24 fakes with an in-and-out and snaps a hard, low crossover from right to left that turns the defender's hips, the ball crossing low from frame left to frame right at its lowest point; the defender is beaten by half a step.
+[4.5-7s] The camera swings with her down the left side of the lane as @Nia24 drives left at full speed, ball in her left hand, shoulder low, the beaten defender sliding out of focus and out of frame; the tall white-uniformed center, number 44 from @RoadTeamW, steps up to the edge of the restricted area, and @Tasha slides from the corner to seal on the right block.
+[7-7.5s] Low under the left side of the basket looking up across the lane, the rim at the top of the frame against the arena LEDs and haze: at the restricted area the center commits to her, arms up.
+[7.5-8.5s] Slow motion only as the ball leaves her hand: @Nia24, eyes still on the rim, flips a left-handed no-look bounce pass behind the center to @Tasha sealing on the right block.
+[8.5-10s] Back to full speed: @Tasha goes up strong and finishes through contact off the glass as the center recovers into her, the ball drops through the net, and @Nia24 is already turning upcourt without looking back as the crowd erupts; hold on @Nia24's face, crowd bokeh behind.
+Real game speed except the one slow-motion moment. No readable text, no logos. No subtitles, no text.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
+```
+
+### P2 · "The picture-perfect jumper" · Pair B "now" · References: @Dre25, @RoadTeamM, @ArenaHighRollers
+
+- Choreographed length **8 s**. Generate at **10 s**. **Trim 0:00–0:08**; [8-10s] is a tail handle.
+- **Generate before K2.** Pull the Pair B frame (from directly behind, the ball just off his fingertips at frame center, rim centered at the top, about 0:04.0–0:04.3, in the slow-motion section, so there are plenty of frames to choose from) for @PlateB_Dre10.
+- Slow motion: the follow-through and the ball in flight, release to the net, [4-5.5s].
+- Trailer slot: v2 1:04.5–1:06 (optionally after a 0.5 s K2 release flash).
+- The screener and passer are blurred navy teammates, untagged.
+
+```
+Vertical 9:16, photorealistic cinematic, arena lighting with navy and silver accents and haze, high energy. Location @ArenaHighRollers on game night in spring 2026, fourth quarter: polished hardwood with navy and silver paint, a full crowd in shadow with phone lights, white arena LEDs cutting through the haze. @Dre25 wears his navy and silver number 7 game uniform, low fade, line-up and full beard, no gold chain and no earring; the opponents from @RoadTeamM wear plain white uniforms with charcoal trim, numbers only; his teammates are blurred navy uniforms. One continuous shot, no cuts. No dialogue.
+[0-2s] Steady low tracking shot from behind and to the left of him, the LEDs rimming his shoulders through the haze: arena lighting with navy and silver accents and haze in @ArenaHighRollers; @Dre25, the bearded man in the navy and silver number 7 jersey, walks his defender from @RoadTeamM (white uniform, number 9) into the lane with a jab step, then sprints off a screen at the left elbow, his defender clipped by the screener's set shoulder.
+[2-3.5s] The camera settles directly behind him, slightly low. A chest-high pass arrives from a blurred passer at the top of the key and @Dre25 hops into the catch behind the three-point line on the left wing, both feet landing together, square to the rim.
+[3.5-4s] Directly behind him, slightly low: in one smooth motion @Dre25 rises straight up with his elbow tucked under the ball, the ball rising from his shooting pocket up the right side of his face.
+[4-5.5s] Slow motion from the release: @Dre25 releases at the top with his guide hand off clean and his follow-through held, his right arm extended up the right side of the frame, the ball just off his fingertips at frame center and arcing toward the rim and net centered at the top of the frame against the LEDs and haze; the defender in white flies past late with a high hand, no contact.
+[5.5-8s] Back to real speed, a quick push-in on his face: @Dre25 lands on the same spot, follow-through still held, and turns his head toward the crowd before it drops cleanly through the net as the arena roars and the navy bench in the background comes off its seats.
+[8-10s] Hold close on @Dre25's face, calm and certain, as he jogs back upcourt, the crowd's phone lights in bokeh behind him.
+Real game speed except the one slow-motion moment. Steady low tracking camera settling directly behind him; no readable text, no logos. No subtitles, no text.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
+```
+
+### P3 · "Over the contest" · Pair D "now" · References: @Dre25, @RoadTeamM, @ArenaHighRollers
+
+- Choreographed length **8 s**. Generate at **10 s**. **Trim 0:00–0:08**; [8-10s] is a tail handle.
+- **Generate before T2.** Pull the Pair D frame (both feet landing, about 0:04.0) and use it to check T2's camera.
+- Slow motion: both feet landing and the rise over the contest, [4-5s], so T2's landing cuts straight into slow motion.
+- Trailer slot: v2 1:00.5–1:02.5, after T2's landing.
+- The shot clock and scoreboard stay out of frame; the horn is heard only.
+
+```
+Vertical 9:16, photorealistic cinematic, arena lighting with navy and silver accents and haze, high energy. Location @ArenaHighRollers on game night in spring 2026, late fourth quarter, tie game: polished hardwood with navy and silver paint, a full crowd in shadow with phone lights, white arena LEDs cutting through the haze. @Dre25 wears his navy and silver number 7 game uniform, low fade, line-up and full beard, no gold chain and no earring; the defender from @RoadTeamM wears a plain white uniform with charcoal trim, number 9. One continuous shot, no cuts. No dialogue.
+[0-2s] Camera at hip height, side-on from his shooting-hand side, perpendicular to him, the overhead LEDs giving a hard top light through the haze: arena lighting with navy and silver accents and haze in @ArenaHighRollers; on the right wing, @Dre25, the bearded man in the navy and silver number 7 jersey, holds the ball in triple threat and jab-steps hard with his right foot at a defender from @RoadTeamM (white uniform, number 9), who drops a step.
+[2-3.5s] The camera glides sideways with the drive: @Dre25 drives with two hard right-hand dribbles toward the right elbow, his shoulder lightly into the defender's chest, low.
+[3.5-4s] Same perpendicular hip-height frame, the rim off frame right: @Dre25 plants his right foot, gathers with both hands on the last dribble and hops back.
+[4-5s] Slow motion: @Dre25 lands on both feet behind the three-point line, square to the rim, centered, his landing in the lower third, as the defender lunges back in from frame right with a high hand, and @Dre25 rises over the contest with his elbow tucked.
+[5-6s] Back to real speed: @Dre25 releases at the top, follow-through held, no contact; the camera tilts up with the ball's arc to the rim and net at the top of the frame, arena LEDs and haze behind it.
+[6-8s] The ball drops through the net as the arena rises to its feet; a low wide shot as @Dre25 lands in balance, follow-through held, and walks backward toward half court without expression, the crowd rising behind him in bokeh.
+[8-10s] Hold the low wide on @Dre25 still walking backward, expressionless, the standing crowd's phone lights blurred behind him.
+Real game speed except the one slow-motion moment. Camera at hip height, side-on from his shooting-hand side, tilting up to the rim at the top of the frame; no readable text, no logos. No subtitles, no text.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
+```
+
+---
