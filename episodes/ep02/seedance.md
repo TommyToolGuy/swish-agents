@@ -138,6 +138,30 @@ Audio: no music, no score, no soundtrack. Natural ambient sound only: cabin hum,
 
 **If downtown still won't take:** make a background plate in GPT Image (an empty downtown LA street at golden-hour morning, seen through a rear car window) and attach it as **@DowntownLA_Rear**. Add "the street seen through the rear window is @DowntownLA_Rear". A reference image beats text for backgrounds.
 
+### "Over the Driver's Shoulder" (about 10s, three cuts; Will, Dec 13)
+Coverage of the same moment from the front. It sets up The Hands: the line comes in as Dre is about to answer, and the push-down follows in The Hands.
+
+**References:**
+- **@Dre17Hoodie**
+- **@NiaCallScreen** (shot 2)
+- **Optional @SUVBackSeat2018,** for the interior only.
+- **Optional @DowntownLA_Rear** (see v3).
+
+```
+Vertical 9:16, photorealistic cinematic, 35mm film grain, soft hazy early-morning light through dark tinted glass. The interior of a black SUV DRIVING through downtown Los Angeles in the early morning; if @SUVBackSeat2018 is attached, use it only for the black leather interior, never for what is outside the windows. Through the windows, tall office towers, older stone buildings, traffic lights and sidewalk palms slide steadily past, and warm low sun flickers between the buildings, so bands of light and shadow sweep through the cabin every second or two; the cabin sways gently with the road. @Dre17Hoodie, the 17-year-old boy, sits in the RIGHT rear passenger seat, behind the front passenger seat, against his door: plain soft-black heavyweight fleece pullover hoodie, hood down, plain black jeans, short fade with a fuller curly top, no jewelry, rich natural dark skin tones. The phone is a 2018-era smartphone: plain black, matte black back, a round home button, no notch, no logo, one screen on the front only, lying screen up on his left thigh.
+[0-4s] SHOT 1, over the driver's right shoulder. The camera is inside the SUV in front of the driver's side, low behind the driver, looking back diagonally across the cabin past the driver's right shoulder to the boy in the right rear seat. The driver's right shoulder and the back of his head and neck fill the near left of the frame, soft and out of focus, in a dark suit jacket; the driver's face is never seen. The front passenger seat stays out of frame on the right. The boy is in focus in the back seat, framed between the driver's shoulder and the right edge of the frame, the rear window bright behind him with the city pulling away. He sits still, looking ahead. The phone on his lap lights up and buzzes; a cold plum-white glow comes up on his chin. His eyes drop to it.
+[4-6s] SHOT 2, cut to an extreme close-up of the phone screen on his thigh, filling the frame: the incoming-call screen from @NiaCallScreen, a dark plum-purple blurred background, the name "Nia" and the word "home" near the top, a red Decline button and a green Accept button near the bottom. The phone buzzes, the image trembling slightly with each pulse; black denim soft at the edges.
+[6-10s] SHOT 3, cut to a medium close-up of @Dre17Hoodie from the front, between the front seats, slightly low, 35mm, shallow depth of field, the rear window soft and bright behind him. He picks the phone up in both hands and his thumb moves toward Accept, his face lit from below by the cold glow, about to answer. A man's voice comes from the front passenger seat, off screen, flat and unhurried: "No calls. No distractions." The boy freezes, his thumb just above the screen, his eyes still on the phone. His mouth stays closed. Hold.
+No subtitles, no text other than the call screen in shot 2, no readable signs.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only: cabin hum, city traffic, the phone's buzz.
+```
+
+**Notes:**
+- **The driver** is a different man from the one in the passenger seat. Only his shoulder and the back of his head show.
+- **The man's voice** comes from the passenger seat, so the speaker is never on screen. Record it with the flat one-off voice, not Victor's.
+- **Cuts:** shot 3 can end on his frozen thumb and cut straight into The Hands at the point where the man's hand comes in (6s in The Hands), so the push-down happens in that clip.
+- **If Seedance merges the three shots,** generate them as three separate clips: 4s, 2s and 4s. Shot 2 is often cleaner with the screenshot composited in FCPX: generate a plain glowing plum screen, then track the image on.
+
 ### "The Hands" (14s, scene 16–30s)
 **References:**
 - **@PrevisHands** = `previs/ep02/ep02_hands_previs_animatic.mp4` (motion and framing only)
