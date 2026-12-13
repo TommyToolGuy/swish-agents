@@ -1,5 +1,7 @@
 # Season 1 trailer and teaser — copied from the Swish doc
 
+> **Superseded by `trailer/trailer-v2.md`** (the 1:18 trailer with the new basketball inserts). This file is kept as the original 60s cut and as the source for clip labels.
+
 A 60-second vertical trailer cut entirely from Season 1 footage, so nothing new needs to be generated except the title card. It plays in three movements: the promise and the betrayal, the reunion, then everything falling apart. It teases the airport ending without giving away Coach Ray's collapse.
 Sound plan
 Mute Seedance's audio on every clip and use your ElevenLabs dialogue lines.
