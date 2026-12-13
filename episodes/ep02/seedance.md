@@ -116,6 +116,28 @@ Audio: no music, no score, no soundtrack. Natural ambient sound only: cabin hum,
 - The street keeps moving in both windows, and there's no yellow house.
 - The glow comes from his left thigh, toward the middle seat.
 
+### "Dre looks down" v3: downtown LA background (Will, Dec 13)
+v2 still came back with the same Gardena street. The cause is the **@SUVBackSeat2018 image itself**: its rear window has the Ep 1 street baked in, and Seedance copies the reference image over the text.
+
+v3 moves the background to downtown Los Angeles, which reads as later in the drive. **Either drop @SUVBackSeat2018 for this shot, or attach it with the "interior only" line below.** Everything else stays the same.
+
+**References:**
+- **@Dre17Hoodie**
+- **@PrevisLookDown,** for timing and head movement only.
+- **Optional @SUVBackSeat2018,** for the interior only.
+- **Optional @Ep1Dre073,** for face continuity.
+
+```
+Vertical 9:16, photorealistic cinematic, 35mm film grain, soft hazy early-morning light through dark tinted glass. Use @PrevisLookDown only for the timing and the head movement, not for the framing. If @SUVBackSeat2018 is attached, use it only for the black leather interior, never for what is outside the windows. The rear seat of a black SUV DRIVING at a steady pace through downtown Los Angeles in the early morning: through the rear window behind him, a downtown street pulls steadily away, with tall glass-and-concrete office towers, older stone buildings, traffic lights, palm trees along the sidewalk and a few cars behind, all receding into a soft golden haze; nothing in the rear window stays in the same place. Through the tinted side window at the left edge of the frame, building fronts, storefront glass, columns and street poles streak past continuously. No houses, no yellow house, no residential street. Warm low sun flickers between the buildings, so bands of light and shadow sweep across his face and hoodie every second or two, and the cabin sways gently with the road. Inside, the cabin is cool, deep shadow with no lights on. @Dre17Hoodie, the 17-year-old boy, sits in the RIGHT rear seat, against the door, NOT in the middle: his right shoulder is close to the door panel and the tinted side window at the left edge of the frame. The empty middle seat and the far seat's headrest are visible on the right side of the frame. Medium close-up from between the front seats, angled toward his side of the car, 35mm lens, shallow depth of field, focus on his face; he sits slightly left of center in the frame. Plain soft-black heavyweight fleece pullover hoodie, hood down, short fade with a fuller curly top, no jewelry, rich natural dark skin tones.
+[0-0.6s] He sits still, looking straight ahead, jaw set, eyes forward, the city moving behind him.
+[0.6-1.4s] A phone buzzes once on his left thigh, just below the frame. A cold, faint plum-white glow comes up from below and lights the underside of his chin and the front of the hoodie. His eyes drop first, then his head tips down about thirty degrees and turns slightly toward the middle seat, to the light on his left thigh.
+[1.4-4s] Hold: he looks down at the glow, still, mouth closed, the cold light on his face, downtown still sliding past the windows. The phone buzzes again. He doesn't look away.
+No subtitles, no text, no readable signs. No phone visible in frame, only its light.
+Audio: no music, no score, no soundtrack. Natural ambient sound only: cabin hum, city traffic, the phone's buzz.
+```
+
+**If downtown still won't take:** make a background plate in GPT Image (an empty downtown LA street at golden-hour morning, seen through a rear car window) and attach it as **@DowntownLA_Rear**. Add "the street seen through the rear window is @DowntownLA_Rear". A reference image beats text for backgrounds.
+
 ### "The Hands" (14s, scene 16–30s)
 **References:**
 - **@PrevisHands** = `previs/ep02/ep02_hands_previs_animatic.mp4` (motion and framing only)
