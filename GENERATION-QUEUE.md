@@ -13,6 +13,7 @@ Every image and video prompt that's ready to generate, with its tag, in the orde
 | 1 | Ep 1 fix | (video) the replacement close-up | Ep 1 |
 | 2 | Ep 2 reference images | @Dre17Hoodie, @VictorHand, @Victor (sheet edit), @SUVBackSeat2018 | Ep 2 Scene 1 |
 | 3 | Ep 2 video | (video) Scene 1 plus the fallback pickup | Ep 2 |
+| 3b | Ep 3 montage | (video) cold open Clips A and B (@Nia24Seattle, @SeattleGym) | Ep 3 |
 | 4 | New characters | @Walt, @Ren, @Tala, @LolaIsing, @BrandExec, @HRCoach, @Book, @Zay, @Smoke | Eps 10–40 |
 | 5 | New wardrobe | @Nia24Manila, @Dre25GotNext, @Dre25Courtside, @Dre25NYHoodie | Eps 24–37 |
 | 6 | New locations | 23 tags (listed in Part 3) | Eps 23–40 |
@@ -133,6 +134,36 @@ Vertical 9:16, photorealistic cinematic, 35mm film grain, soft hazy early-mornin
 [1.4-4s] Hold: he looks down at the glow, still, mouth closed, the cold light on his face, the warm morning blurred behind him. The phone buzzes again. He doesn't look away.
 No subtitles, no text. No phone visible in frame, only its light.
 Audio: no music, no score, no soundtrack. Natural ambient sound only: cabin hum, road, the phone's buzz.
+```
+
+## 3b. Ep 3 montage (Seedance): cold open "Shows Up"
+
+Source: `episodes/ep03/seedance-montage.md` (script: `montage-script.md`; moves: `choreography.md`; camera: `camera.md`). Will's request: an opening training montage. A new 15s cold open, cut in FCPX **before** the as-filmed Ep 3 Scene 1, landing on her as-filmed three. Two clips, each generated at 10s and tightened by the speed ramps to 7s (A) and 8s (B). Nothing new to make: attach @Nia24Seattle and @SeattleGym. The supers, V.O. timing, fallback split and sound note are in the source file.
+
+#### Clip A: The Handle · References: @Nia24Seattle, @SeattleGym
+Generate at 10s. In the cut: 0:00-0:07.
+
+```
+Vertical 9:16, photorealistic cinematic, cool overcast daylight through tall windows, slight haze in the high light, 35mm film grain, high energy. Location @SeattleGym, early morning, empty except for the people named here; five orange training cones in a tight straight line on the hardwood about three feet apart, a plain folding chair at the top of the key, and on the wooden sideline bench a water bottle and a phone lying face down. @Nia24Seattle wears the outfit from her sheet: forest green crew T-shirt, white athletic shorts, forest green compression sleeves and plain forest green and white sneakers, braids in a high ponytail, no earrings. Two adult trainers in plain dark gear, black T-shirts and black joggers, each holding a black rectangular foam contact pad; no logos or text on any clothing or equipment.
+[0-3s] Low frontal shot from floor level, head to toe, @Nia24Seattle centered. She stands low in a staggered stance and pounds two basketballs at once at knee height, alternating hard, then together, then crossing both balls in front of her shins to swap hands, her fingertips only, her eyes up and level the whole time. A trainer's black foam pad swipes down at the right-hand ball from the edge of the frame; she snatches it back behind her heel so the pad slaps the empty floor, and the left ball never misses a beat. Then a sudden fast crash zoom into her eyes, which stay up, still and calm.
+[3-7s] A fast whip pan lands on a low tracking shot at knee height alongside the cones. @Nia24Seattle weaves the tight line of five orange cones at full speed with the ball below her knee: a low crossover, then between the legs, then a behind-the-back wrap around her hip, her eyes up, then an in-and-out with her left hand. The behind-the-back plays in slow motion, then snaps back to full speed. At the folding chair she hesitates, chest rising and eyes on the rim, then explodes past it on a long, low first step with her off arm up.
+[7-10s] An FPV drone shot chases @Nia24Seattle from just behind her heels, low and fast, banks over the sideline bench past the face-down phone, and threads between the two trainers as she bursts into a speed dribble down the lane toward them; they square up and raise their black foam pads.
+No subtitles, no text.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
+```
+
+#### Clip B: The Contact · References: @Nia24Seattle, @SeattleGym
+Generate at 10s. In the cut: 0:07-0:15. The last whip pan hands off to the as-filmed three.
+
+```
+Vertical 9:16, photorealistic cinematic, cool overcast daylight through tall windows, slight haze in the high light, 35mm film grain, high energy. Location @SeattleGym, early morning, empty except for the people named here; glass backboard, nylon net. @Nia24Seattle wears the outfit from her sheet: forest green crew T-shirt, white athletic shorts, forest green compression sleeves and plain forest green and white sneakers, braids in a high ponytail, no earrings. Two adult trainers in plain dark gear, black T-shirts and black joggers, each holding a black rectangular foam contact pad in both hands; no logos or text on any clothing or equipment. The trainers bump her body and swipe at the ball but never grab her arms.
+[0-3s] Low handheld tracking shot from the baseline, the rim high in the frame. A trainer steps in front of @Nia24Seattle with a black foam pad; she gathers on her right foot, takes one long euro step to the left around the pad as it punches empty air, and lays it in high off the glass with her left hand, landing balanced.
+[3-4.5s] Same angle. She jump-stops at the front of the rim, shot-fakes so the trainer's pad flies up, and scoops the ball underhand with her left hand under the pad, kissing it high off the glass.
+[4.5-6.5s] A fast whip pan lands on a low baseline angle, the rim at the top of the frame. @Nia24Seattle drives hard along the baseline and leaves the floor off her left foot; the second trainer slams a black foam pad into her hip in midair. The moment of contact plays in slow motion: her body tilts, the ball stays high and away from the pad. Then full speed: she hangs under the rim and finishes a reverse layup with her right hand off the glass on the far side.
+[6.5-8.5s] Frontal medium close-up from under the rim. In the middle of the lane both trainers raise their black pads high overhead; @Nia24Seattle jump-stops on two feet, rises straight up and floats a soft one-handed shot in a high arc over the pads. A dolly zoom: the camera pushes in toward her face as the lens widens, her face holding the same size while the gym behind her stretches away. Her follow-through holds, and it drops clean through the net.
+[8.5-10s] Locked-off wide shot, head to toe. The two trainers let their pads drop flat to the floor; one of them says: "That's time." @Nia24Seattle doesn't stop; she backpedals out to the three-point line, one hand up and open for another ball. Then the camera whips fast to the right in a blur.
+No subtitles, no text.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
 ```
 
 ---
