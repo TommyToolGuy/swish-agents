@@ -14,7 +14,7 @@ Clip
 Audio
 On-screen text
 0:00–0:03
-Black, then Ep 2 Sc 1: teen Nia sprinting after the SUV, slow motion
+Black, then Ep 1 (SUV chase, locked cut): teen Nia sprinting after the SUV, slow motion
 Swish sound. Nia (17): "Dre! DRE!"
 —
 0:03–0:07
@@ -22,7 +22,7 @@ Ep 1: close-up of both faces on the rooftop at sunset
 Nia (17): "Promise?" Dre (17): "Promise."
 HE MADE HER A PROMISE
 0:07–0:10
-Ep 2 Sc 1: the SUV's tinted window rising over Dre's face
+Ep 1 (SUV chase, locked cut): the SUV's tinted window rising over Dre's face
 Music only
 THEN HE DISAPPEARED
 0:10–0:13
@@ -100,7 +100,7 @@ Clip
 Audio
 On-screen text
 0:00–0:03
-Ep 2 Sc 1: teen Nia chasing the SUV
+Ep 1 (SUV chase, locked cut): teen Nia chasing the SUV
 Nia (17): "Dre! DRE!"
 —
 0:03–0:05
