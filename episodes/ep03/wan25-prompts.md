@@ -101,3 +101,29 @@ Vertical 9:16, photorealistic cinematic, 35mm film grain, bright and glossy. A h
 Sound: footsteps echoing, a distant ball bouncing, air handling, then locker-room hum and near silence before her whisper. No music, no score. No subtitles, no on-screen text.
 ```
 Negative prompt (if your HappyWan build has the field): extra people, duplicate character, number 21, logos, swoosh, check mark, league patch, brand emblem, transparent body, ghosting, wide bulging eyes, mouth hanging open, cross-eyed.
+
+---
+
+## Scene 2 photo references (GPT Image), Dec 14
+Generate these stills and use them in place of the character sheets for Scene 2. A start frame fixes the cast count, the wardrobe and the logos before any motion is generated.
+
+### Ref 1: Start frame (attach as the first frame)
+```
+Photorealistic cinematic still, vertical 9:16, 35mm film grain, bright and glossy. Inside an empty high-end pro basketball practice facility in Las Vegas: polished hardwood, glass backboards, solid black and silver wall panels with teal and navy accent lighting, a hallway with an open locker-room door far down on the right. Exactly two people, both head to toe, the camera low and slightly ahead of them. In front, walking backward toward camera with one arm out, gesturing proudly at the facility and grinning: a 25-year-old Latina pro basketball forward, 6'1", strong athletic build, light tan skin, big curly dark hair in a puff, expressive brows, long colorful nails, gold hoop earrings, in a bright teal tracksuit that is completely plain, with a blank chest and no logo, and chunky white sneakers. One step behind her, looking around: a 24-year-old Black woman, 5'9", lean athletic build, warm medium-brown skin, high cheekbones, long knotless braids in a high ponytail, in a plain oversized gray hoodie, black joggers and plain white sneakers, a black gym bag over her shoulder. No other people anywhere. No logos, emblems, numbers or text on any clothing, shoe, wall or object.
+```
+
+### Ref 2: The jersey (attach as a reference, or cut it in as the 22–24s insert)
+```
+Photorealistic cinematic still, vertical 9:16, 35mm film grain, moody contrast. Inside a sleek pro locker room with navy and silver accents: a navy basketball jersey with silver trim and a large silver number 7 on the front lies flat across a wooden bench under a single soft overhead light, the room dim around it. The jersey is completely plain: no maker's logo, no league patch, no tag, no name, no other text. No people.
+```
+
+### Ref 3: End frame (only if your HappyWan build takes a last frame)
+```
+Photorealistic cinematic close-up, vertical 9:16, 35mm film grain, soft locker-room light. A 24-year-old Black woman, warm medium-brown skin, high cheekbones, long knotless braids in a high ponytail, in a plain oversized gray hoodie, standing in a doorway and looking slightly off camera at something that has just hurt her. Restrained and natural: face still, eyes a normal size and softly glistening, lids relaxed, lips closed. No logos, no text.
+```
+
+**How to use them:**
+- Ref 1 is the first frame. Keep Nia's and Tasha's character sheets off this generation, or crop Tasha's to her face only.
+- Ref 2 locks the jersey. If a logo still appears in the video, cut the still in directly as the jersey close-up, with a slow push-in in FCPX.
+- Ref 3 is for the last frame. Without a last-frame field, skip it; the v2 acting note covers the ending.
+- Ref 1 and Ref 3 are the same people as the sheets: check the faces match @Tasha and @Nia24 before generating.
