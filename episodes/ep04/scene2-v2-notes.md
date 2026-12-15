@@ -119,3 +119,7 @@ Verdict: **PASS WITH NOTES** on the final. The draft had 3 blocking issues; Writ
 4. **Live word count.** Ep 4 now has 23 live words against the 90–120 house target. Accept it as the episode's choice, or have the room add lines (in the stop, or in Scene 1).
 5. **Eli to canon.** Approve his profile and @Eli tag (continuity #7).
 6. **Hook order.** The room moved Nia's tracking shot to 8s and opens on the game. If Will wants to open on Nia walking, use alternative (a): game audio over her walk, cutting to the game at 3s.
+
+
+## Will's rulings
+- **Decision 2 (Dre's swat):** approved, Dec 15. Recorded as an exception in `choreography-library/characters/dre.md`.
