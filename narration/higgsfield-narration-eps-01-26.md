@@ -42,6 +42,8 @@ Scene 1, 0–16s and 27–30s: no narration.
 | 6 | Sc 2, the #7 jersey on the bench | "I'd told myself it was a big city. I'd told myself I'd never have to see him." | Slowing, the floor dropping out. |
 
 ## Ep 4: Midnight Gym
+
+> **Scene 2 retimed (Dec 15):** the V.O. text is unchanged, but the Scene 2 times and stage notes below are from the old one-light cut. The current times and context (fully lit gym, Nia's walk) are in `episodes/ep04/scene2-v2.md`.
 | # | Where | Line | Delivery |
 | --- | --- | --- | --- |
 | 1 | Sc 1, 0–6s, clock at 12:03 AM | "They say Vegas never sleeps. That night, neither did I." | Wry, tired. |

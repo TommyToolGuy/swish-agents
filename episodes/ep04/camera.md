@@ -1,4 +1,6 @@
 # Episode 4: camera · "Midnight Gym" (as filmed)
+
+> **Scene 2 superseded (Dec 15).** The Scene 2 section below is the old one-light version. Use `episodes/ep04/scene2-v2.md` (shot list) and `scene2-v2-happywan.md` instead. Scene 1 notes still apply.
 DP: swish-cinematographer. Sources: the as-filmed prompts (`reference/seedance-eps-01-22.md`), the HappyWan versions (`episodes/happywan-eps-04-22.md`), the narration (`narration/higgsfield-narration-eps-01-26.md`, Ep 4), `bible/look-bible.md` and `bible/creative-direction.md`.
 
 **Will's ask.** Add these moves where they fit: FPV drone, over the shoulder, tilt up, orbit, whip pan, tracking shot, pull back. All seven fit this episode, each once, on the beat it serves. The rest of the coverage is locked off, because this is an episode where the heart moves and the ball mostly doesn't.
