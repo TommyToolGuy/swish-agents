@@ -69,6 +69,7 @@ Full profiles, sample lines and GPT Image sheet prompts are in `bible/characters
 | Rondell "Smoke" Pryor | 34 | Got Next rival, First Pew #1 | @Smoke | Loud, nasal LA fast-talk |
 | Boyet Santiago | — | Manila play-by-play (voice only) | — | Fast, booming Taglish. Filipino voice actor |
 | Vipers head coach | — | Ep 38 huddle; hands and voice only | — | — |
+| Elijah "Eli" Dela Cruz | 27 | High Rollers combo guard **#13**, sixth man and microwave scorer from Vallejo, CA (Filipina mother, Black father). Dre's closest teammate and late-night one-on-one partner; trash-talks constantly, loyal under the jokes. First appears Ep 4 Sc 2. Canon (Will, Dec 15). Profile and sheet: `reference/new-assets/Eli.md` | @Eli | Quick, playful Bay Area tenor; laughs mid-sentence; goes quiet and plain when it's serious. HappyWan-generated voice unless a reference is supplied |
 
 ## Fictional world
 

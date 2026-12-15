@@ -2,7 +2,7 @@
 
 Will asked for a teammate who "resembles" a specific NBA player, to play Dre one-on-one in Ep 4 Scene 2. Per the house rule (no real people in any prompt or sheet), Eli is an **original** character built on the same archetype, not that player's face, name or likeness: a lean, flashy, Filipino-American and Black scoring guard off the bench. Don't add a real player's name to this prompt, and don't use a real player's photo as a face reference.
 
-## Profile (proposed; Will to approve)
+## Profile (canon: approved by Will, Dec 15)
 - **Who:** Elijah "Eli" Dela Cruz, 27, High Rollers combo guard, **#13**. Sixth man, a "microwave" scorer who heats up in seconds. Born in Vallejo, California, to a Filipina mother and a Black father; grew up hooping in Filipino-American leagues on weekends.
 - **Role:** Dre's closest friend on the team and his late-night one-on-one partner. Trash-talks constantly and laughs at his own jokes. Loyal under the jokes.
 - **Game:** a pull-up scorer: a quick side-step three, a tight snake dribble, a floater in traffic. Streaky and fearless.
