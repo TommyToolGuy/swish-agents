@@ -10,7 +10,7 @@ Every `@Tag` used in a Seedance prompt must be listed here, either as **built** 
 | @Dre17 | Dre, 17 | White sleeveless #7 jersey with black trim (COLEMAN 7 on the back), gray shorts, black high-tops; alt is a navy zip-up over the jersey |
 | @Nia24 | Nia, 24 | Teal and black #3 uniform, long knotless braids in a high ponytail; alts are an oversized gray hoodie with black joggers, and a fitted black dress |
 | @Nia24Seattle | Nia, 24, Seattle | Forest green crew tee, white shorts, forest green sleeves, no earrings |
-| @Nia24Practice | Nia, 24, practice | Black Vipers practice tee and teal shorts (from the practice-gear panel) |
+| @Nia24Practice | Nia, 24, practice | v2 (Will, Dec 15): light seafoam teal long-sleeve compression shirt, black headband, black shorts with teal trim, black compression sleeve on her right leg, teal wave-pattern low-tops with matching socks. Prompt: `reference/new-assets/Nia24Practice-v2.md` |
 | @Dre25 | Dre, 25 | Navy and silver #7 uniform, low fade, full beard, diamond stud in the left ear, thin gold chain; alts are a black hoodie and cap, and a cream suit |
 | @Tasha | Tasha, 25 | Teal and black #21, big curly puff, gold nameplate necklace; alt is a bright tracksuit |
 | @Victor | Victor, 50s | Charcoal suit with a black shirt, silver slicked hair, rimless glasses; alt is a navy quarter-zip |
