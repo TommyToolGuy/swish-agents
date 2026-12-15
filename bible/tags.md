@@ -29,7 +29,7 @@ Every `@Tag` used in a Seedance prompt must be listed here, either as **built** 
 | @RowleyPark | 2 | Outdoor court, chain nets, one floodlight at night (daylight versions are described in the prompt) |
 | @SeattleGym | 3 | Bright Seattle practice gym, overcast windows |
 | @LasVegasStrip | 3 | Drone shot of the Strip at dusk |
-| @PracticeFacility | 3 | Shared Vipers/High Rollers facility. Night version: one light over one basket |
+| @PracticeFacility | 3 | Shared Vipers/High Rollers facility. Night version: one light over one basket (as filmed). Ep 4–6 midnight: every light on, empty building (Will, Dec 15) |
 | @HotelRoom | 4 | Vegas hotel room at midnight, red alarm clock |
 | @ParkingGarage | 5 | Underground garage, fluorescent tubes |
 | @NiaApartment | 7 | Small, newly moved-in apartment, warm light |

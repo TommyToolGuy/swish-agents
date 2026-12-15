@@ -123,3 +123,59 @@ Verdict: **PASS WITH NOTES** on the final. The draft had 3 blocking issues; Writ
 
 ## Will's rulings
 - **Decision 2 (Dre's swat):** approved, Dec 15. Recorded as an exception in `choreography-library/characters/dre.md`.
+
+## Writer B pass 2 (Will's rulings, Dec 15)
+
+Will ruled on open decisions 1 and 3–6 (decision 2, the swat, was already approved). `scene2-v2.md` and `scene2-v2-happywan.md` are rewritten to match. These rulings close all six open decisions.
+
+### New beat outline (45s)
+| Time | Beat | Camera | Live line / V.O. |
+| --- | --- | --- | --- |
+| 0–6.5 | **Hook:** Nia already walking through the garage; Eli's voice echoes down from above; she stops dead, looks up, walks on faster | **Tracking** | ELI (O.S.): "All these lights, no crowd, Seven. Nobody's coming." · V.O. 3.0–6.5: "It was midnight. I figured I'd have the gym to myself." |
+| 6.5–12.5 | Upstairs: Dre standing tall, hands down; gives up the lane; pins the layup on the glass | Push in, **speed ramp**, **dolly zoom** on Eli | DRE: "Grew up under one light." / "My building." |
+| 12.5–20 | Handle, crossover (Eli to one hand), pull-up swish | **Speed ramp** | ELI: "Come on, Seven. I'm right here." DRE: "I know. That's the problem." ELI: "Floor's wet." … "Floor's not wet." |
+| 20–25.3 | Nia in the lit hallway, rehearsing out loud under her breath | **Tracking** | NIA: "Whatever it was, you could've told me." / "No. Too nice." / "Eleven calls, Dre. Not one back." |
+| 25.3–30.6 | Drive and one-hand dunk over Eli | **Tracking**, **slow-motion orbit** | ELI: "Who you dunking for? It's midnight!" |
+| 30.6–36.6 | Nia alone in the doorway; Dre's step-back swish, back to her | **Dolly zoom** on Nia | V.O. 30.8–38.8: "I knew that jump shot…" |
+| 36.6–39.6 | The game stops | Locked close-up | DRE: "Nia?" |
+| 39.6–45 | Silent stare, she walks out; Eli's push; Dre frozen; the ball rolls across the bright floor | **Pull back** | V.O. 39.7–45: "Eight years, and I had a whole speech ready…" |
+
+Live words: **54** (Eli 25, Dre 13, Nia 16), up from 23.
+
+### What changed and why
+| Ruling | Before | After | Why |
+| --- | --- | --- | --- |
+| 1. Title stays, lights stay | "Title is under review" note; room pick "All These Lights" | Note removed. Title lands through DRE: "Grew up under one light." (his deadpan answer to Eli's "All these lights, no crowd") and through the image of Nia as the one figure in the bright doorway, the one light he turns toward at the stop | The line lands the title without touching a light. It's swagger (he doesn't need a crowd or a lighting rig), it's Rowley Park, and in hindsight it's the lights he secretly pays for (Eps 11–12). Cover-the-name: only Dre, from Gardena, says it this way. |
+| 3. Eps 5–6 regenerated fully lit | Open decision 3 recommended a timer/night-setting drop | All "lights drop" language is gone. Canon notes say the building stays lit and Eps 5–6 are regenerated fully lit; QC and the negative prompt now ban lights dimming or switching off | Will's ruling. |
+| 4. Add lines (target 45–65) | 23 live words | 54 live words | See the lines below. The stop and walk-out stay silent apart from "Nia?". |
+| — | (none) | DRE: "Grew up under one light." | Title line; Dre's first swagger. |
+| — | (none) | ELI: "Come on, Seven. I'm right here." / DRE: "I know. That's the problem." | Trash talk during the handle. Dre's deadpan is the showman's version of a dunk: two seconds before the crossover proves it. |
+| — | Nia's lips move silently in the hallway | NIA: "Whatever it was, you could've told me." / "No. Too nice." / "Eleven calls, Dre. Not one back." | Will asked to hear the rehearsed speech. Short and cutting, and "No. Too nice." is Nia being funny while hurt. Both fragments hurt in hindsight: Ep 2 ("I called eleven times") and Ep 6 ("No calls. No distractions." / "My pops owed people."): he wasn't allowed to tell her or pick up. Nothing names who made the deal: no Victor, no watch. Then V.O. 6 ("I didn't say one word of it") pays it off: we heard the words she never said. |
+| — | ELI's line opened the game at 0–3 on camera | The same line, now O.S., echoing down to the garage, is the hook | Keeps the approved line and its payoff ("Nobody's coming" → Nia is coming). |
+| — | "My building.", "Floor's wet." / "Floor's not wet.", "Who you dunking for? It's midnight!", "Nia?" | Kept verbatim | Will's keep list; no clearly better replacement. |
+| — | V.O. at 8.3–12.5, 30.3–38.3, 39.7–45 | V.O. at 3.0–6.5, 30.8–38.8, 39.7–45 (verbatim) | Retimed for the new order. No V.O. overlaps live dialogue (minimum gap 0.1s). V.O. 4 now has 3.5s instead of 4.2s; record it a touch quicker. |
+| 5. Eli is canon | "His profile is still marked proposed" | "Eli Dela Cruz (@Eli, High Rollers #13) is canon (Will, Dec 15)" in both scene files | Will's ruling. |
+| 6. Open on Nia walking | Cold open in the game; Nia's walk at 8–13 | 0–6.5 is one continuous tracking shot of Nia in the garage. The hook is Eli's trash talk echoing down from above and her stopping dead to look up; the cut upstairs comes at 6.5 | Will's ruling. The first 3 seconds still carry a sharp line in motion plus a reaction, and the irony survives: "Nobody's coming" over the woman who's coming, then "I figured I'd have the gym to myself" right after she's heard she won't. |
+| — | Separate garage (8–13) and hallway (20–23) tracking beats | Garage merged into the opening (0–6.5); hallway grows to 20–25.3 to hold her lines | Saves one cut and buys the seconds for 31 new words. |
+| — | Swat 3–8, handle 13–20, dunk 23–30, doorway 30–36, stop 36–39.5 | Swat 6.5–12.5, handle 12.5–20, dunk 25.3–30.6, doorway 30.6–36.6, stop 36.6–39.6 | Re-sequenced around the new open; still 45s. Every camera move Will asked for is kept: speed ramps (swat, crossover), tracking (garage, hallway, dunk), slow-motion orbit (dunk), two dolly zooms (Eli, Nia), pull back (end). |
+| — | Ball logic | Unchanged: make it, take it. Eli has the ball once (heard 0–6.5, seen 6.5–9.6); Dre's swat is the stop; Dre keeps the ball for the pull-up, the dunk and the step-back | No steal, no chase-down block. The standstill swat stays the only defense. |
+| — | HappyWan: Eli's hook line | Generated on camera at the start of B1 and laid under A as O.S. with concrete reverb | Keeps one consistent Eli voice; A gets a wordless shout so Nia reacts on cue. |
+| — | HappyWan: A at 8s | A at 12s (garage 0–6.5, hallway with her lines 6.5–12); B1 at 9s; B3 at 6s; C at 15s cut to 14.4 | Fits the new order; all lengths are within HappyWan's 2–45s. Fallback splits for A and C are listed. |
+
+### Alternatives (hook, key line, cliffhanger)
+- **Hook:** (a) open on the sound first: the slap of the ball pinned on glass booms down through the concrete over black, then cut to Nia's head snapping up (the swat is heard before it's seen; costs the chronology). (b) Eli's O.S. line shortened to "Nobody's coming, Seven!" so Nia stops at 1.5s and V.O. 4 gets 4s.
+- **Key line (title):** (a) DRE: "Only need one." (shorter; the title is implied, not said). (b) ELI: "All these lights and nobody watching." DRE: "One's enough." (sets up Nia as the one more openly).
+- **Nia's rehearsal:** (a) "You could've told me. Whatever it was." / "No." / "Eleven calls." (sparer, 9 words). (b) add "You promised." as the last fragment (a straight callback to Ep 1, but it says the wound out loud).
+- **Cliffhanger:** unchanged from pass 1 (Eli's push, the rolling ball); the alternatives listed there still apply.
+
+### Clip moment
+The swat and "My building." with the dolly zoom on Eli (8.0–12.5s). Runner-up: "I know. That's the problem." → crossover → "Floor's wet." / "Floor's not wet." (14.3–19.8s).
+
+### Must not change
+"My building." and the Floor's wet/not wet runner; the silent stare and walk-out; "Nia?" as Dre's only line to her; the rolling ball as the last image; the full lighting.
+
+### Follow-ups for other files (not edited in this pass)
+- `reference/new-assets/Eli.md` still says "Profile (proposed; Will to approve)" and describes Ep 4's look reading "under one light"; `bible/tags.md` may still mark @Eli as proposed. Propose updating both to canon and fully lit.
+- `narration/higgsfield-narration-eps-01-26.md` "Where" column for Ep 4 Sc 2 V.O. 4–6 still says "the dark gym" / "under one light" at the old times; update to 0–6.5 (garage), 30.6–39 (doorway and stop) and 39.6–45 (walk-out).
+- `episodes/happywan-eps-04-22.md` Ep 4 Scene 2 is the as-filmed dark version; the v2 files supersede it.
+- Ep 4 now gives Nia live lines in Scene 2, so `Nia_voice` is required for generation A.

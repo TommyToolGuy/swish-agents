@@ -23,4 +23,4 @@ Character reference sheet, photorealistic cinematic style, soft even studio ligh
 (v1, Dec 15, superseded: same character, silver hoop in his right ear, no shoe design.)
 
 ## For Ep 4 Scene 2 ("Under One Light")
-Use the late-night gym look: black cut-off sleeveless shirt, black shorts, white socks and sneakers. It reads clearly against Dre's sweat-soaked heather-gray tee under one light.
+Use the late-night gym look: black cut-off sleeveless shirt, black shorts, white socks and sneakers. It reads clearly against Dre's sweat-soaked heather-gray tee in the fully lit gym.
