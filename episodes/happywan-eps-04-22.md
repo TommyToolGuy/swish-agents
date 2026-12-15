@@ -6,7 +6,7 @@ Converted from the as-filmed Seedance prompts (`reference/seedance-eps-01-22.md`
 - **Voice tags.** Every line of Nia's, Dre's, Tasha's, Coach Ray's, Victor's, Simone's and the agent's names its speaker ("in Nia's voice"). Attach the matching voice references; name them `Nia_voice`, `Dre_voice` and so on. One-off voices (the TV host, reporters, teammates, the announcer, the gate agent, the child) are left to HappyWan.
 - **Narration is not in the prompts.** Ep 4's two lines that became V.O. ("Same city…" and "Who's in here at midnight?") are cut, so Nia doesn't say them on camera. Narration is in `narration/higgsfield-narration-eps-01-26.md`.
 - **Victor never shows a watch** (cuffs down). The gold watch is the Ep 31 reveal.
-- **No logos.** Every prompt bans logos, league patches and stray text; the SWISH ball (Ep 11) and the 31 on the scoreboard (Ep 10) are the only exceptions. If a logo still slips through, blur it in FCPX.
+- **No logos.** Every prompt bans logos, league patches and stray text; the 12:03 AM clock (Ep 4), the 31 on the scoreboard (Ep 10) and the SWISH ball (Ep 11) are the only exceptions. If a logo still slips through, blur it in FCPX.
 - **Supers and FCPX graphics are added in the edit.** These are unchanged from the as-filmed episodes.
 
 
@@ -18,7 +18,7 @@ Image references: @Nia24, @HotelRoom (crop character sheets to the face and the 
 
 ```
 Vertical 9:16, photorealistic cinematic, moody low-key lighting. LOCATION (the hotel room): A modern Las Vegas hotel room at midnight. A king bed with rumpled white sheets, a bedside table with a digital alarm clock glowing red, an open gym bag on a chair, floor-to-ceiling window with the glittering Strip lights outside. The room is dark, lit only by the city glow and the clock. Restless, lonely mood. CHARACTERS: NIA: a 24-year-old Black woman, professional point guard, 5'9", lean athletic build, warm medium-brown skin, high cheekbones, sharp confident eyes, long knotless braids usually in a high ponytail. Only the named characters appear unless the action calls for others; no duplicates of any character. No logos, brand marks, league patches or readable text on any clothing, shoe, wall or object.
-Location: the hotel room at night, lit by the Strip outside the window. [0-6s] Close-up of a digital alarm clock reading 12:03 AM. Nia lies awake in the background, staring at the ceiling. [6-20s] She sits up on the edge of the bed, silent, staring at the wall, her jaw tight. [20-30s] She pulls on a gray hoodie, grabs a basketball from her gym bag and walks out of the room. The door clicks shut.
+Location: the hotel room at night, lit by the Strip outside the window. [0-6s] Close-up of a digital alarm clock reading 12:03 AM (the only text allowed in this shot). Nia lies awake in the background, staring at the ceiling. [6-20s] She sits up on the edge of the bed, silent, staring at the wall, her jaw tight. [20-30s] She pulls on a gray hoodie, grabs a basketball from her gym bag and walks out of the room. The door clicks shut.
 Sound: natural ambient sound and dialogue only. No music, no score. No subtitles, no on-screen text.
 ```
 
