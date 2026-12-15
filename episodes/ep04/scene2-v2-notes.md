@@ -1,0 +1,121 @@
+# Ep 4 Scene 2 v2 · writers' room notes (Dec 15)
+
+One pass on Will's rewrite brief: Writer B (punch-up), the story analyst, the continuity checker, then Writer A (reconcile). Will's mid-pass note, "make sure the lights are on in the entire practice facility", is applied everywhere. Final files: `scene2-v2.md` and `scene2-v2-happywan.md`. Scene 1 is unchanged.
+
+## Final beat outline (45s)
+| Time | Beat | Camera | Live line / V.O. |
+| --- | --- | --- | --- |
+| 0–3 | Hook: Eli's snake dribble, Dre standing tall with hands down | Push in | ELI: "All these lights and no crowd, Seven. Nobody's coming." |
+| 3–8 | The swat: Dre gives up the lane, pins the layup on the glass | **Speed ramp**, **dolly zoom** on Eli | DRE: "My building." |
+| 8–13 | Nia crosses the garage toward the glowing lobby | **Tracking** | V.O.: "It was midnight. I figured I'd have the gym to myself." |
+| 13–20 | Handle, crossover (Eli to one hand), pull-up swish | **Speed ramp** | ELI: "Floor's wet." … "Floor's not wet." |
+| 20–23 | Nia in the lit hallway, silently rehearsing | **Tracking** | — |
+| 23–30 | Drive and one-hand dunk over Eli | **Tracking**, **slow-motion orbit** | ELI: "Who you dunking for? It's midnight!" |
+| 30–36 | Nia at the doors; Dre's step-back swish, back to her | **Dolly zoom** on Nia | V.O.: "I knew that jump shot before I saw his face. I watched him build it at Rowley Park, one summer at a time." |
+| 36–39.5 | The game stops | Locked close-up | DRE: "Nia?" |
+| 39.5–45 | She walks out; Eli pushes Dre toward the door; Dre stays frozen; the ball rolls across the bright floor | **Pull back** | V.O.: "Eight years, and I had a whole speech ready. I didn't say one word of it." |
+
+---
+
+## 1. Writer B (swish-writer-closer): changes
+
+| Before | After | Why |
+| --- | --- | --- |
+| 0–5s hook: tracking shot of Nia on the parking deck, V.O. over it | 0–3s cold open in the game: Eli's trash talk, Dre standing tall; the swat follows at 3–8. Nia's tracking shot moves to 8–13 | House rule: 0–3s can't be scenery alone. A walk with V.O. is establishing. Opening on the game makes "I figured I'd have the gym to myself" ironic, because we've already seen she won't. Will's tracking shot is kept, 8 seconds in. |
+| (none) | ELI: "All these lights and no crowd, Seven. Nobody's coming." | Trash talk about the audience: it plants the irony that the one audience that matters is walking in. Also uses Will's lights-on note. |
+| ELI: "Aw, come on!" | ELI: "Floor's wet." (beat) "Floor's not wet." | Generic line out. Eli laughs at himself and is honest under the jokes; this makes him likable, not a punching bag. Cover-the-name test: only Eli says this. |
+| DRE: "Not in here." | DRE: "My building." | Same swagger, more specific: Ep 3 established they share the building with the Vipers ("We share this building with the High Rollers"). Thirty seconds later a Viper walks in. |
+| ELI: "It's one-on-one, Seven, not the dunk contest!" | ELI: "Who you dunking for? It's midnight!" | Shorter, funnier, and a question the next cut answers: Nia in the doorway. |
+| Ending: ball slips and rolls away; hold | Eli gives Dre one small push toward the door and tilts his head; Dre doesn't move; the ball slips and rolls | Ends on a question (will he go?) instead of on a mood. Eli's loyalty shows through behavior with no line, so V.O. 6 can close the scene. It also hands off to Ep 5's "You're really gonna walk away?" |
+| Game rule: loser's ball | Make it, take it | Dre keeps the ball because he keeps scoring: dominance built into the rule. Eli touches it once. It also removes the need for Dre's steal (see the continuity rulings). |
+| (none) | Nia's lips move silently in the hallway: rehearsing | Plants the "whole speech" that V.O. 6 pays off (analyst note 1). |
+
+**Alternatives**
+- Hook: (a) the draft's open on Nia walking, game audio only, cutting to the game at 3s; (b) open on a slow-motion extreme close-up of the ball pinned on the glass, then rewind into Eli's line.
+- Dre's swagger line: (a) "Not in here." (the draft); (b) "Check it." (he flips the ball back to Eli, then remembers it's make-it-take-it and keeps it).
+- Eli's trash talk: (a) "Hella lights, no crowd, Seven." (Eli is from Vallejo; Bay Area specific); (b) "Nobody's coming to save you, Seven." (the irony is stated more openly).
+- Ending: (a) Eli traps the rolling ball and presses it into Dre's chest: "Go." (one more word; then the final image is not the rolling ball Will asked for); (b) Eli says nothing and doesn't push; Dre alone in frame (the as-filmed ending).
+
+**Clip moment:** the swat and "My building." with the dolly zoom on Eli (3–8s). Runner-up: "Floor's wet." / "Floor's not wet."
+
+**Keep:** the draft's camera grammar (two dolly zooms, recognition by the jumper with his back to her), the restrained Nia, "Nia?" as Dre's only line to her, the high-wide pull-back.
+
+---
+
+## 2. Story analyst (swish-story-analyst): scores
+
+Scored on Writer B's version, with Writer A's final in brackets where a fix moved the number.
+
+| Criterion | Score | Evidence |
+| --- | --- | --- |
+| Hook (0–3s) | 8 | A trash-talk line in motion with Dre visibly refusing to guard; the payoff swat comes at 3–5.5s, just outside the window. |
+| Stakes | 6 [7] | Nia's stake was only in the V.O. The final shows her rehearsing in the hallway, so the walk-out costs her something on screen. |
+| Scene 1 turn | 7 | Unchanged (hotel room to out the door); not re-scored. |
+| Character truth | 8 | Dre ambushes instead of guarding (true to Ep 26); Eli jokes, then pushes him toward the door; Nia says nothing. |
+| Dialogue | 6 | In voice, set up and paid off ("Nobody's coming" / "Who you dunking for?" both pay off with Nia), but the episode's total is 23 live words against 90–120. |
+| Cliffhanger | 8 | Harder than the as-filmed version: Eli's push turns the mood into a choice, and Ep 5 answers it. |
+| Arc placement | 7 | Same beat-sheet event; adds Eli, plants Dre's defensive flaw (Ep 26) and the shared building. |
+| Binge pull | 8 | Yes: "You're really gonna walk away?" is the next tap. |
+| Producibility | 6 [7] | Four athletic beats, three speakers, a new face and an orbit. Generation C carries six actions in 15s; the final adds a split fallback. |
+| Premium feel | 8 | The camera language and the restraint read like a studio sports drama, not social content. |
+
+**Average: 7.2 (final 7.4). Verdict: REVISE** on the rubric: the average is under 8.0, and Dialogue (6) stays below 7. Dialogue is the only remaining blocker, and it comes from the brief (a 45s, mostly wordless game), so it's Will's call (open decision 4), not a writing fix. Premium feel is 8, so this isn't a premium fail.
+
+**Top 3 notes**
+1. **Stakes.** Show Nia's stake before the V.O. says it. Fix: she rehearses silently in the hallway (accepted).
+2. **Producibility.** Generation C is overloaded. Fix: keep the step-back small and deep in frame, and split C at 9.5s if it drifts (accepted).
+3. **Dialogue count.** 23 words. Fix: either accept it as the episode's choice or add one Dre line in the stop. Writer A rejects adding words to the stop, because silence is the beat; this goes to Will.
+
+**Setups and payoffs:** plants Eli (open thread: he has now seen Dre freeze for Nia, before Ep 9's "I don't know her"), Dre's no-stance defense (pays off in Ep 26 "Guard like a max player" and Ep 30), and "My building" / the shared building (Ep 3). Pays off Ep 4 V.O. 5, Dre's jumper as his signature.
+
+---
+
+## 3. Continuity (swish-continuity-checker): rulings
+
+Verdict: **PASS WITH NOTES** on the final. The draft had 3 blocking issues; Writer A fixed all three. Two items need Will's approval.
+
+| # | Severity | Where | Issue | Source | Ruling / fix |
+| --- | --- | --- | --- | --- | --- |
+| 1 | BLOCKING (fixed) | Draft 16–23s, 31–36s | Dre's chase-down block (M-0007) and his reach-in steal | `swish-bible.md` playing styles: "a chase-down block (from Ep 30 on, once he learns to guard)"; `dre.md` arc rules: Eps 3–25 "No defensive highlights", Ep 30 "the steal from behind is the beat"; Ep 34 is won with the steal | **The showman-gamble framing doesn't hold for these two moves.** They're the exact moves the season reserves as proof that he learned to guard (Eps 30, 34). Fixed: the steal is gone (make-it-take-it removes the need), and the block is now a front-on swat from a standstill after Dre gives up the lane with no stance and no slide. That's consistent with the bible, and it dramatizes "doesn't guard". It still breaks `dre.md`'s blanket "no defensive highlights" rule: **Will approves or vetoes** (open decision 2). |
+| 2 | BLOCKING (fixed) | V.O. timing | Draft V.O. 5 (22 words, about 8s) had a 5s window and ran into "Nia?" | `narration/higgsfield-narration-eps-01-26.md`; "don't put narration over live dialogue" | Retimed: V.O. 4 at 8.3–12.5 (garage), V.O. 5 at 30.3–38.3 (doorway and stop, no live words), V.O. 6 at 39.7–45 (after "Nia?", no live words). Check the recorded clips: V.O. 5 must fit 8.0s and V.O. 6 5.3s. If either is longer, extend the final hold by up to 1s. The narration file's "Where" column (Sc 2 0–8s "the dark gym", 8–16s, 22–30s) needs updating to these times; that's a narration-pass item. |
+| 3 | BLOCKING (fixed) | Draft 0–5s | "Dark parking deck, sodium light" | Ep 5 and 6 as filmed: @ParkingGarage, an underground garage with cool fluorescent light and an elevator at the far end | Nia now crosses @ParkingGarage under fluorescent tubes toward the facility's glass elevator lobby. Ep 5's chase and "walks back toward the elevator" then follow the same geography. |
+| 4 | NOTE (Will) | Lighting vs Eps 5–6 | Ep 4 is now fully lit; Ep 5 Sc 2 as filmed (same night, same gym) is "single court light", and Ep 6 Sc 1 is "intimate low light" | `reference/seedance-eps-01-22.md` | Open decision 3. |
+| 5 | NOTE | Hand-off to Ep 5 | Eli's presence | Ep 5 Sc 1 (Dre alone, the ball in his hands), Ep 5 Sc 2 and Ep 6 (Nia and Dre alone in the gym) | Works. Eli pushes Dre toward the door, so the chase reads as Dre's choice with a friend's nudge. Eli is gone by the time they come back; nothing needs to be said. Dre picks up the ball on his way out, off screen. |
+| 6 | NOTE | Knowledge state | Eli sees Dre freeze and say "Nia?" | Ep 9 "I Don't Know Her" | No conflict. It's a new open thread: Eli knows that Dre's on-air denial is a lie. He isn't the Ep 6 photographer (that's the Victor/Simone setup); don't let any later episode imply otherwise without a decision. |
+| 7 | NOTE (Will) | Eli as new canon | His profile and @Eli tag are marked "proposed" | `reference/new-assets/Eli.md`, `bible/tags.md` | Approving this scene approves Eli: 27, #13, from Vallejo, Filipino-American and Black. Manila (Eps 27–29): an optional link only. Rules if it's used: Eli's on-screen voice is Bay Area American, not Taglish; any Tagalog word ("pare", for example) gets the bible's native-speaker check; cast the voice from the description with no put-on accent. No script line in this scene leans on his heritage. Optional: his look shouldn't be labeled "Chinese-inspired" (the shoe line in `Eli.md`) for a Filipino-American character; suggest "original gradient design" in the sheet's next revision. |
+| 8 | NOTE | Wardrobe | Nia: white tee, black shorts, white sneakers, matching HappyWan Sc 1 (`nia-hotel-outfit.md`). Dre: `dre-gym-outfit.md`. Eli: `Eli.md` late-night look | As-filmed Seedance Ep 4 Sc 1 had a gray hoodie | Passes against the HappyWan Scene 1. Don't intercut the old Seedance Scene 1. Eps 5–6 are the same night: attach the same Ep 4 outfit panels to Ep 5–6 regenerations. Nia brings her own ball, and Ep 5 has her take Dre's; as filmed, this was already true, so it's harmless. |
+| 9 | NOTE | Library IDs | M-0003, M-0016, M-0019, M-0030, M-0031 and M-0033 are all **observed** (none pending). M-0007 is used only for its no-contact pin mechanics, with the approach tagged [INFERRED]. M-0008 (help-side contest) and M-0023 (steal) are pending and not used | `choreography-library/INDEX.md`, `characters/dre.md` | M-0030, M-0031 and M-0033 are observed but **missing from Dre's move map** in `dre.md`. M-0033 matches his bible step-back. Propose that the choreographer adds all three to the map for Eps 3–25 and 35–40. |
+| 10 | NOTE (fixed) | No real names or brands | The draft's negative prompt said "swoosh", a real brand's mark | `CLAUDE.md`, `creative-direction.md` | Replaced with "brand marks". No real person, team or brand is in either file. The library's source filenames contain real players' names; they're internal only, and must never be cited in a prompt or a package. "Dunk contest" was cut along with the line. Eli's gradient shoe with black slashes: QC every generation for anything resembling a real signature shoe's mark. |
+| 11 | NOTE | Title | "Under One Light" (as filmed) doesn't match a fully lit gym | — | Open decision 1. |
+
+**Narration and the lights:** no V.O. line depends on darkness. "It was midnight. I figured I'd have the gym to myself." works better with the lights on (an empty, blazing gym at midnight). "I knew that jump shot before I saw his face" works because Dre's back is to her at the far end, not because it's dark; keep his back to camera in C (0–6s). "Eight years…" is unaffected. Only the narration file's stage description ("the dark gym") needs editing.
+
+**Who knows what after Ep 4:** Nia knows Dre is here and plays for the High Rollers (Ep 3). Dre knows Nia is in Vegas. Eli knows Dre and Nia have a history (not what it is). Tasha, Coach Ray, Victor and Simone: no change.
+
+**Bible updates proposed (for Will):** Eli's profile and @Eli tag go from proposed to canon. `dre.md` arc rule for Eps 3–25: "No defensive highlights, **except** the Ep 4 swat: one standstill block after giving up the lane; never a stance, a slide, a charge, a steal or a chase-down." Add M-0030, M-0031 and M-0033 to Dre's move map.
+
+---
+
+## 4. Writer A (swish-writer-lead): reconciliation
+
+| Item | Decision | Reason |
+| --- | --- | --- |
+| Cold-open hook | Accept | It fixes the hook rule and keeps Will's tracking shot. |
+| Eli's three lines | Accept | Original and funny, and two of them pay off with Nia's entrance. |
+| "My building." | Accept | Swagger plus irony with Ep 3. |
+| Make it, take it | Accept | It removes the steal (continuity #1) and makes the dominance structural. |
+| Eli's push ending | Accept | Will's rolling ball stays as the last image; the push adds the question. |
+| Eli's "Go." (alt a) | Reject | V.O. 6 needs the last 5 seconds, and the final image would no longer be the rolling ball. |
+| Analyst note 1: rehearsing | Accept | — |
+| Analyst note 2: split C | Accept as a fallback | Keeps five generations as Will expects. |
+| Analyst note 3: add a Dre line | Reject; to Will | The silence is the beat. |
+| Continuity #1–3, #10 | Fixed | See above. |
+| Lights on everywhere | Applied | All five prompts, the shot list, QC and the negative prompt. |
+
+## Open decisions for Will
+1. **Title.** "Under One Light" no longer matches a fully lit gym. Options: keep it as an ironic callback to the as-filmed cut, or retitle. Room's pick: **"All These Lights"** (Eli's hook line). Alternatives: "Make It, Take It", "Nobody's Coming".
+2. **Dre's swat.** Approve the one standstill swat as an exception to `dre.md`'s "no defensive highlights before Ep 30". Or veto it, and the room replaces it with a no-defense dominance beat: Eli's side-step three rims out while Dre never contests.
+3. **Lights in Eps 5–6, the same night.** (a) Regenerate Ep 5 Sc 2 and Ep 6 Sc 1 fully lit, or (b) motivate the change: the facility's lights drop to a night setting on a timer while they're out in the garage, so they come back to one court light. The room recommends (b): it keeps Ep 6's intimacy and the as-filmed footage. A two-second insert of banks of lights clicking off could open Ep 5 Sc 2.
+4. **Live word count.** Ep 4 now has 23 live words against the 90–120 house target. Accept it as the episode's choice, or have the room add lines (in the stop, or in Scene 1).
+5. **Eli to canon.** Approve his profile and @Eli tag (continuity #7).
+6. **Hook order.** The room moved Nia's tracking shot to 8s and opens on the game. If Will wants to open on Nia walking, use alternative (a): game audio over her walk, cutting to the game at 3s.
