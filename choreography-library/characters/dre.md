@@ -15,7 +15,7 @@ Will, Dec 15: Dre gets the same dunking, ball-handling and shooting ability as t
 | 35–40 | Back with the High Rollers as a sixth man | Will to decide |
 
 ## Arc rules (when each kind of move is allowed)
-- **Eps 3–25 (the showman):** every offensive move below is in character, and the dunks and the self-lob are his "confident" tell. No defensive highlights: canon gives him one charge in 78 games (Ep 26). **Approved exception (Will, Dec 15):** Ep 4 Scene 2's standstill swat. He gives up the lane on purpose, then pins Eli's layup on the glass without moving his feet. It's flashy, and it shows he doesn't guard.
+- **Eps 3–25 (the showman):** every offensive move below is in character, and the dunks and the self-lob are his "confident" tell. No defensive highlights: canon gives him one charge in 78 games (Ep 26). **Approved exception (Will, Dec 15):** Ep 4 Scene 2's standstill swat. He stands upright on the block under the rim, gives up the lane on purpose, then pivots and rises straight up to pin Eli's layup on its way up, without ever running. It's flashy, and it shows he doesn't guard.
 - **Eps 26–29 (benched, gone):** no highlight plays. If he's shown playing, the moves are flat and half-speed: he's hiding.
 - **Ep 30 (learning to guard):** the steal from behind is the beat. Still no dunks.
 - **Eps 31–34 (Got Next):** he doesn't hunt shots. Dunks only off a teammate's pass or a steal (the alley-oop and the breakaway); the chase-down block is now available; jumpers only when he's wide open.

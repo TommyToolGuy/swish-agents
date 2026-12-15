@@ -266,3 +266,52 @@ Checker: swish-continuity-checker, Dec 15. Files checked: `scene2-v2.md` and `sc
 | Tasha, Coach Ray, Victor, Simone | No change. |
 
 **Bible updates proposed:** none new. Carried from pass 1: add M-0030, M-0031 and M-0033 to Dre's move map. If fix 2 is taken: Nia drives to the facility the night of Eps 4–6 (sets up Ep 6's "her car").
+
+## Writer A reconcile, pass 2
+
+Writer A (swish-writer-lead), Dec 15. Reconciled Writer B pass 2 against the analyst's and continuity's pass 2 notes, with the showrunner's assistant's rulings on the conflicts. Will's standing rulings are untouched: title "Under One Light", every light on, ~45–65 live words, Eli canon, open on Nia walking (tracking), the standstill swat as Dre's only defense, the requested camera moves (speed ramps, tracking, slow-motion orbit, dolly zooms, pull back), 45s max. `scene2-v2.md` and `scene2-v2-happywan.md` are overwritten.
+
+### Final beat outline (45s)
+| Time | Beat | Camera | Live line / V.O. |
+| --- | --- | --- | --- |
+| 0–6.5 | **Hook:** rim rattle booms down at 0.0; Nia (walking from her parked car) stops at 0.4, looks up; Eli's voice echoes down; she walks on faster at 2.5 | **Tracking** | ELI (O.S., 0.6–2.2): "All these lights, nobody's coming!" · V.O. 4 2.5–6.5 |
+| 6.5–12.5 | Dre upright on the block under the rim; Eli drives past his hip; Dre pivots, rises straight up, pins it on the way up | From the baseline: push in, **speed ramp**, **dolly zoom** on Eli | DRE: "Grew up under one light." (6.7–8.0) / "My building." (10.6–11.3) |
+| 12.5–20 | Handle, crossover (brief slow dip, Eli to one hand), pull-up swish | **Brief speed ramp** | ELI: "Come on, Seven. I'm right here." (12.7–14.1) · DRE: "I know. Stay there." (14.3–15.3) · ELI: "Floor's wet." (18.1–18.6) / "Floor's not wet." (19.2–19.8) |
+| 20–24.3 | Nia in the hallway, running the speech to no name | **Tracking** | NIA: "Hey. Long time." (20.1–21.0) / "No. Too nice." (21.4–22.1) / "Eleven calls. Not one back." (22.6–24.0) |
+| 24.3–29.6 | Drive and one-hand dunk over Eli | **Tracking**, **slow-motion orbit** | ELI: "Who you dunking for? It's midnight!" (28.0–29.4) |
+| 29.6–35.6 | Nia in the backlit doorway; Dre's step-back swish, back to her: recognition | **Dolly zoom** on Nia | V.O. 5 29.7–37.7 |
+| 35.6–39.6 | The stop; 37.7–39.0 is pure hum | Locked close-up | DRE: "Nia?" (39.0–39.4) |
+| 39.6–45 | Silent stare, she walks out; Eli's push; the ball rolls | **Pull back** | V.O. 6 39.7–45.0 |
+
+Live words: **45** (Eli 22, Dre 12, Nia 11).
+
+### Decisions
+| # | Note | Decision | Change |
+| --- | --- | --- | --- |
+| 1 | Continuity 1 (BLOCKING), analyst 4: the swat can't work from the top of the key | Accept continuity's fix (assistant's ruling) | Dre stands upright on the left block beside the open lane, under the rim, hands down, no stance; Eli drives past his hip; Dre pivots on planted feet, rises straight up and pins the ball on its way up, before it touches the glass (no goaltending); he never runs. "My building." kept. Beat, ball physics, QC and B1 updated; B1 is shot from the baseline behind the rim; "Dre running or chasing from behind" added to B1's negative. **Continuity FAIL closed.** |
+| 2 | Analyst 1 vs continuity 5 ("keep Seven") | Analyst wins (assistant's ruling) | Garage line is now "All these lights, nobody's coming!" (no name). "Seven" stays only upstairs, where she can't hear it. Hallway fragments are the speech she has carried since Ep 3's shared-building line, addressed to no name: "Hey. Long time." / "No. Too nice." / "Eleven calls. Not one back." A stage line and a canon note say she doesn't know who's playing; the doorway jumper (Dre's back to her, face unseen) is the reveal, so V.O. 5 is discovery, not confirmation. Dre's upstairs lines are written low so nothing he says carries down. |
+| 3 | Analyst 2: hook has no visual event before 1.5s | Accept | Rim rattle at 0.0, her stop at 0.4, Eli's line 0.6–2.2, she walks on faster at 2.5. V.O. 4 moves to 2.5–6.5 (4.0s, up from 3.5s). In HappyWan the rattle and stop are in A; Eli's line is lifted from B1 0.2–1.8. |
+| 4 | Analyst 3: the stop has 0.2s of real silence | Accept, analyst's timings | Hallway tightened to 20.0–24.3; dunk 24.3–29.6 with Eli's line 28.0–29.4; doorway 29.6–35.6; V.O. 5 29.7–37.7; **1.3s of pure hum (37.7–39.0)** before "Nia?". V.O. 6 unchanged at 39.7. No V.O. overlaps any live line (minimum gap 0.2s). |
+| 5 | Analyst 5: three slow-motion moments | Keep both ramps (Will asked); flag | The crossover ramp is now a short dip (under half a second) as Eli's plant foot gives way, then straight back to real time. "Plant foot slides out" became "gives way" so it doesn't fight the "feet sliding" negative. Flag below. |
+| 6 | Analyst 6: "bright and even, edge to edge" reads flat | Accept | Dropped everywhere. Canon note, QC and all four gym prompts now say every light on, with contrast: hot overhead pools, glass reflections, shallow depth of field, the doorway backlit by the hallway. |
+| 7 | Continuity 2: Nia's car in Ep 6 Sc 2 | Accept (assistant's ruling) | She drives over from the players' hotel and walks from her parked car across the garage (rewrite line, canon note, scene setting, A prompt; the car has no badges and no visible plate). |
+| 8 | Continuity 7, 10, 5 (watch), 9 (line locks) | Accept | "a black basketball" for Nia in A and C (plus "an orange basketball" in A's negative only, where hers is the only ball); "Nia talking in the garage or the doorway" removed from A's negative, kept for C as "Nia talking in the doorway"; "wristwatch" in all five negatives; "license plates, car badges" added to A's negative (the garage has a car). Line times locked inside every prompt (A hallway lines at about 6.6, 7.9, 9.1s, rattle 10.6s; B1 0.2, 2.2, 6.1s; B2 0.2, 1.8, 5.6, 6.7s; B3 3.7–5.1s; C "Nia?" at about 9.4s). Negative prompts are now listed per generation. |
+| 9 | Analyst optional: "I know. Stay there." | **Take it** | It's a setup the crossover pays off a second later: Eli ends up stuck on one hand on the floor, literally staying there, which also sets up "Floor's wet." as his excuse. Sharper and shorter than "That's the problem." Old line kept as an alt. |
+| — | Continuity 8 (optional): dunk start position | Accept | "Dre checks it at the top and works to the wing." |
+| — | Analyst: play "Grew up under one light." to the rafters | Accept | Stage direction and B1 prompt: he looks up at the lights. |
+| — | Generation lengths | — | A now 11s (cut 0–6.5, 6.5–10.8). B1 uses 2.0–8.0. C is now 15.4s of scene time, so it's generated at 16s and cut to 15.4; the C1/C2 fallback split moves to 10s. |
+
+### Flags for Will
+1. **Slow motion three times in one scene** (the swat pin, the crossover dip, the dunk orbit) against creative direction's "once or twice per episode". Both speed ramps are kept because you asked for them; the crossover is now a brief dip. If you want to follow the rule, the recommendation is to play the crossover in real time.
+2. **Live words at 45, the floor of your ~45–65.** Cutting the name from Eli's hook and from "Eleven calls, Dre." cost words. Headroom if you want it: "I know. That's the problem." instead of "Stay there." (+1), or "You promised." as a fourth hallway fragment (+2, but it says the wound out loud).
+3. **"Whatever it was, you could've told me." is cut**, so continuity's noted echo with Ep 6 Sc 2's "You should've told me." is gone. Ep 6 still works on its own; flag for narration and marketing.
+4. **The opening rim rattle** is written as a warm-up shot before the first check, so make-it-take-it still holds (Eli has the ball for the first play only). It's heard, never seen.
+5. **C is a 16s generation** (15.4s used). If HappyWan drifts past 15s, use the C1/C2 split.
+6. **Nia drives to the facility** (sets up Ep 6's "her car"). Propose to the bible/calendar: on the night of Eps 4–6 Nia drives from the players' hotel to the facility.
+
+### Follow-ups for other files (not edited)
+- `episodes/happywan-eps-04-22.md` Eps 5–6: attach the Ep 4 outfit panels and say what Nia does with her black ball (continuity 6).
+- `narration/higgsfield-narration-eps-01-26.md`: Ep 4 Sc 2 V.O. times are now 2.5–6.5 (garage), 29.7–37.7 (doorway and stop), 39.7–45 (walk-out).
+- `choreography-library/characters/dre.md`: the swat exception should read "on the block under the rim; he pivots and rises without moving his feet"; add M-0030, M-0031, M-0033 to the move map.
+- Mark `episodes/ep04/camera.md` and the old Ep 4 Sc 2 prompt in `happywan-eps-04-22.md` "superseded by scene2-v2".
+- Continuity's "Who knows what" table: Nia learns Dre is in the building from the jumper and his face, not from "Seven".
