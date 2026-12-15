@@ -40,6 +40,14 @@ Built with the basketball-choreography-director skill (Workflow 1) from two user
 | M-0027 | Catch-and-dunk off a teammate's shot or lob | finishing | observed | Ja Morant.mov #3 | replays 2:26.25–2:30.5 and 2:31.5–2:36.5 |
 | M-0028 | Self-lob and finish | finishing | needs-inspection | Ja Morant.mov #2 | replays 2:45.5–2:48.5 and 2:50.75–2:55.25 |
 | M-0029 | Baseline drive through traffic and finish over a shot-blocker | finishing / dunk | observed | Ja Morant.mov #1 | replays 3:08.5–3:11.9, 3:13.0–3:16.8 and 3:17.9–3:19.9 |
+| M-0030 | Wide-stance between-the-legs combo handle | ball-handling | observed | kyrie.mov clip 1 | 0:01.6–0:08.5 (15 fps close-up 0:07.4–0:08.7) |
+| M-0031 | Change of direction that drops the defender | ball-handling / change of direction | observed | kyrie.mov clip 1 | 0:08.47–0:09.33 (15 fps close-up) |
+| M-0032 | Split between two defenders on the drive | ball-handling / drive | needs-inspection | kyrie.mov clip 2 | 0:12.07–0:17.4 |
+| M-0033 | Drive left into a step-back pull-up over a close contest | shooting / step-back | observed | kyrie.mov clip 3 | 0:20.8–0:22.53 (15 fps close-up) |
+| M-0034 | Open-court handle into a drive through traffic | transition / drive | needs-inspection | kyrie.mov clip 4 | 0:24.4–0:31.07 |
+| M-0035 | Top-of-key drive, second move around help, short shot | drive / finishing | needs-inspection | kyrie.mov clip 5 | 0:31.4–0:39.0 |
+| M-0036 | Transition push, very low crossover, lane drive | ball-handling / drive | needs-inspection | kyrie.mov clip 6 | 0:39.4–0:45.57 |
+| M-0037 | Top-of-key hesitation, change of direction, layup attempt | ball-handling / drive | needs-inspection | kyrie.mov clip 7 | 0:45.9–0:51.57 |
 
 ## Plays
 
@@ -65,3 +73,10 @@ Built with the basketball-choreography-director skill (Workflow 1) from two user
 | P-0018 | Teammate shot/lob → catch-and-dunk | scoring play | observed | M-0027 |
 | P-0019 | Self-lob → finish | scoring play | needs-inspection | M-0028 |
 | P-0020 | Baseline drive through traffic → finish over shot-blocker | scoring play | observed | M-0029 |
+| P-0021 | Wide-stance combo handle → change of direction, defender falls | isolation | observed | M-0030 → M-0031 |
+| P-0022 | Hesitations → split two defenders → drive | isolation | needs-inspection | M-0032 |
+| P-0023 | Drive left → step-back pull-up over a contest | isolation | observed | M-0033 |
+| P-0024 | Transition handle → drive through traffic | transition | needs-inspection | M-0034 |
+| P-0025 | Top drive → second move → short shot | scoring play | needs-inspection | M-0035 |
+| P-0026 | Transition push → very low crossover → lane drive | transition | needs-inspection | M-0036 |
+| P-0027 | Hesitations → change of direction → layup attempt | isolation | needs-inspection | M-0037 |
