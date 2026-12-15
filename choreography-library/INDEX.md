@@ -5,6 +5,7 @@ Built with the basketball-choreography-director skill (Workflow 1) from two user
 - `moves/`: moves seen clearly enough to animate (status **observed**).
 - `moves/pending/`: moves with an unresolved detail (status **needs-inspection**); don't animate these until they're re-checked.
 - `plays/`: one record per highlight play, chaining its moves.
+- `characters/`: per-character move sets mapped from the library (`dre.md`).
 
 ## Moves
 
