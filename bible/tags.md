@@ -12,6 +12,7 @@ Every `@Tag` used in a Seedance prompt must be listed here, either as **built** 
 | @Nia24Seattle | Nia, 24, Seattle | Forest green crew tee, white shorts, forest green sleeves, no earrings |
 | @Nia24Practice | Nia, 24, practice | v2 (Will, Dec 15): light seafoam teal long-sleeve compression shirt, black headband, black shorts with teal trim, black compression sleeve on her right leg, teal wave-pattern low-tops with matching socks. Prompt: `reference/new-assets/Nia24Practice-v2.md` |
 | @Dre25 | Dre, 25 | Navy and silver #7 uniform, low fade, full beard, diamond stud in the left ear, thin gold chain; alts are a black hoodie and cap, and a cream suit |
+| @Dre25Practice | Dre, 25, practice | Will, Dec 15: silver-gray cap worn backward, silver-gray sleeveless tank with navy piping, heather-gray shorts with a navy stripe, white full-length tights, navy crew socks with a brushstroke band, navy low-tops with a painterly brushstroke toe. Prompt: `reference/new-assets/Dre25Practice.md` |
 | @Tasha | Tasha, 25 | Teal and black #21, big curly puff, gold nameplate necklace; alt is a bright tracksuit |
 | @Victor | Victor, 50s | Charcoal suit with a black shirt, silver slicked hair, rimless glasses; alt is a navy quarter-zip |
 | @CoachRay | Coach Ray, 60s | Faded maroon polo, khakis, whistle, glasses on his collar; alts are a hospital gown and a dark brown church suit |
