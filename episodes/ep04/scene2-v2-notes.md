@@ -179,3 +179,58 @@ The swat and "My building." with the dolly zoom on Eli (8.0–12.5s). Runner-up:
 - `narration/higgsfield-narration-eps-01-26.md` "Where" column for Ep 4 Sc 2 V.O. 4–6 still says "the dark gym" / "under one light" at the old times; update to 0–6.5 (garage), 30.6–39 (doorway and stop) and 39.6–45 (walk-out).
 - `episodes/happywan-eps-04-22.md` Ep 4 Scene 2 is the as-filmed dark version; the v2 files supersede it.
 - Ep 4 now gives Nia live lines in Scene 2, so `Nia_voice` is required for generation A.
+
+## Analyst review, pass 2
+
+Scored on `scene2-v2.md` as revised by Writer B on Will's rulings (Dec 15). Will's rulings are treated as fixed: title, full lighting, the 45–65 live-word target for this scene, the open on Nia walking, Eli as canon, and the swat. The Dialogue score is judged on quality inside Will's 45–65 target, not against the 90–120 house rule, because Will ruled on the count.
+
+| Criterion | Score | Evidence |
+| --- | --- | --- |
+| Hook (0–3s) | 7 | The irony is smart ("Nobody's coming" over the woman who's coming), and right after Scene 1 a walking Nia is continuous, but for 2.9s the frame is a woman walking through a garage under an off-screen voice. Her stop, the only visual event, lands at the very edge of the window. |
+| Stakes | 8 | The rehearsal puts her stake on screen before the door: we hear the speech, so the silence at the door costs her something we've seen. |
+| Scene 1 turn | 7 | Scene 1 is unchanged; not re-scored. |
+| Character truth | 7 | The new lines break the knowledge logic. She hears "Seven" in the garage, then rehearses a speech addressed to "Dre" ten steps from the gym. That tells us she knows he's inside, which undercuts the doorway's "She knows that jumper" and V.O. 5's "I knew that jump shot before I saw his face." Dre (no stance, an ambush) and Eli (jokes, then the push) are true. |
+| Dialogue | 8 | "Floor's wet." / "Floor's not wet." and "Eleven calls, Dre. Not one back." are quotable and in voice. "Grew up under one light." works on canon: Ep 2's Rowley is "lit by one floodlight", and he pays for those lights (Eps 11–12). The weak spot is "Whatever it was, you could've told me.", generic and less funny with "No. Too nice." after it. |
+| Cliffhanger | 8 | Stronger than pass 1. The heard speech makes "I didn't say one word of it" a payoff, not a summary. Eli's push plus the rolling ball still hands off cleanly to "Nia! You're really gonna walk away?" |
+| Arc placement | 8 | It plants Eli as canon, Dre's no-defense flaw (Eps 26, 30), the Rowley lights (Eps 11–12), and calls back Ep 2's eleven calls ahead of Ep 6's "No calls." No treading water. |
+| Binge pull | 8 | Yes. She walked out on a speech we heard, and he's frozen. Tap. |
+| Producibility | 7 | Three lip-synced speakers plus an O.S. voice; muttered lines on a moving track; two dolly zooms, an orbit and three slow-motion moments. The swat's geometry doesn't work as written: from a standstill at the top of the key, Dre can't pin a layup at the rim. |
+| Premium feel | 8 | The camera grammar, the restraint and the empty, blazing building read as a studio film. Watch the QC wording "bright and even, edge to edge": creative direction bans the flat, evenly lit look. "Fully lit" (Will's ruling) doesn't have to mean flat. |
+
+**Average: 7.6. Verdict: REVISE.** Nothing is below 7 and Premium feel passes, but the average is under 8.0. Every fix is small and line-level; with them, the projected average is about 8.2 (Hook 8, Character truth 9, Producibility 8, Cliffhanger 8.5, Binge 8.5).
+
+### Answers to the three questions
+- **Does the open on Nia walking grab in 3s?** Not yet; it's a 7. The idea is right and the continuity from Scene 1 is a plus, but the picture needs an event inside 1.5s. Fix 2 below.
+- **The added dialogue.** It's a net gain: the scene now has humor, swagger and a wound. Keep "Grew up under one light.", "I know. That's the problem.", "Eleven calls, Dre. Not one back." and the Floor's wet runner. Two lines need work: Nia's first fragment, and "Seven" in the hook, which creates the knowledge problem.
+- **Does the silent stare and walk-out still land?** The walk-out lands better than in pass 1, because we heard the words. The stop isn't silent, though: V.O. 5 runs 30.8–38.8, straight through "The squeaks stop. Only the hum of the lights" (36.6–39.0). The only true silence in the scene is 0.2s. Fix 3 below.
+
+### Top notes, ranked, with line-level fixes
+1. **Knowledge logic (Character truth 7 → 9).** Nia mustn't know it's Dre until the jumper.
+   - Cut "Seven" from the garage line: ELI (O.S.): "All these lights, nobody's coming!" (5 words; "Come on, Seven" stays upstairs, where she can't hear it).
+   - Add one stage line in the hallway: *She doesn't know who's playing. It's the speech she has carried since Ep 3's "We share this building with the High Rollers," and she runs it because she's in his building, not because he's in the gym.*
+   - Replace her first fragment with an opener, so "Too nice" has a target and the rehearsal escalates from awkward to funny to cutting: NIA (muttering): "Hey. Long time." / "No. Too nice." / "Eleven calls, Dre. Not one back." (12 words; scene total 50 with the hook change, still inside 45–65). If Will wants more weight, use Writer B's alt (b) and add "You promised." as a fourth fragment (14 words), at the cost of saying the wound out loud.
+2. **Hook (7 → 8).** Put an event in the picture before 1.5s. At 0.0, one hard, echoing rim rattle booms down through the concrete. Nia stops dead at 0.4 and looks up at the ceiling, and the camera settles on her face. ELI (O.S., echoing, laughing) at 0.6–2.2: "All these lights, nobody's coming!" She walks on, faster, at 2.5. That gives a sound, a stop and a line inside 3s, and V.O. 4 can start at 2.6 (3.9s, or 4.2s if the cut slides to 6.8) instead of the cramped 3.5s.
+3. **Give the stop real silence (the stare/walk-out).** Make the hum after the jumper the only quiet in the scene, at least 1.2s with no V.O. and no line before "Nia?":
+   - Tighten the hallway to 20.0–24.3 (three fragments at about 20.1–21.0, 21.4–22.1, 22.6–24.1; lose the "(she shakes her head)" pause). The dunk moves to 24.3–29.6, with Eli's "Who you dunking for? It's midnight!" at 28.0–29.4 on the landing, and the doorway to 29.6–35.6.
+   - Start V.O. 5 at 29.7 so it ends by 37.7. Then 37.7–39.0 is just the hum and Dre's breath, and "Nia?" lands at 39.0 into silence.
+   - Keep V.O. 6 at 39.7, after a beat of her stare, as written.
+4. **The swat's geometry (Producibility 7 → 8).** Move Dre. Eli starts his snake dribble at the right elbow. Dre stands flat-footed in the paint, a step off the left block, hands down, no stance. He gives Eli the lane by stepping aside, not by staying put. Eli rises off two feet for a right-hand layup off the glass; Dre turns and goes straight up from where he stands and pins the ball on the glass **on the way up** (legal, not goaltending), with no contact. Push the camera in from the free-throw line. "Grew up under one light." comes before the drive, unchanged.
+5. **Slow motion: three moments against creative direction's "once or twice".** The swat ramp, the crossover ramp and the dunk orbit are all slow motion in one scene. Will asked for both speed ramps, so this is a flag for him, not a forced cut. Recommended: play the crossover in real time (the handle's speed sells it, and Eli's hand to the floor is funnier at full speed) and keep slow motion for the swat pin and the dunk orbit.
+6. **Premium light (keeps Premium at 8 or better).** In the QC line and the prompts, swap "bright and even, edge to edge" for "every light on, bright, with contrast from the fixtures: hot overhead pools on the court, glass reflections, shallow depth of field, the doorway backlit by the hallway." Everything stays fully lit (Will's ruling) without the flat look creative direction bans.
+
+### Line-by-line verdicts
+| Line | Verdict |
+| --- | --- |
+| ELI (O.S.): "All these lights, no crowd, Seven. Nobody's coming." | Change to "All these lights, nobody's coming!" (note 1) |
+| DRE: "Grew up under one light." | Keep. Lands the title on canon (Ep 2's one floodlight; Eps 11–12). Play it to the rafters, not to Eli, so it reads as memory and swagger, not a title drop. |
+| DRE: "My building." | Keep. |
+| ELI: "Come on, Seven. I'm right here." / DRE: "I know. That's the problem." | Keep. Optional sharper alt: DRE: "I know. Stay there." The crossover then puts him on the floor, which literally pays off "stay there". |
+| ELI: "Floor's wet." / "Floor's not wet." | Keep (runner, clip moment). |
+| NIA: "Whatever it was, you could've told me." | Replace with "Hey. Long time." (note 1) |
+| NIA: "No. Too nice." | Keep. It now lands on a greeting. |
+| NIA: "Eleven calls, Dre. Not one back." | Keep. It's the best new line (Ep 2 → Ep 6). |
+| ELI: "Who you dunking for? It's midnight!" | Keep. Move to 28.0–29.4 (note 3). |
+| DRE: "Nia?" | Keep. Give it silence (note 3). |
+
+### Setups and payoffs
+Plants: Eli (canon; he has now seen Dre freeze for Nia, ahead of Ep 9's "I Don't Know Her"), the Rowley one-light line (pays off in Eps 11–12, The Donor), Nia's rehearsed speech (pays off within the scene with V.O. 6, and in Ep 6's "No calls. No distractions."), and Dre's no-stance defense (Eps 26, 30). Pays off: Ep 2's "I called eleven times", Ep 3's shared building ("My building."), Dre's jumper as his signature (V.O. 5). Open threads touched: the rec center and Rowley lights (alive). Nothing on the tracker's open-threads list goes stale because of this scene.
