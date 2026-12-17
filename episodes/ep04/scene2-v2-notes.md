@@ -322,3 +322,4 @@ Live words: **45** (Eli 22, Dre 12, Nia 11).
 - Crossover (12.5–20) plays in real time: the brief slow-motion dip is cut. Slow motion is now only the swat's speed ramp and the dunk orbit, within the one-or-two rule. Updated in `scene2-v2.md`, B2 in `scene2-v2-happywan.md`, and the scripts doc.
 - Dre's line at 6.7 changed from "Grew up under one light." to "Never needed a crowd." (a direct answer to Eli's "Ain't nobody coming to see you!"). The title now lands through the doorway image alone. Live words 45 (Eli 23, Dre 11, Nia 11).
 - Nia's ball is a standard brown basketball, not black, to match Will's HappyWan Scene 1 ("Can't Sleep") generation. Updated in `nia-hotel-outfit.md`, `scene2-v2.md`, `scene2-v2-happywan.md` (A, C, references; A's negative now bans a black basketball) and the scripts doc.
+- No Dre voice reference: B1 is generated first with no voice reference (fuller voice description in the prompt); the best B1 take becomes `Dre_voice` for B2 and C.
