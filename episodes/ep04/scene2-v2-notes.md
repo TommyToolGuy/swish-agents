@@ -334,3 +334,50 @@ Will's note: Eli's reaction after the swat (scene 10.5–12.5) doesn't need to b
 - **Alternative:** a top-of-the-key rack focus. 50mm at chest height: Dre walks toward the lens with the ball and exits past the camera, then focus racks to Eli under the high rim for the head shake. The reaction reads closer, but Dre's face (and lips, on "My building.") is in frame, so it needs `Dre_voice` and lip sync, and the rack is one more thing the generator can miss.
 - **Edit:** cut B1 at 6.0 (scene 10.5) and lay B1-fix 0.5–2.5 at 10.5–12.5. B1's audio runs on under it to 8.0 for "My building." (10.6–11.3). B1-fix is now a two-character prompt (Dre added, with his kept look) with a fuller negative (no camera movement, zoom, slow motion, Dre facing the camera or talking). Updated: `scene2-v2.md` (beat, shot list, clip moment, QC) and `scene2-v2-happywan.md` (cut table, B1 header, B1 [6.8-9s], B1-fix).
 - Nia's wardrobe (Will, Dec 17): the oversized light heather-gray pullover hoodie from Will's Scene 1 generation replaces the white tee in Scene 2 (A, C) and Eps 5–6; Ep 4 Sc 1's prompt updated to match.
+
+## Choreographer: Eli's jab step (Dec 17)
+Will's notes: "For the swat scene I need the camera to be angled like [the attacker] wearing the black top in this clip. I need Eli to jab step exactly like this before he moves to the basket and Dre blocks his shot." Follow-up: Eli is patient with his jab steps, reading Dre after each one; his dialogue is patient but taunting; extend the clip if needed; hold a beat before the cuts. Source: `2f549436-Kyrie_and_Hesi.mov` (8.35 s, 60 fps). New library records: **M-0038** (folded hesitation, right-foot jab steps into a wide straddle, lunge-and-go right; observed) and **P-0028** (the whole possession; observed). INDEX updated.
+
+**What the clip shows (source time; [FLAG] = can't confirm at 692 px):**
+| Time | Camera | Action |
+| --- | --- | --- |
+| 0.0–0.85 | (a) medium side view, chest height | Attacker walks up and calls for the ball; defender (black tee, khaki shorts) waits |
+| 0.9–2.1 | (b) tight handheld right behind the attacker's hip and shoulder | Catch; ball held high at head and shoulder (to 1.3, then hidden by his back); defender sits in a very wide, deep stance, arms out |
+| 2.2–4.0 | (c) low, hip height, a few feet off the attacker's left-rear three-quarter; both full body, defender facing the lens | Folds forward at the waist, legs nearly straight, face up at the defender; the ball comes down from chest to shins with a hand riding on top. Slow dribbles or a palmed ball, and the count [FLAG]; hand most likely right [FLAG] |
+| 4.07–4.29 | (c) | **Jab 1:** right foot steps out about 1.5 ft to his right; left foot planted |
+| 4.45–4.58 | (c) | **Jab 2:** right foot out again into a very wide straddle |
+| 4.6–5.13 | (c) | Ball bounced low, crossing between his legs about three times [path seen; hand switches FLAG] |
+| 5.13–5.28 | (c) | Right hand pushes the ball out wide right, arm extended (the drive's first dribble); torso lunges low over the planted right foot |
+| 5.28–5.45 | (c) | Left leg peels off, kicks up and swings through; past the defender's left hip; light shoulder contact about 5.43–5.5 [FLAG: degree] |
+| 5.5–6.3 | (d) the handheld follows from behind, panning | Drive right, ball in the right hand; one to two dribbles [FLAG]; defender trails on his left |
+| 6.1–6.5 | (e) from 6.33, a wider side/baseline angle, backboard at the top | One-hand gather at the shoulder; a high right-hand **floater** from the lane over the trailing defender's raised hand (not a layup at the rim) |
+| 6.5–7.9 | (e) | Ball peaks about 7.0, enters about 7.4–7.6, through the net 7.67–7.83: a **make** (rim crop). Defender goes down to a hand and knee 7.5–8.2 |
+Corrections to the first-pass notes: the jab is two quick right-foot jabs into the straddle (4.07 and 4.45), not one long lunge; the lunge at 5.13 is the go (a weight shift onto the already-jabbed right foot plus the push dribble), and the right foot stays planted through it. It isn't a jab-and-rip from a triple threat: the dribble is live the whole time. The finish is a floater, and it's made.
+
+**Camera choice.** Setup (c) is "the angle like the attacker in the black top": behind Eli's left shoulder, hip height, 24–28mm handheld, Dre facing the lens, the rim high above Dre at the top of the frame. It stays on through both jabs and reads, then pushes in and tilts up with the drive (the source's follow, (d)) and holds through the speed ramp, the pin and "My building." One continuous shot from the fold to the landing keeps the geography for the generator. Setup (b) isn't used: Eli's back would fill the frame through the reads, and the reads are the point. The camera stays below the rim (rule 19); a rim-level block angle was rejected for that reason. B1-fix's locked-off reverse is unchanged.
+
+**Restage (scene time).** Geometry: Dre upright under the front of the rim (feet about 2.5 ft from the glass, half a step left of center), facing Eli, hands down; Eli works about 7 ft from the rim, about 5 ft in front of him.
+| Time | Beat |
+| --- | --- |
+| 4.5–5.0 | Fold, slow low right-hand dribbles (V.O. 4 finishing over it) |
+| 5.0–5.3 | Jab 1 (right foot) |
+| 5.3–6.3 | Read 1: Eli frozen, watching Dre's feet; Dre doesn't twitch |
+| 6.3–6.6 | Jab 2 into the straddle |
+| 6.6–9.4 | Read 2, slow dribbles between the legs. DRE 6.7–7.8 "Never needed a crowd." (to the rafters). ELI 8.0–9.0 "I got all night." (slow, low, teasing). 9.0–9.4 held look |
+| 9.4–9.9 | The go: push dribble out right, lunge, left leg swings through past Dre's left hip (about 3 ft off him) |
+| 9.9–10.2 | Gather on the right foot, takeoff off the left, right-hand layup (ADAPTED from the floater) |
+| 10.2–11.1 | Speed ramp (the only slow motion): Dre pivots on his left foot into a half turn, rises straight up, pins it on the glass on the way up, no contact (pin about 10.6) |
+| 11.1–11.5 | Ball drops into Dre's hands; both land |
+| 11.5–12.0 | Held beat: Dre turns with the ball and looks at Eli |
+| 12.0–12.7 | DRE: "My building." |
+| 12.7–13.2 | Held beat; Dre starts walking; cut |
+| 13.2–15.2 | B1-fix: Eli's reaction, ending on a held beat (14.8–15.2) |
+
+**Retime (scene stays 45.0s).** The garage picture is cut at 4.5 (was 6.5) and V.O. 4 runs on over the gym; swat 4.5–15.2 (was 6.5–12.5); handle 15.2–21.7 (6.5s, was 7.5s); hallway 21.7–25.6 (3.9s, was 4.3s); dunk 25.6–29.7 (4.1s, was 5.3s); doorway from 29.7, V.O. 5 29.8–37.8; hum 1.2s (was 1.3s); "Nia?" 39.0 and V.O. 6 39.7–45.0 unchanged. Live words 49 (Eli 27, Dre 11, Nia 11). No slack remains. B1 is generated at 12s (uses 2.0–10.7), B2 at 7s (cut 6.5), B3 at 5s (cut 4.1), C uses 0.1–15.4. Line times inside A, B2 and B3 were retimed to match. Will's kept B1 take is replaced by a regeneration; its stills stay as Dre's look references.
+
+**Flags for Will**
+1. **The finish.** The source ends in a made floater, and the floater is Eli's canon shot. To keep the approved pin on the glass, Eli drives all the way to a right-hand layup. The alternative is to keep the floater and have Dre swat it out of the air on its way up (no glass), which is truer to the clip and to Eli.
+2. **Patience vs the source.** The source's jabs come 0.3s apart; Eli's are slowed and each gets a held read (your note). The jab mechanics themselves (right foot, left anchored, straddle, between the legs, push-and-lunge, the left leg swinging through) are the source's.
+3. **One new line, not two.** "I got all night." fits. A second taunt ("You gon' guard me… or what?") costs about 1.0s; the only place to find it is cutting "Come on, Seven. I'm right here." / "I know. Stay there." from the handle (the runner-up clip). Your call.
+4. **Dre's spot moved** from "on the left block" to under the front of the rim, facing Eli. From the block (about 8 ft from the rim) a no-steps pin on the glass isn't physically possible; under the rim it is. `dre.md`'s exception wording is updated. He is upright and hands-down, never in a stance, so canon holds.
+5. **The hum before "Nia?" is now at the 1.2s minimum**, and there's no slack anywhere in the 45s.

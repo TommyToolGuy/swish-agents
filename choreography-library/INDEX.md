@@ -48,6 +48,7 @@ Built with the basketball-choreography-director skill (Workflow 1) from two user
 | M-0035 | Top-of-key drive, second move around help, short shot | drive / finishing | needs-inspection | kyrie.mov clip 5 | 0:31.4–0:39.0 |
 | M-0036 | Transition push, very low crossover, lane drive | ball-handling / drive | needs-inspection | kyrie.mov clip 6 | 0:39.4–0:45.57 |
 | M-0037 | Top-of-key hesitation, change of direction, layup attempt | ball-handling / drive | needs-inspection | kyrie.mov clip 7 | 0:45.9–0:51.57 |
+| M-0038 | Folded hesitation, right-foot jab steps into a wide straddle, lunge-and-go right | ball-handling / jab / change of pace | observed | 2f549436-Kyrie_and_Hesi.mov | 0:02.2–0:05.45 (60 fps feet crop 0:04.75–0:05.55) |
 
 ## Plays
 
@@ -80,3 +81,4 @@ Built with the basketball-choreography-director skill (Workflow 1) from two user
 | P-0025 | Top drive → second move → short shot | scoring play | needs-inspection | M-0035 |
 | P-0026 | Transition push → very low crossover → lane drive | transition | needs-inspection | M-0036 |
 | P-0027 | Hesitations → change of direction → layup attempt | isolation | needs-inspection | M-0037 |
+| P-0028 | Catch → folded hesitation → right-foot jabs and straddle → lunge-and-go → drive → high right-hand floater (make) | isolation | observed | M-0038 → [INFERRED] drive → [INFERRED] floater |
