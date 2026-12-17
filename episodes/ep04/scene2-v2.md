@@ -25,11 +25,11 @@ ELI (O.S., echoing from above, 0.6–2.2): "Ain't nobody coming to see you!"
 At 2.5 she walks on, faster, toward the facility's glass elevator lobby glowing at the far end.
 *(V.O. 2.5–6.5: "It was midnight. I figured I'd have the gym to myself.")*
 
-**[6.5-12.5s] THE SWAT · SPEED RAMP → DOLLY ZOOM.** Upstairs, the bright empty gym, seen from the baseline behind the rim. Eli has the ball at the top of the key, a tight snake dribble going, grinning. In the foreground Dre stands straight up on the left block beside the open lane, under the rim, hands at his sides. No stance. He isn't in Eli's way.
+**[6.5-12.5s] THE SWAT · SPEED RAMP → LOCKED-OFF REVERSE.** Upstairs, the bright empty gym, seen from the baseline behind the rim. Eli has the ball at the top of the key, a tight snake dribble going, grinning. In the foreground Dre stands straight up on the left block beside the open lane, under the rim, hands at his sides. No stance. He isn't in Eli's way.
 DRE (deadpan, to the rafters, 6.7–7.8): "Never needed a crowd."
 Eli snakes left and drives the open lane, right past Dre's hip. Dre doesn't slide or step. He lets him go. Eli rises for a layup; Dre pivots late on his planted feet and rises straight up from a standstill, all length, and pins the ball flat against the backboard with his right hand on its way up, before it touches the glass, no body contact [INFERRED; the pin itself ADAPTED from M-0007's no-contact mechanics, *not* its chase-down approach, which is reserved for Ep 30 on]. He never runs. **Speed ramp:** real time to the takeoff, slow motion through the pin (about 9.6s), real time as the ball drops straight into Dre's hands. He lands holding it. A stop: Dre's ball now, and it stays his.
 DRE (walking it back to the top, not looking at him, 10.6–11.3): "My building."
-**Dolly zoom** on Eli under the basket: his face holds while the bright, empty gym stretches away behind him. He can't believe it.
+**Locked-off reverse, deep staging (10.5–12.5)** on Eli under the basket. Low, from behind the baseline, looking up-court under the rim: the rim and net hang high above Eli's head at the top of the frame; deep in the frame Dre strolls away to the top of the key with the ball on his hip, back to us ("My building." plays over his back). Eli watches him go, then turns back toward the basket and the lens: a short stunned laugh through his nose, eyebrows up a touch, one slow head shake, a glance up at the rim where he just got pinned. Understated: no bulging eyes, no jaw drop. The camera doesn't move; the stillness is the joke.
 
 **[12.5-20s] THE HANDLE · REAL TIME.** Make it, take it: Dre's ball. At the right wing he sits in a wide, low stance and works the ball between his legs and out wide on his right at knee height, eyes up [ADAPTED from M-0030: Dre is 6'5", so his stance is narrower than the source and the ball sits at knee height]. Eli sits down in a stance, reaching, talking.
 ELI (12.7–14.1): "Come on, Seven. I'm right here."
@@ -61,7 +61,7 @@ DRE (softly, 39.0–39.4): "Nia?"
 
 Cliffhanger: Nia walks out without a word, the speech we heard her rehearse unsaid. Eli pushes him toward the door. Dre is frozen, the ball rolling away. Is he going after her? (Ep 5 opens: "Nia! You're really gonna walk away?")
 
-Clip moment (3–6s, works alone): "Never needed a crowd." → the swat → "My building." (6.5–12.5s), with the dolly zoom on Eli. Runner-up (5.5s): "I know. Stay there." → the crossover → "Floor's wet." / "Floor's not wet." (14.3–19.8s).
+Clip moment (3–6s, works alone): "Never needed a crowd." → the swat → "My building." (6.5–12.5s), ending on Eli's head shake under the rim while Dre strolls away. Runner-up (5.5s): "I know. Stay there." → the crossover → "Floor's wet." / "Floor's not wet." (14.3–19.8s).
 
 ## Live dialogue (45 words)
 | Time | Speaker | Line | Words |
@@ -94,7 +94,7 @@ If a recorded line runs long: V.O. 4 can take up to 0.3s more by sliding the cut
 | Time | Shot | Lens · height | Move | Why |
 | --- | --- | --- | --- | --- |
 | 0-6.5 | Nia, the garage | 35mm · waist | **Tracking** (backward, ahead of her); settles on her face at the stop | Will's open on her walk; the hook is a rim rattle from above, her stop, and a voice |
-| 6.5-12.5 | From the baseline behind the rim: Dre on the block in the foreground, Eli at the top; the swat; then Eli | 35mm chest, 24mm rim level, then 50mm | Push in, **speed ramp**, then **dolly zoom** on Eli | The one defensive play; Eli's disbelief. The baseline angle keeps Dre within a step of the rim in every frame |
+| 6.5-12.5 | From the baseline behind the rim: Dre on the block in the foreground, Eli at the top; the swat; then a reverse on Eli under the rim, Dre walking away deep in frame | 35mm chest, 24mm rim level, then 35mm · waist, behind the baseline, looking up | Push in, **speed ramp**, then **locked-off** deep-staged reverse (10.5–12.5) | The one defensive play; Eli's disbelief played as deadpan comedy: the victim big in the foreground, the man who did it strolling away small behind him, the high rim over his head. The dolly zoom is saved for Nia at the doorway. The baseline angle keeps Dre within a step of the rim in every frame |
 | 12.5-20 | Dre vs Eli at the wing | 50mm · knee | Locked, **real time** (no slow motion; Will, Dec 17) | The handle has to read: ball, hands and both players' feet in frame |
 | 20-24.3 | Nia, the hallway | 35mm · waist | **Tracking** | She's close; the speech, out loud for the first time |
 | 24.3-29.6 | The drive and dunk | 24mm · knee to rim | **Tracking**, then a **slow-motion orbit** at the peak | The superstar frame of the episode |
@@ -126,4 +126,4 @@ If a recorded line runs long: V.O. 4 can take up to 0.3s more by sliding the cut
 - [ ] Nia's ball is a standard brown basketball in every shot, matching her Scene 1 generation.
 - [ ] Nia's face at the doorway is restrained (the eyes stay normal size).
 - [ ] The rim is regulation height (10 ft) in every shot: well above standing players' heads. Will flagged B1's opening wide shot (net at head height).
-- [ ] Eli's reactions are understated (the swat dolly zoom, the dunk laugh, the freeze): no bulging eyes, no jaw drop.
+- [ ] Eli's reactions are understated (the head shake after the swat, the dunk laugh, the freeze): no bulging eyes, no jaw drop.
