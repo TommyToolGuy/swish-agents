@@ -14,12 +14,12 @@ Choreography is built with the basketball-choreography-director skill from the M
 - **Nia's V.O.** is the approved Ep 4 Scene 2 narration, verbatim, retimed for this order. No V.O. overlaps live dialogue.
 - **Nia's rehearsed speech** is heard for the first time, in fragments, in the hallway. It's built to hurt in hindsight (Ep 2's eleven calls; Ep 6's "No calls. No distractions." and "My pops owed people"). It reveals nothing about who made the deal: no Victor, no watch.
 - **Getting there:** Nia drives over from the players' hotel and parks in the facility's underground garage (Ep 6 Sc 2 has them walk to her car here).
-- **Wardrobe:** Nia wears the oversized white T-shirt, black shorts and white sneakers, a black basketball under her arm (`nia-hotel-outfit.md`), matching the HappyWan Scene 1. Dre wears the sweat-soaked heather-gray tee, black shorts and black sneakers (`dre-gym-outfit.md`). Eli wears his late-night gym look: black cut-off tank, black shorts, white crew socks, gradient shoes (`reference/new-assets/Eli.md`, v2). Nobody wears a watch.
+- **Wardrobe:** Nia wears the oversized white T-shirt, black shorts and white sneakers, a standard brown basketball with black seams under her arm (`nia-hotel-outfit.md`), matching the HappyWan Scene 1. Dre wears the sweat-soaked heather-gray tee, black shorts and black sneakers (`dre-gym-outfit.md`). Eli wears his late-night gym look: black cut-off tank, black shorts, white crew socks, gradient shoes (`reference/new-assets/Eli.md`, v2). Nobody wears a watch.
 
 ## Scene 2 · @ParkingGarage and @PracticeFacility (midnight, every light on) · Nia, Dre, Eli
 Midnight. Nia has driven over from the players' hotel. She walks from her parked car across the underground parking garage (the same garage Ep 5 opens in), up past the bright glass elevator lobby and down the lit hallway to the gym. Upstairs, every light is on and nobody is in the building but two men playing one-on-one, their squeaks echoing off the glass.
 
-**[0-6.5s] HOOK · TRACKING (Nia, the garage).** Cold open on Nia already walking, a few steps from her parked car. A steady tracking shot moves backward ahead of her, waist height, 35mm, across the near-empty underground garage, cool fluorescent tubes buzzing overhead. Black ball under her arm, face set.
+**[0-6.5s] HOOK · TRACKING (Nia, the garage).** Cold open on Nia already walking, a few steps from her parked car. A steady tracking shot moves backward ahead of her, waist height, 35mm, across the near-empty underground garage, cool fluorescent tubes buzzing overhead. Brown ball under her arm, face set.
 At 0.0 a hard rim rattle booms down through the concrete above her and echoes (a warm-up shot upstairs, before the first check). At 0.4 Nia stops dead and looks up at the ceiling; the camera settles on her face. A man's voice comes echoing down the elevator shaft, laughing:
 ELI (O.S., echoing from above, 0.6–2.2): "Ain't nobody coming to see you!"
 At 2.5 she walks on, faster, toward the facility's glass elevator lobby glowing at the far end.
@@ -110,7 +110,7 @@ If a recorded line runs long: V.O. 4 can take up to 0.3s more by sliding the cut
 - **Jumpers:** a high arc with visible backspin; about 1 s of flight; a clean swish, the net swells.
 - **Dunk:** the ball goes straight down through the rim; the rim flexes; Dre hangs one beat.
 - **Ending:** the ball rolls (it doesn't bounce away) across the bright floor and away from them.
-- **Nia's ball:** a black basketball under her right arm in every shot; it never bounces or leaves her.
+- **Nia's ball:** a standard brown basketball with black seams under her right arm in every shot; it never bounces or leaves her.
 
 ## QC checklist (generation)
 - [ ] Every gym, hallway, lobby and weight-room shot has every light on, bright, with contrast from the fixtures (hot overhead pools, glass reflections, shallow depth of field, the doorway backlit). No flat, evenly lit look. Only the garage is night, under its fluorescent tubes. No shot shows lights dimming or switching off.
@@ -123,5 +123,5 @@ If a recorded line runs long: V.O. 4 can take up to 0.3s more by sliding the cut
 - [ ] Every jumper is a make: through the net, with the net swelling.
 - [ ] Dre's face is not seen in the doorway jumper (back to camera) until he turns at the stop.
 - [ ] No logos on any shirt, shoe, sock or wall; Eli's shoes are the gradient design with no brand mark. No license plates or car badges in the garage. No wristwatch on anyone.
-- [ ] Nia's ball is black in every shot.
+- [ ] Nia's ball is a standard brown basketball in every shot, matching her Scene 1 generation.
 - [ ] Nia's face at the doorway is restrained (the eyes stay normal size).
