@@ -315,3 +315,7 @@ Live words: **45** (Eli 22, Dre 12, Nia 11).
 - `choreography-library/characters/dre.md`: the swat exception should read "on the block under the rim; he pivots and rises without moving his feet"; add M-0030, M-0031, M-0033 to the move map.
 - Mark `episodes/ep04/camera.md` and the old Ep 4 Sc 2 prompt in `happywan-eps-04-22.md` "superseded by scene2-v2".
 - Continuity's "Who knows what" table: Nia learns Dre is in the building from the jumper and his face, not from "Seven".
+
+
+## Will's rulings, Dec 17
+- Eli's hook line (O.S., 0.6–2.2) changed from "All these lights, nobody's coming!" to "Ain't nobody coming to see you!" (6 words; still no name, still the irony that Nia is coming). Live words now 46 (Eli 23, Dre 12, Nia 11). Updated in `scene2-v2.md`, `scene2-v2-happywan.md` (B1) and the scripts doc.
