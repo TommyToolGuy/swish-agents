@@ -1,5 +1,7 @@
 # Ep 4: Nia's hotel-room outfit (GPT Image, with the @Nia24 sheet attached)
 
+> **Update (Will, Dec 17):** Nia wears the oversized light heather-gray pullover hoodie (hood down, no logo) over black shorts, as in Will's Scene 1 generation, in Scene 1, all of Scene 2 "Under One Light" and Eps 5–6 (same night). The white-tee panel below is superseded; use a still from the Scene 1 generation as her outfit reference, or regenerate this panel with the hoodie.
+
 One outfit for all of Ep 4: an oversized plain white T-shirt, no sweats. In bed (Scene 1, 0–20s), then out the door and into the gym (Scene 1, 20–30s, and all of Scene 2) in the same tee with sneakers.
 
 ```
