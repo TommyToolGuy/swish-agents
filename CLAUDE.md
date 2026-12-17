@@ -39,5 +39,6 @@ Episodes 1–22 are done (see `reference/`). Episodes 23–40 need scripts, prom
 - As-filmed episodes beat the bible; the bible beats the beat sheet. Agents **propose** bible changes; Will approves them.
 - The title is **SWISH**. "Shot Clock" is only Ep 38's title and the graphic motif.
 - No real people, brands, logos or license plates in any prompt.
+- **Regulation hoop height** in every basketball prompt: the rim is 10 feet, clearly above every player's head (line and negative in `bible/seedance-style.md` rule 19).
 - Never write to the Swish docs directly. Will pastes from `PACKAGE.md`.
 - The reference music in `refs/music/` is for taste only, not cleared for use.

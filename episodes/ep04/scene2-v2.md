@@ -125,4 +125,5 @@ If a recorded line runs long: V.O. 4 can take up to 0.3s more by sliding the cut
 - [ ] No logos on any shirt, shoe, sock or wall; Eli's shoes are the gradient design with no brand mark. No license plates or car badges in the garage. No wristwatch on anyone.
 - [ ] Nia's ball is a standard brown basketball in every shot, matching her Scene 1 generation.
 - [ ] Nia's face at the doorway is restrained (the eyes stay normal size).
+- [ ] The rim is regulation height (10 ft) in every shot: well above standing players' heads. Will flagged B1's opening wide shot (net at head height).
 - [ ] Eli's reactions are understated (the swat dolly zoom, the dunk laugh, the freeze): no bulging eyes, no jaw drop.

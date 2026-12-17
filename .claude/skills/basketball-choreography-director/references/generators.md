@@ -21,6 +21,7 @@ Generators change often and differ by host platform, so treat everything here as
 - **Outcomes stated literally:** "the ball drops cleanly through the white net and falls below the rim".
 - **Counts written out:** dribbles, steps, the pivot foot, and which hand.
 - **Camera in plain words**, in the beat where it happens: "low tracking shot at knee height, moving alongside her".
+- **Regulation hoop height, always.** Video models shrink the hoop to fit a vertical frame. Put this line in every prompt that shows a hoop: "HOOP HEIGHT: every basketball hoop is regulation height, the rim exactly 10 feet above the floor, clearly high above every player's head; a standing player's raised hand stays about two feet below the rim, and only a jumping player reaches it. Keep this scale in every shot and camera angle." Negative: "low rim, lowered basket, rim at head height, undersized hoop". If there's no negative field, add "the rim is never at head height".
 - **Constraints as "no …" clauses** if there's no negative field: "no extra people, no logos, the ball never floats".
 - **One hard action per beat.** Split a combo across beats instead of cramming it.
 - **Fit the length.** If the sequence is longer than one clip, split it at a natural cut point (a release, a catch, a whip pan) and say where the FCPX cut goes.

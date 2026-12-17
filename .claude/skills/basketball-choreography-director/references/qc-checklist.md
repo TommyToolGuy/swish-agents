@@ -28,3 +28,5 @@ End with a verdict:
 - **Usable as is.**
 - **Usable with an edit fix** (say which).
 - **Regenerate** (give the revised prompt).
+
+**Hoop height (Will, Dec 17).** The rim reads as 10 feet in every shot: well above standing players' heads, a standing player's raised hand about two feet short of it, and the net bottom (about 8.5 feet) above a 6'5" player's head by a clear margin. A rim at or near head height fails; reshoot with the hoop-height line and a lower camera.
