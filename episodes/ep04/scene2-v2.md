@@ -31,10 +31,10 @@ Eli snakes left and drives the open lane, right past Dre's hip. Dre doesn't slid
 DRE (walking it back to the top, not looking at him, 10.6–11.3): "My building."
 **Dolly zoom** on Eli under the basket: his face holds while the bright, empty gym stretches away behind him. He can't believe it.
 
-**[12.5-20s] THE HANDLE · SPEED RAMP (brief).** Make it, take it: Dre's ball. At the right wing he sits in a wide, low stance and works the ball between his legs and out wide on his right at knee height, eyes up [ADAPTED from M-0030: Dre is 6'5", so his stance is narrower than the source and the ball sits at knee height]. Eli sits down in a stance, reaching, talking.
+**[12.5-20s] THE HANDLE · REAL TIME.** Make it, take it: Dre's ball. At the right wing he sits in a wide, low stance and works the ball between his legs and out wide on his right at knee height, eyes up [ADAPTED from M-0030: Dre is 6'5", so his stance is narrower than the source and the ball sits at knee height]. Eli sits down in a stance, reaching, talking.
 ELI (12.7–14.1): "Come on, Seven. I'm right here."
 DRE (still dribbling, bored, 14.3–15.3): "I know. Stay there."
-On the snap (15.8s) Dre goes left to right in one hard, low crossover. **Speed ramp, brief:** a short slow-motion dip, under half a second, as Eli's plant foot gives way and he catches himself with one hand on the floor [ADAPTED from M-0031: he doesn't fall flat, which keeps it ruthless rather than slapstick]; he stays there. Straight back to real time: Dre rises in his spot, one dribble, gather, set point above the forehead, high release, follow-through held. Swish [M-0003, his signature jumper].
+On the snap (15.8s) Dre goes left to right in one hard, low crossover. All in real time (Will, Dec 17): Eli's plant foot gives way and he catches himself with one hand on the floor [ADAPTED from M-0031: he doesn't fall flat, which keeps it ruthless rather than slapstick]; he stays there. Dre rises in his spot, one dribble, gather, set point above the forehead, high release, follow-through held. Swish [M-0003, his signature jumper].
 ELI (from the floor, checking the hardwood with his palm, 18.1–18.6): "Floor's wet."
 (beat; he looks at his dry palm)
 ELI (19.2–19.8): "Floor's not wet."
@@ -95,7 +95,7 @@ If a recorded line runs long: V.O. 4 can take up to 0.3s more by sliding the cut
 | --- | --- | --- | --- | --- |
 | 0-6.5 | Nia, the garage | 35mm · waist | **Tracking** (backward, ahead of her); settles on her face at the stop | Will's open on her walk; the hook is a rim rattle from above, her stop, and a voice |
 | 6.5-12.5 | From the baseline behind the rim: Dre on the block in the foreground, Eli at the top; the swat; then Eli | 35mm chest, 24mm rim level, then 50mm | Push in, **speed ramp**, then **dolly zoom** on Eli | The one defensive play; Eli's disbelief. The baseline angle keeps Dre within a step of the rim in every frame |
-| 12.5-20 | Dre vs Eli at the wing | 50mm · knee | Locked, then a **brief speed-ramp dip** on the crossover | The handle has to read: ball, hands and both players' feet in frame |
+| 12.5-20 | Dre vs Eli at the wing | 50mm · knee | Locked, **real time** (no slow motion; Will, Dec 17) | The handle has to read: ball, hands and both players' feet in frame |
 | 20-24.3 | Nia, the hallway | 35mm · waist | **Tracking** | She's close; the speech, out loud for the first time |
 | 24.3-29.6 | The drive and dunk | 24mm · knee to rim | **Tracking**, then a **slow-motion orbit** at the peak | The superstar frame of the episode |
 | 29.6-35.6 | Nia at the doorway | 50mm over the shoulder, then 85mm | **Dolly zoom** | Recognition through the jumper; the one figure in the backlit frame |
@@ -106,7 +106,7 @@ If a recorded line runs long: V.O. 4 can take up to 0.3s more by sliding the cut
 - **Possession:** the rim rattle at 0.0 is heard only (a warm-up shot before the first check). Eli has the ball for the first play only (heard O.S. 0.6–2.2, seen 6.5–9.6). Dre has it from the pin at about 9.6s to the end.
 - **Swat:** Dre is on the block within a step of the rim, so he only pivots and jumps straight up. His hand meets the ball on its way up, before it touches the glass, and pins it flat against the backboard above the square; it drops straight down into Dre's hands; no contact with Eli's body or arm. Dre never runs.
 - **Handle:** dribble at knee height, 3–4 bounces per second; the ball visibly passes between his legs, the hand on top of the ball. He keeps dribbling through both lines.
-- **Crossover:** low, under the knee, crossing in front of his shins in about 0.25 s; the slow-motion dip is under half a second.
+- **Crossover:** low, under the knee, crossing in front of his shins in about 0.25 s, at full speed (no slow motion).
 - **Jumpers:** a high arc with visible backspin; about 1 s of flight; a clean swish, the net swells.
 - **Dunk:** the ball goes straight down through the rim; the rim flexes; Dre hangs one beat.
 - **Ending:** the ball rolls (it doesn't bounce away) across the bright floor and away from them.
@@ -118,7 +118,7 @@ If a recorded line runs long: V.O. 4 can take up to 0.3s more by sliding the cut
 - [ ] Nia's mouth is closed in the garage (V.O. only) and at the doorway; in the hallway her lips move with her muttered lines.
 - [ ] Dre never sits in a defensive stance or slides his feet in the swat beat: he stands on the block within a step of the rim, hands down, then rises straight up; he never runs or chases.
 - [ ] The swat meets the ball on its way up, before it touches the glass, pins it with no body contact, and Dre catches it.
-- [ ] The crossover crosses in front of his shins, with no teleport. Eli catches himself with one hand and doesn't fall flat. The slow-motion dip is brief.
+- [ ] The crossover crosses in front of his shins, with no teleport. Eli catches himself with one hand and doesn't fall flat. The crossover plays at full speed, no slow motion.
 - [ ] Dre dunks one-handed with his right hand, through the rim; the ball doesn't pass through the backboard.
 - [ ] Every jumper is a make: through the net, with the net swelling.
 - [ ] Dre's face is not seen in the doorway jumper (back to camera) until he turns at the stop.

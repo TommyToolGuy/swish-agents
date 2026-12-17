@@ -319,3 +319,4 @@ Live words: **45** (Eli 22, Dre 12, Nia 11).
 
 ## Will's rulings, Dec 17
 - Eli's hook line (O.S., 0.6–2.2) changed from "All these lights, nobody's coming!" to "Ain't nobody coming to see you!" (6 words; still no name, still the irony that Nia is coming). Live words now 46 (Eli 23, Dre 12, Nia 11). Updated in `scene2-v2.md`, `scene2-v2-happywan.md` (B1) and the scripts doc.
+- Crossover (12.5–20) plays in real time: the brief slow-motion dip is cut. Slow motion is now only the swat's speed ramp and the dunk orbit, within the one-or-two rule. Updated in `scene2-v2.md`, B2 in `scene2-v2-happywan.md`, and the scripts doc.
