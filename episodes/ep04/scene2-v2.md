@@ -5,7 +5,7 @@ Rewrite: Nia drives over from the players' hotel and walks from her parked car a
 Choreography is built with the basketball-choreography-director skill from the Move Library (`choreography-library/`, Dre's move set in `characters/dre.md`). Every move is tagged [VERIFIED] (from library footage), [INFERRED] or [ADAPTED].
 
 ## Canon notes
-- **Title: "Under One Light" (kept, Will, Dec 15).** The building is blazing; the title lands through a line and an image instead of the lighting. Eli's trash talk is that nobody's coming to watch him; Dre answers, deadpan, to the rafters rather than to Eli, "Grew up under one light." (Rowley Park's one floodlight, Ep 2; in hindsight, Eps 11–12, the lights he has secretly paid for since he left). The image completes it: the one figure in the backlit doorway is the one light Dre turns toward when the game stops.
+- **Title: "Under One Light" (kept, Will, Dec 15).** The building is blazing, so the title lands through the image, not the lighting: Nia, the one figure in the backlit doorway, is the one light Dre turns toward when the game stops. Eli's trash talk is that nobody's coming to see him; Dre answers, deadpan, to the rafters, "Never needed a crowd." (Will, Dec 17). The irony pays off twice: Eli's "Who you dunking for?" and the one person who does come.
 - **Lights on everywhere (Will, Dec 15, non-negotiable).** Every light in the facility is on: every court light, the teal and navy accent lighting, the hallway, glass elevator lobby and weight room. Fully lit is not flat: the light has contrast from its fixtures, with hot overhead pools on the hardwood, reflections in the glass backboards and glass walls, shallow depth of field, and the doorway backlit by the bright hallway. Midnight is carried by emptiness, silence and echo, not darkness. Only the parking garage is night, under its own fluorescent tubes. Eps 5–6 (the same night) are regenerated fully lit; nothing in this scene or its hand-off implies the lights change.
 - **Defense (approved, Will, Dec 15).** Dre "doesn't guard": one charge in 78 games (Ep 26); he learns defense in Ep 30. So there is **no chase-down block and no steal** here. Dre's one defensive play is the approved standstill swat (`dre.md` exception): he stands upright on the block under the rim, hands down, no stance, leaves the lane open on purpose, then pivots on his planted feet and erases the layup with pure length. He never runs. He doesn't guard; he ambushes.
 - **Game rule: make it, take it** (the scorer keeps the ball; a stop gives the ball to the defender). Eli has the ball once, on the first play, and never again. The score is never shown.
@@ -26,7 +26,7 @@ At 2.5 she walks on, faster, toward the facility's glass elevator lobby glowing 
 *(V.O. 2.5–6.5: "It was midnight. I figured I'd have the gym to myself.")*
 
 **[6.5-12.5s] THE SWAT · SPEED RAMP → DOLLY ZOOM.** Upstairs, the bright empty gym, seen from the baseline behind the rim. Eli has the ball at the top of the key, a tight snake dribble going, grinning. In the foreground Dre stands straight up on the left block beside the open lane, under the rim, hands at his sides. No stance. He isn't in Eli's way.
-DRE (deadpan, to the rafters, 6.7–8.0): "Grew up under one light."
+DRE (deadpan, to the rafters, 6.7–7.8): "Never needed a crowd."
 Eli snakes left and drives the open lane, right past Dre's hip. Dre doesn't slide or step. He lets him go. Eli rises for a layup; Dre pivots late on his planted feet and rises straight up from a standstill, all length, and pins the ball flat against the backboard with his right hand on its way up, before it touches the glass, no body contact [INFERRED; the pin itself ADAPTED from M-0007's no-contact mechanics, *not* its chase-down approach, which is reserved for Ep 30 on]. He never runs. **Speed ramp:** real time to the takeoff, slow motion through the pin (about 9.6s), real time as the ball drops straight into Dre's hands. He lands holding it. A stop: Dre's ball now, and it stays his.
 DRE (walking it back to the top, not looking at him, 10.6–11.3): "My building."
 **Dolly zoom** on Eli under the basket: his face holds while the bright, empty gym stretches away behind him. He can't believe it.
@@ -61,13 +61,13 @@ DRE (softly, 39.0–39.4): "Nia?"
 
 Cliffhanger: Nia walks out without a word, the speech we heard her rehearse unsaid. Eli pushes him toward the door. Dre is frozen, the ball rolling away. Is he going after her? (Ep 5 opens: "Nia! You're really gonna walk away?")
 
-Clip moment (3–6s, works alone): "Grew up under one light." → the swat → "My building." (6.5–12.5s), with the dolly zoom on Eli. Runner-up (5.5s): "I know. Stay there." → the crossover → "Floor's wet." / "Floor's not wet." (14.3–19.8s).
+Clip moment (3–6s, works alone): "Never needed a crowd." → the swat → "My building." (6.5–12.5s), with the dolly zoom on Eli. Runner-up (5.5s): "I know. Stay there." → the crossover → "Floor's wet." / "Floor's not wet." (14.3–19.8s).
 
-## Live dialogue (46 words)
+## Live dialogue (45 words)
 | Time | Speaker | Line | Words |
 | --- | --- | --- | --- |
 | 0.6–2.2 | ELI (O.S.) | "Ain't nobody coming to see you!" | 6 |
-| 6.7–8.0 | DRE | "Grew up under one light." | 5 |
+| 6.7–7.8 | DRE | "Never needed a crowd." | 4 |
 | 10.6–11.3 | DRE | "My building." | 2 |
 | 12.7–14.1 | ELI | "Come on, Seven. I'm right here." | 6 |
 | 14.3–15.3 | DRE | "I know. Stay there." | 4 |
@@ -79,16 +79,16 @@ Clip moment (3–6s, works alone): "Grew up under one light." → the swat → "
 | 28.0–29.4 | ELI | "Who you dunking for? It's midnight!" | 6 |
 | 39.0–39.4 | DRE | "Nia?" | 1 |
 
-Live words: **46** (Eli 23, Dre 12, Nia 11), at the floor of Will's ~45–65 target for this scene. Scene 1 (HappyWan version) has no live dialogue, so Ep 4 totals 45 against the 90–120 house rule; the shortfall is the episode's choice (game and silence carry it). Headroom if Will wants it: "I know. That's the problem." for "I know. Stay there." (+1), or "You promised." as a fourth hallway fragment (+2).
+Live words: **45** (Eli 23, Dre 11, Nia 11), at the floor of Will's ~45–65 target for this scene. Scene 1 (HappyWan version) has no live dialogue, so Ep 4 totals 45 against the 90–120 house rule; the shortfall is the episode's choice (game and silence carry it). Headroom if Will wants it: "I know. That's the problem." for "I know. Stay there." (+1), or "You promised." as a fourth hallway fragment (+2).
 
 ## V.O. timing (verbatim, no overlap with live lines)
 | Time | Length | Line | Gap to nearest live line |
 | --- | --- | --- | --- |
-| 2.5–6.5 | 4.0s | "It was midnight. I figured I'd have the gym to myself." | 0.3s after Eli's O.S. (ends 2.2); 0.2s before "Grew up under one light." (6.7) |
+| 2.5–6.5 | 4.0s | "It was midnight. I figured I'd have the gym to myself." | 0.3s after Eli's O.S. (ends 2.2); 0.2s before "Never needed a crowd." (6.7) |
 | 29.7–37.7 | 8.0s | "I knew that jump shot before I saw his face. I watched him build it at Rowley Park, one summer at a time." | 0.3s after Eli's dunk line (ends 29.4); then 1.3s of pure hum before "Nia?" (39.0) |
 | 39.7–45.0 | 5.3s | "Eight years, and I had a whole speech ready. I didn't say one word of it." | 0.3s after "Nia?" (ends 39.4) |
 
-If a recorded line runs long: V.O. 4 can take up to 0.3s more by sliding the cut to the gym from 6.5 to 6.8 (then "Grew up" moves to 7.0). V.O. 5 can start no earlier than 29.6 (the cut to the doorway) and must end by 37.8: the hum before "Nia?" is never shorter than 1.2s. If needed, "Nia?" slides to 39.1 and V.O. 6 to 39.8. Never take time from the final hold, never run past 45s.
+If a recorded line runs long: V.O. 4 can take up to 0.3s more by sliding the cut to the gym from 6.5 to 6.8 (then "Never needed a crowd." moves to 7.0). V.O. 5 can start no earlier than 29.6 (the cut to the doorway) and must end by 37.8: the hum before "Nia?" is never shorter than 1.2s. If needed, "Nia?" slides to 39.1 and V.O. 6 to 39.8. Never take time from the final hold, never run past 45s.
 
 ## Shot list (camera)
 | Time | Shot | Lens · height | Move | Why |
