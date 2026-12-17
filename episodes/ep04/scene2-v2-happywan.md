@@ -23,7 +23,7 @@ Cut order in FCPX:
 
 **Image references:**
 - Nia's Ep 4 outfit panel (`nia-hotel-outfit.md`, with the brown basketball)
-- Dre: his look from Will's B1 generation (Dec 17): navy headband, gray tee, black shorts over white compression tights, navy socks and shoes. Use `ref-frames/B1_dre_fullbody_6.0s.jpg` and `B1_dre_closeup_3.0s.jpg` (blur the chest logo on the tee first), or the @Dre25Practice v2 sheet for face and headband.
+- Dre: his look from Will's B1 generation (Dec 17): navy headband, gray tee, black shorts over white compression tights, navy socks and shoes. Use `ref-frames/B1_dre_fullbody_6.0s.jpg` and `B1_dre_closeup_3.0s.jpg` (blur the chest logo on the tee first), or the @Dre25Practice v3 sheet for face and headband.
 - Eli's v2 sheet (crop it to his face and the late-night gym look)
 - @PracticeFacility
 - @ParkingGarage (generation A only)
