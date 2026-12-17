@@ -14,7 +14,7 @@ Choreography is built with the basketball-choreography-director skill from the M
 - **Nia's V.O.** is the approved Ep 4 Scene 2 narration, verbatim, retimed for this order. No V.O. overlaps live dialogue.
 - **Nia's rehearsed speech** is heard for the first time, in fragments, in the hallway. It's built to hurt in hindsight (Ep 2's eleven calls; Ep 6's "No calls. No distractions." and "My pops owed people"). It reveals nothing about who made the deal: no Victor, no watch.
 - **Getting there:** Nia drives over from the players' hotel and parks in the facility's underground garage (Ep 6 Sc 2 has them walk to her car here).
-- **Wardrobe:** Nia wears the oversized white T-shirt, black shorts and white sneakers, a standard brown basketball with black seams under her arm (`nia-hotel-outfit.md`), matching the HappyWan Scene 1. Dre wears the sweat-soaked heather-gray tee, black shorts and black sneakers (`dre-gym-outfit.md`). Eli wears his late-night gym look: black cut-off tank, black shorts, white crew socks, gradient shoes (`reference/new-assets/Eli.md`, v2). Nobody wears a watch.
+- **Wardrobe:** Nia wears the oversized white T-shirt, black shorts and white sneakers, a standard brown basketball with black seams under her arm (`nia-hotel-outfit.md`), matching the HappyWan Scene 1. Dre wears the look from Will's B1 generation (kept, Dec 17): a navy headband, the sweat-soaked heather-gray tee (no logo), black shorts over white three-quarter compression tights, navy socks and navy-and-silver shoes (reference stills in `ref-frames/`). Eli wears his late-night gym look: black cut-off tank, black shorts, white crew socks, gradient shoes (`reference/new-assets/Eli.md`, v2). Nobody wears a watch.
 
 ## Scene 2 · @ParkingGarage and @PracticeFacility (midnight, every light on) · Nia, Dre, Eli
 Midnight. Nia has driven over from the players' hotel. She walks from her parked car across the underground parking garage (the same garage Ep 5 opens in), up past the bright glass elevator lobby and down the lit hallway to the gym. Upstairs, every light is on and nobody is in the building but two men playing one-on-one, their squeaks echoing off the glass.
@@ -125,3 +125,4 @@ If a recorded line runs long: V.O. 4 can take up to 0.3s more by sliding the cut
 - [ ] No logos on any shirt, shoe, sock or wall; Eli's shoes are the gradient design with no brand mark. No license plates or car badges in the garage. No wristwatch on anyone.
 - [ ] Nia's ball is a standard brown basketball in every shot, matching her Scene 1 generation.
 - [ ] Nia's face at the doorway is restrained (the eyes stay normal size).
+- [ ] Eli's reactions are understated (the swat dolly zoom, the dunk laugh, the freeze): no bulging eyes, no jaw drop.

@@ -1,5 +1,7 @@
 # Ep 4: Dre's midnight-gym outfit (GPT Image, with the @Dre25 sheet attached)
 
+> **Superseded for Ep 4 Sc 2 (Will, Dec 17):** Dre's look is now the one from Will's B1 generation: navy headband, gray tee, black shorts over white compression tights, navy socks and navy-and-silver shoes. Reference stills: `ref-frames/B1_dre_fullbody_6.0s.jpg`, `B1_dre_closeup_3.0s.jpg`. Eps 5–6 (same night) must match.
+
 Scene 2, "Under One Light": Dre has been shooting alone for hours. Plain and worn-in, nothing that reads as his brand or the team.
 
 > **Updated for Scene 2 v2 (Dec 15):** Dre is now playing one-on-one with Eli in the fully lit facility, not shooting alone. HappyWan still generates his voice unless a Dre_voice reference is supplied. See `scene2-v2-happywan.md`.
