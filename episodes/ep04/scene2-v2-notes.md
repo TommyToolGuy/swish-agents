@@ -381,3 +381,8 @@ Corrections to the first-pass notes: the jab is two quick right-foot jabs into t
 3. **One new line, not two.** "I got all night." fits. A second taunt ("You gon' guard me… or what?") costs about 1.0s; the only place to find it is cutting "Come on, Seven. I'm right here." / "I know. Stay there." from the handle (the runner-up clip). Your call.
 4. **Dre's spot moved** from "on the left block" to under the front of the rim, facing Eli. From the block (about 8 ft from the rim) a no-steps pin on the glass isn't physically possible; under the rim it is. `dre.md`'s exception wording is updated. He is upright and hands-down, never in a stance, so canon holds.
 5. **The hum before "Nia?" is now at the 1.2s minimum**, and there's no slack anywhere in the 45s.
+
+## Will's rulings, Dec 17 (jab steps)
+- Eli folds over and never dribbles until the go: a held ball, fake right, then fake left, the left foot as his pivot; the go's push dribble is his first (keeps it legal). The source's live-dribble jabs and between-the-legs straddle dribbles are dropped.
+- "I got all night." becomes "Uh oh… too slow." (slow, mocking). Live words stay 49.
+- Keep the layup (Dre's pin on the glass); no second taunt. Everything else in the choreographer's restage approved.
