@@ -55,9 +55,9 @@ Writer B (swish-writer-closer), Dec 19. `trailer/trailer-v3.md` edited in place 
 | V.O. #3: "Rowley Park was our whole world." (Ep 1 V.O. 2, first sentence only) | "I was seventeen the summer Dre Coleman made me a promise." (Ep 1 V.O. 1, whole) | A's trailer never named Dre until 0:41. This names him, sets her age and plants "promise" right before "Promise?" / "Promise." It's also a whole approved line, so the trailer no longer trims any approved V.O. |
 | V.O. #6: "Eight years later, I was a pro in Seattle." | Cut | It repeated "eight years" four seconds after #5, and the Seattle picture already shows a pro. The run now goes straight from the chain net's snap into the slam, and "I didn't think about Dre Coleman anymore." / "Most days." becomes the first thing she says in Seattle |
 | V.O. #10: "They say Vegas never sleeps. That night, neither did I." and the 12:03 clock shot | Cut | The cold open already established midnight; the clock and the line repeated it. "No." → hoodie → door click → burst is 3.3 s instead of 5.8 s |
-| V.O. #20 NEW: "The game always showed up. We were the hard part." | **NEW:** "For eight years, I showed up. That morning, he did." | It repeats #5 word for word, then flips it: for eight years she showed up and he didn't, and the one morning he did, she was on the other side of the glass. The line argues with the picture (he's driving away), so the trailer ends on a question rather than a thesis. It's concrete where A's line was abstract, and it pays off the "show up" thread the trailer runs on (Ray, #5, #14). Past tense, no blame, no outcome, nothing about time |
+| V.O. #20 NEW: "The game always showed up. We were the hard part." | **NEW:** "For eight years, I showed up. That morning, he did." **(Cut in the Writer A reconcile: continuity block, Nia doesn't know Dre was at the airport; the button now has no V.O.)** | It repeats #5 word for word, then flips it: for eight years she showed up and he didn't, and the one morning he did, she was on the other side of the glass. The line argues with the picture (he's driving away), so the trailer ends on a question rather than a thesis. It's concrete where A's line was abstract, and it pays off the "show up" thread the trailer runs on (Ray, #5, #14). Past tense, no blame, no outcome, nothing about time |
 | Hook: rattle, Eli O.S., V.O., stare-down, black (0.5 s of silence) | The same, with three sharpenings: the rattle on frame 1 with the picture already moving; Eli's caption as the first text on screen (for muted autoplay); and **one echoing dribble on the black**, Eli's push dribble pre-lapped from B1b, which plays again in sync when Movement 3 re-enters | The black now asks "what happened?" with sound, and the re-entry answers it with the same sound |
-| The hallway walk (gen A, scene 23.8–25.6) between the swat and the dunk | Cut | Swat → dunk → "Who you dunking for? It's midnight!" → hard cut to Nia in the doorway. Her first sight inside the building is now the answer to Eli's question, which also pays off his "Ain't nobody coming to see you!" from 0:00.6 |
+| The hallway walk (gen A, scene 22.7–25.6) between the swat and the dunk | Cut | Swat → dunk → "Who you dunking for? It's midnight!" → hard cut to Nia in the doorway. Her first sight inside the building is now the answer to Eli's question, which also pays off his "Ain't nobody coming to see you!" from 0:00.6 |
 | Drop supers: SHE WAS 10 (K4), THE #2 PICK (P1, 0.5 s after the drop) | **NIA BROOKS** on the drop's downbeat, with THE #2 PICK under it; nothing on K4 | She says "I'm gonna make him learn my name." and the drop's first frame says it in type. The chant two cuts later and "Sorry. I don't know you." make three payoffs on one line |
 | Scoreboard with Tasha's "That's my point guard!" | Scoreboard with the arena chanting "NI-A! NI-A!" (built walla, no line) | The chant pays off "learn my name"; Tasha keeps her best beat ("Oh, absolutely not.") |
 | Ep 12 condo: "I couldn't come back. So I kept it open for you." (3.4 s) | Cut | "Best shot I made all night." → hard cut to the roof kiss reads faster and plays as a joke. It also removes the only hint at who pays for Rowley, which lowers the spoiler line |
@@ -72,9 +72,9 @@ Writer A's V.O. lines #1, #4, #5, #7–#9 and #11–#19 are unchanged and verbat
 
 ### Alternatives (for Will)
 - **Hook:** (a) as built: the rim rattle, then Eli's taunt down the shaft over Nia stopping dead. (b) Reverse it: open in the gym on B1a's first frame, with Eli's "Ain't nobody coming to see you!" live, then smash-cut to Nia stopping dead in the garage on the rattle. That puts more basketball in frame 1 but loses the mystery of the voice. (c) v1/v2's "Dre! DRE!" SUV chase.
-- **NEW #2:** (a) as built. (b) "The boys at Rowley never gave the ball back. So I learned to pass." (c) Writer A's: "Nobody at Rowley would give me the ball back. So I learned to pass."
-- **Button (NEW #18):** (a) as built. (b) "He finally showed up. Fifty yards short." (sharper, but closer to blaming him). (c) Writer A's: "The game always showed up. We were the hard part." (d) No V.O.: end on "Just come in. Just once." and the engine.
-- **Tagline:** (a) SOME PROMISES CATCH UP WITH YOU. (b) NOBODY FORGETS THEIR FIRST COURT. (c) v1's SOME PROMISES TAKE EIGHT YEARS TO KEEP.
+- **NEW #2:** *(Reconcile: (c) is now the cut.)* (a) as built. (b) "The boys at Rowley never gave the ball back. So I learned to pass." (c) Writer A's: "Nobody at Rowley would give me the ball back. So I learned to pass."
+- **Button (NEW #18):** *(Reconcile: (d) is now the cut; (a) and (b) are ruled out by continuity; (c) is offered to Will as the only optional line.)* (a) as built. (b) "He finally showed up. Fifty yards short." (sharper, but closer to blaming him). (c) Writer A's: "The game always showed up. We were the hard part." (d) No V.O.: end on "Just come in. Just once." and the engine.
+- **Tagline:** *(Reconcile: replaced by SOME PROMISES DON'T EXPIRE.; (b) stays the listed alternative.)* (a) SOME PROMISES CATCH UP WITH YOU. (b) NOBODY FORGETS THEIR FIRST COURT. (c) v1's SOME PROMISES TAKE EIGHT YEARS TO KEEP.
 - **The chant beat:** if Will wants Nia's voice there instead of walla, Ep 10 V.O. 2 ("By the fourth quarter, they were chanting a name he said he didn't know.") is the approved line built for it. It would need about 3 s more picture, or #14 would have to go.
 
 ### Clip moments
@@ -95,3 +95,52 @@ Writer A's V.O. lines #1, #4, #5, #7–#9 and #11–#19 are unchanged and verbat
 - **Narration:** record NEW #2 and NEW #18. #18's first sentence should match the recorded #5's read, so the echo is audible. The approved Ep 1 V.O. 1 file is used whole.
 - **Editor/graphics:** the supers are now SUMMER 2011 · ROWLEY PARK · GARDENA, CA; SUMMER 2018; NIA BROOKS / THE #2 PICK; and the new tagline. Ep 4 Sc 1's clock shot, gen A's hallway, and Eps 12 and 17 aren't used.
 - **Marketing:** the 60 s and 30 s cutdowns in §9 are retimed to exactly 60.0 s and 30.0 s and use the name super.
+
+## Writer A reconcile
+
+Writer A (swish-writer-lead), Dec 19. I read Writer B's pass, `trailer-v3-analyst.md` (REVISE, 7.9) and `trailer-v3-continuity.md` (FAIL: 1 blocker, 11 notes), and applied the showrunner's assistant's rulings on the conflicts. `trailer/trailer-v3.md` is rewritten and retimed throughout: **2:29.9 → 2:32.2** (2:26.4 without the stinger), recomputed from the shot lengths (9.5 + 27.8 + 16.3 + 35.3 + 45.2 + 7.7 + 0.6 + 2.0 + 5.8 + 2.0 = 152.2 s).
+
+### Decisions (accept or reject, one line each)
+| Item | Decision | Reason |
+| --- | --- | --- |
+| **Continuity 1 (BLOCKING): NEW #18 "For eight years, I showed up. That morning, he did."** | **Cut.** The button is now "Just come in. Just once." → Dre lets go of the handle → the ignition → the empty curb, with no V.O. → black → title | Nia doesn't know Dre was at the airport (bible knowledge state, Ep 23; season tracker: the narration must not state the Ep 30 inversion), and the line spends the Ep 25 / Ep 30 payoff. It also borrowed "that morning" from Ray's collapse. Updated everywhere it was described: What's new 1, §1 button row, §2 button rows, §3 table, the arc paragraph, the "Why the NEW lines" paragraph, §6 rows, §10 audio checklist, §11 item 2/3, and Writer B's change log above |
+| Writer A's "The game always showed up. We were the hard part." | **Offered to Will only** (§11 item 3), not in the cut | Canon-safe (credits nobody's presence, no outcome), but NEW and unapproved |
+| **Tagline** "SOME PROMISES CATCH UP WITH YOU" | **Replaced: SOME PROMISES DON'T EXPIRE.** Alternative: NOBODY FORGETS THEIR FIRST COURT. | Analyst: "catch up with you" is thriller language and aims at the buried 2018 deal; the new line says the promise is alive, not whether it's kept |
+| **NEW #2** (Writer B's "None of the boys at Rowley would pass to me…") | **Reverted to "Nobody at Rowley would give me the ball back. So I learned to pass."** (13 words), window 0:09.6–0:14.4 (4.8 s) | Canon's cause; doesn't argue with K1's picture. K1 now runs 5.0 s (gen 3.0–8.0) so "So I learned to pass" lands on the pass; K2's tap is 0.9 s; #3 moves to 0:15.6 (1.2 s of breath between) |
+| Analyst 3: a rim on frame 1 | **Applied.** 0:00.0–0:00.6 is the empty lit gym's rim and net still shaking, synced to the rattle; hard cut to Nia stopped in the garage (gen A from scene 0.6) | Source B3's flex if a take is clean (unlikely: Dre hangs on the rim), otherwise the new 3 s plate **R0**, spec in §8 |
+| Analyst 4 / continuity 4: B1b | **Applied.** Trailer reads "output 2.85–4.2"; `episodes/ep04/scene2-v2.md` (B1b and "No slack left") and `scene2-v2-notes.md` (a superseded note under the reference trim) now say the upload is `eli_move_ref_4p2s_hold_then_burst_9x16.mp4` (4.20 s: held crouch 0–2.85, move 2.85–4.2), only 2.85–4.2 used, matching `scene2-v2-happywan.md` | Genjutsu needs 4–30 s |
+| Analyst 5: generation order and a drop backup | **Applied** (§10). One correction: the order is P1 → **Plate A → K4**, not P1 → K4 → Plate A, because K4 takes Plate A as its end frame. Drop fallback: the Ep 10 and-one held whole with the name super, Pair A dropped, TR-2 still 10 bars | — |
+| Analyst 6: the fall | **Applied:** kiss → T2 → P3 (the high) → Tasha's "Oh, absolutely not." (the turn) → mic drop → "Five letters." TR-2 re-spotted: crashes back on T2, thins on Tasha, peaks on the mic | — |
+| Analyst 7: the Ep 10 debut | **Applied:** two whole moves of 1.9 s (the crossover into the step-back three; the and-one through contact, "showed out" on the finish) | — |
+| Analyst 8: slow motion | **Applied:** K2 and P3 play in real time (generated slow sections ramped to speed, or dropped from the prompts before generation). Ledger: 3 featured, 4 inherited, 1 secondary (K3) | — |
+| Analyst 9: air at the 0.1 s joins | **Applied.** "Five letters." 2:08.0–2:08.9 with 0.6 s after it; #17 2:09.7–2:14.1, ending on the music cut. #7 → the trade call, #10 → "Nia! You're really…", #12 → "Fix it. Today." are all 0.4 s now. No V.O./live join is under 0.2 s | P3's real time freed 0.5 s for the Ep 21 shot, so the post-drop stays exactly 10 bars |
+| Analyst 10 | **Applied:** §3 lists the densest windows and where each one's overflow comes from; §2 edit notes and §10 make the timing check a lock gate | — |
+| Analyst 11: text fixes | **Applied:** #2's word count (13), "the Ep 4 night gets about 38 s" (9.5 + 23.0 + 5.8) | — |
+| Continuity 2: K2 time base | **Applied:** K2 is given in raw generation time everywhere (tap raw 0:03.4–0:04.3; Pair B raw ≈0:07.5–0:10.0), with a note in "How to read it" | — |
+| Continuity 3: T1's net | **Applied:** T1 runs gen 4.5–8.6, out on the net (≈0:19.2) | Picture and foley agree; paid for by the Movement 1 retime, not K1 |
+| Continuity 5: Ep 5 Sc 1 | **Applied:** relabelled "HappyWan regeneration, the garage, Ep 4 night wardrobe; night under fluorescent tubes"; first piece src 0:00.2–0:02.2 so the line ends inside it, with 0.4 s of air after #10 | — |
+| Continuity 6: the Ep 3 Sc 1 three | **Applied:** stated as the as-filmed take; on the §7 frame-check list with the fallbacks (the Wan 2.5 regeneration, or end on the release with the net heard) | — |
+| Continuity 7 | **Applied:** Ep 3 Sc 2 src 0:26.0–0:27.8 | — |
+| Continuity 8: "no trims" | **Applied:** "used whole and verbatim, from the episode edits' split files (#5: Ep 2 V.O. 5; #6–#7: Ep 3 V.O. 2 and 3)" | — |
+| Continuity 9 | Covered by the #2 revert and retime | — |
+| Continuity 10: stale hallway time | **Applied** in Writer B's change log above (22.7–25.6) | — |
+| Continuity 11: @PlateB_Dre10 | **Listed as a proposal only** (§8, §11 item 7); `bible/tags.md` not edited | Registry changes need Will |
+| Continuity 12: stinger in-point | **Applied:** the in-point is on the stem's gap before "I'm right here."; keeping "Come on, Seven." is offered (+≈0.6 s) | — |
+
+### Kept from Writer B (no change)
+The architecture, the cold open on Eli's go with the dribble on the black, the name super on the drop, the chant, the hard-cut grammar, Victor as one phone line, the Writer B cuts, and the 10-bar TR-2.
+
+### Flags for other agents
+- **Narration:** record **NEW #2 only** ("Nobody at Rowley would give me the ball back. So I learned to pass."). #18 is no longer needed. Time every window against the files before lock (§3).
+- **Seedance builder:** R0 (if B3 has no clean rim frame), M1 at real speed, and the option to drop the slow motion from K2 and P3 before they're generated (K2 must still end on the Plate B release frame). Update K2's "Generate P2 first" to M1 if Will approves M1.
+- **Music supervisor:** the composer brief in §5 is retimed for 2:32; TR-2 still exactly 10 bars (1:42.5 → 2:14.1), now crashing back on T2 rather than Tasha.
+- **Editor:** Ep 4 picture is scene 0.6–9.2, 9.2–14.2, ≈16.9–22.7, 26.0–31.5, 32.5–45.0; the doorway after Pair B now runs contiguously from scene 32.5.
+
+### Remaining decisions for Will
+1. **The bible proposal "Nia drives over from the players' hotel and parks in the facility garage."** The cold open plays that walk; sign off before lock.
+2. **NEW #2:** approve and record Writer A's line, or use Ep 18 V.O. 1's wording.
+3. **The button:** no V.O. (as cut), or Writer A's optional "The game always showed up. We were the hard part." (NEW, needs approval and a recording).
+4. **The tagline:** SOME PROMISES DON'T EXPIRE. (recommended) or NOBODY FORGETS THEIR FIRST COURT.
+5. **M1** (and R0), plus the @PlateB_Dre10 registry proposal.
+6. **The stinger:** keep it (and whether "Come on, Seven." stays), or end on the title (2:26.4).
+7. Still open from before: the cold open versus the SUV chase, the name super, Victor off screen, the Writer B cuts, further slow-motion cuts, and the 2:32.2 runtime.
