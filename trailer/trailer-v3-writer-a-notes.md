@@ -43,3 +43,55 @@ File: `trailer/trailer-v3.md` (2:44.9). v2 (`trailer/trailer-v2.md`) and v1 (`re
 
 ## Open items for Will
 Listed at the end of `trailer-v3.md` (§11): the cold open, the two NEW lines, the stinger, M1, Victor off screen and no Reverse, the 2:45 runtime.
+
+## Writer B pass
+
+Writer B (swish-writer-closer), Dec 19. `trailer/trailer-v3.md` edited in place and retimed throughout: **2:44.9 → 2:29.9** (2:24.1 without the stinger). The architecture stays Writer A's: the Ep 4 cold open, the five movements, the four match-cut pairs, the swat, the dunk and the step-back as whole possessions, Victor off screen, and the airport button. This pass makes it faster, makes Nia's eighteen lines read as one arc, and sharpens the hook, the drop, the button, the tagline and the stinger.
+
+### Change log
+| Before (Writer A) | After (Writer B) | Why |
+| --- | --- | --- |
+| V.O. #2 NEW: "Nobody at Rowley would give me the ball back. So I learned to pass." | **NEW:** "None of the boys at Rowley would pass to me. So I learned to pass." | The line now turns on one word: they wouldn't *pass*, so she learned to *pass*. "The boys" matches K1's picture (the only girl on the court) without stating it. The first sentence plays over her stare at the clapping boy, and the second over the pass itself |
+| V.O. #3: "Rowley Park was our whole world." (Ep 1 V.O. 2, first sentence only) | "I was seventeen the summer Dre Coleman made me a promise." (Ep 1 V.O. 1, whole) | A's trailer never named Dre until 0:41. This names him, sets her age and plants "promise" right before "Promise?" / "Promise." It's also a whole approved line, so the trailer no longer trims any approved V.O. |
+| V.O. #6: "Eight years later, I was a pro in Seattle." | Cut | It repeated "eight years" four seconds after #5, and the Seattle picture already shows a pro. The run now goes straight from the chain net's snap into the slam, and "I didn't think about Dre Coleman anymore." / "Most days." becomes the first thing she says in Seattle |
+| V.O. #10: "They say Vegas never sleeps. That night, neither did I." and the 12:03 clock shot | Cut | The cold open already established midnight; the clock and the line repeated it. "No." → hoodie → door click → burst is 3.3 s instead of 5.8 s |
+| V.O. #20 NEW: "The game always showed up. We were the hard part." | **NEW:** "For eight years, I showed up. That morning, he did." | It repeats #5 word for word, then flips it: for eight years she showed up and he didn't, and the one morning he did, she was on the other side of the glass. The line argues with the picture (he's driving away), so the trailer ends on a question rather than a thesis. It's concrete where A's line was abstract, and it pays off the "show up" thread the trailer runs on (Ray, #5, #14). Past tense, no blame, no outcome, nothing about time |
+| Hook: rattle, Eli O.S., V.O., stare-down, black (0.5 s of silence) | The same, with three sharpenings: the rattle on frame 1 with the picture already moving; Eli's caption as the first text on screen (for muted autoplay); and **one echoing dribble on the black**, Eli's push dribble pre-lapped from B1b, which plays again in sync when Movement 3 re-enters | The black now asks "what happened?" with sound, and the re-entry answers it with the same sound |
+| The hallway walk (gen A, scene 23.8–25.6) between the swat and the dunk | Cut | Swat → dunk → "Who you dunking for? It's midnight!" → hard cut to Nia in the doorway. Her first sight inside the building is now the answer to Eli's question, which also pays off his "Ain't nobody coming to see you!" from 0:00.6 |
+| Drop supers: SHE WAS 10 (K4), THE #2 PICK (P1, 0.5 s after the drop) | **NIA BROOKS** on the drop's downbeat, with THE #2 PICK under it; nothing on K4 | She says "I'm gonna make him learn my name." and the drop's first frame says it in type. The chant two cuts later and "Sorry. I don't know you." make three payoffs on one line |
+| Scoreboard with Tasha's "That's my point guard!" | Scoreboard with the arena chanting "NI-A! NI-A!" (built walla, no line) | The chant pays off "learn my name"; Tasha keeps her best beat ("Oh, absolutely not.") |
+| Ep 12 condo: "I couldn't come back. So I kept it open for you." (3.4 s) | Cut | "Best shot I made all night." → hard cut to the roof kiss reads faster and plays as a joke. It also removes the only hint at who pays for Rowley, which lowers the spoiler line |
+| Ep 17: "Help me? I'm not a charity case." (1.7 s) | Cut | The fall keeps one break-up beat, the mic drop, which is the more clip-able of the two |
+| Dip to black between Movements 1 and 2 | Hard cut from the chain net's snap into the Seattle slam | It's punchier: silence, then the slam. The cut now has no dissolves or dips at all |
+| "Talk." | Kept (Writer A's) | Kept on purpose: it holds Eli's last shot 10.1 s from the flash, inside Writer A's 10 s rule |
+| Tagline: SOME PROMISES TAKE EIGHT YEARS TO KEEP | **SOME PROMISES CATCH UP WITH YOU** | v1's line tells the audience the promise gets kept, which spoils Ep 40's direction, and "eight years" is already said three times in V.O. The new line points at the promise, the city that traded her to his and the airport, without saying how it ends |
+| Stinger and end card | Same possession, cut straight off the title's net with no gap; the end card hard-cuts on the first downbeat after "Floor's not wet." with no hold on Eli | The joke is "Stay there." → he stays on the floor. It lands on his last word, so the picture shouldn't linger after it |
+| Micro-trims | K1 −0.8, Ray −0.1, the Ep 2 jumper −0.3, the crash zoom −0.2, the FPV −1.1, the lean-in −0.2, the tunnel run −0.4, Sorry −0.2, the walk-past −0.1, the Ep 14 roof −0.3, the mic −0.3, the five letters −0.2, the black before the title −0.4, the title −0.2, the end card −0.2 | TR-2 now runs exactly 10 bars at 76 BPM (1:40.2 → 2:11.8, 31.6 s), so the music cut lands on a downbeat |
+
+Writer A's V.O. lines #1, #4, #5, #7–#9 and #11–#19 are unchanged and verbatim, renumbered #1, #4–#17. There are now 18 lines: 16 approved and used whole, and 2 NEW.
+
+### Alternatives (for Will)
+- **Hook:** (a) as built: the rim rattle, then Eli's taunt down the shaft over Nia stopping dead. (b) Reverse it: open in the gym on B1a's first frame, with Eli's "Ain't nobody coming to see you!" live, then smash-cut to Nia stopping dead in the garage on the rattle. That puts more basketball in frame 1 but loses the mystery of the voice. (c) v1/v2's "Dre! DRE!" SUV chase.
+- **NEW #2:** (a) as built. (b) "The boys at Rowley never gave the ball back. So I learned to pass." (c) Writer A's: "Nobody at Rowley would give me the ball back. So I learned to pass."
+- **Button (NEW #18):** (a) as built. (b) "He finally showed up. Fifty yards short." (sharper, but closer to blaming him). (c) Writer A's: "The game always showed up. We were the hard part." (d) No V.O.: end on "Just come in. Just once." and the engine.
+- **Tagline:** (a) SOME PROMISES CATCH UP WITH YOU. (b) NOBODY FORGETS THEIR FIRST COURT. (c) v1's SOME PROMISES TAKE EIGHT YEARS TO KEEP.
+- **The chant beat:** if Will wants Nia's voice there instead of walla, Ep 10 V.O. 2 ("By the fourth quarter, they were chanting a name he said he didn't know.") is the approved line built for it. It would need about 3 s more picture, or #14 would have to go.
+
+### Clip moments
+- **The swat:** the cold open's stare-down plus Movement 3's burst, pin and "My building." (scene 4.5–14.2, about 10 s). This is the paid-social lead.
+- **Runner-up:** the stinger, "I know. Stay there." → the crossover → "Floor's wet." / "Floor's not wet." (5.8 s).
+- **New loop:** K4 → P1 with the NIA BROOKS super on the drop (7 s).
+
+### What Writer A got right (don't change)
+- Opening cold on Ep 4 and cutting to black on Eli's go; the whole trailer is built on that question.
+- Victor as one phone line with no face, hand or watch; no Ep 2 back seat.
+- Pair B run backward inside the Ep 4 doorway under "I knew that jump shot…", and the M1 insert that turns it into a true frame match.
+- The 1.4 s of real quiet before "Nia?", and Nia silent all night until "You taught me how."
+- The music cut on the gate, and the dead-air airport.
+
+### Flags for other agents
+- **Music supervisor:** the drop is now **10 bars** (1:40.2 → 2:11.8), not 12. Every hit point moved; the composer brief in §5 is retimed for a 2:30 score.
+- **Sound designer:** the dribble pre-lap over the cold open's black (0:09.3), and the built "NI-A!" chant walla (1:49.5).
+- **Narration:** record NEW #2 and NEW #18. #18's first sentence should match the recorded #5's read, so the echo is audible. The approved Ep 1 V.O. 1 file is used whole.
+- **Editor/graphics:** the supers are now SUMMER 2011 · ROWLEY PARK · GARDENA, CA; SUMMER 2018; NIA BROOKS / THE #2 PICK; and the new tagline. Ep 4 Sc 1's clock shot, gen A's hallway, and Eps 12 and 17 aren't used.
+- **Marketing:** the 60 s and 30 s cutdowns in §9 are retimed to exactly 60.0 s and 30.0 s and use the name super.
