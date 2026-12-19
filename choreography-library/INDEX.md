@@ -49,6 +49,7 @@ Built with the basketball-choreography-director skill (Workflow 1) from two user
 | M-0036 | Transition push, very low crossover, lane drive | ball-handling / drive | needs-inspection | kyrie.mov clip 6 | 0:39.4–0:45.57 |
 | M-0037 | Top-of-key hesitation, change of direction, layup attempt | ball-handling / drive | needs-inspection | kyrie.mov clip 7 | 0:45.9–0:51.57 |
 | M-0038 | Folded hesitation, right-foot jab steps into a wide straddle, lunge-and-go right | ball-handling / jab / change of pace | observed | 2f549436-Kyrie_and_Hesi.mov | 0:02.2–0:05.45 (60 fps feet crop 0:04.75–0:05.55) |
+| M-0039 | Hip-hold hesitation, rocker step, push-dribble burst | ball-handling / change of pace / first step | observed | e704854e-Austin_Rivers.mov | 0:02.8–0:04.17 (30 fps feet crop 0:03.1–0:03.85); clip ends before any shot |
 
 ## Plays
 

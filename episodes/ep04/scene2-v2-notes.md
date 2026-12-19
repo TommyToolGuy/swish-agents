@@ -386,3 +386,55 @@ Corrections to the first-pass notes: the jab is two quick right-foot jabs into t
 - Eli folds over and never dribbles until the go: a held ball, fake right, then fake left, the left foot as his pivot; the go's push dribble is his first (keeps it legal). The source's live-dribble jabs and between-the-legs straddle dribbles are dropped.
 - "I got all night." becomes "Uh oh… too slow." (slow, mocking). Live words stay 49.
 - Keep the layup (Dre's pin on the glass); no second taunt. Everything else in the choreographer's restage approved.
+
+## Choreographer: motion-control split (Dec 19)
+Will's notes: he's now capturing Eli's move to the basket with motion control in Genjutsu from a new reference clip (`e704854e-Austin_Rivers.mov`), instead of the held-ball fakes. Keep Dre letting Eli by for a right-handed layup, Dre's standstill swat and every line. Mid-pass, Will's notes on his render of generation A: no Nia lines (she walks quietly the whole way), no light burst at the gym doors, use the freed time for the motion-control move, and keep C's backlit doorway from blooming. New library record: **M-0039** (hip-hold hesitation, rocker step, push-dribble burst; observed). INDEX updated. `dre.md`'s swat exception now cites M-0039.
+
+**What the clip shows (source time; [FLAG] = can't confirm):** 1280x716, 60 fps, 4.17s, handheld side-on, a scoreboard overlay (bottom left) and a reaction-cam inset (bottom right) burned in. No hard cut; the camera pans continuously.
+| Time | Action |
+| --- | --- |
+| 0.0–0.7 | Attacker (black tee, black shorts) faces the defender (black tee, gray shorts, crouched) at about arm's length |
+| 0.75–1.4 | Ball held high at his head and right shoulder (a check or a catch) |
+| 1.47–1.97 | Brings it down to his right hip; the defender hand-checks at it |
+| 2.0–2.6 | Folds over at the waist and dribbles low at the ankles with his right hand; the defender backs off a step (to about 5–6 ft). Dribble count [FLAG, 2–3] |
+| 2.73–3.43 | Rises into a crouch, ball held at his right hip in both hands, eyes on the defender: the hesitation. No bounce in about 0.9s at 30 fps, so after a live dribble this is likely a double dribble in the source [FLAG: a very high palmed dribble can't be ruled out]. Front foot rocks once 3.13–3.23 |
+| 3.43–3.53 | Long first step |
+| 3.67–3.73 | Push dribble released with the right hand about 3.70; the rear foot's heel lifts about 3.67 and the foot leaves the floor about 3.73 [FLAG: borderline travel, within a frame or two] |
+| 3.80–4.03 | One bounce out in front, back up into his right hand at the knee |
+| 4.03–4.17 | Ball at his waist as he arrives at arm's length; the defender steps in and reaches across with his right arm [FLAG: live dribble or pickup]. **The clip ends here, at the start of the drive: no shot, no basket, no finish** |
+
+**Reference trim (the 45.0s has no slack).** The full prepared clip (2.8s) costs about 2.3s more than the old go, and its first half (ball overhead, hand-check, low dribbles, pickup) contradicts Eli's held ball and would make him double dribble. Use only the hesitation and burst: source 2.80–4.17 (1.37s). The prepared clip's own crop loses the attacker half out of frame around 0.6–0.8s of that window, so I re-cropped it from the original, tracking him and keeping both overlays out; the reference defender appears only as a reaching arm in the last frames. **Upload:** `/tmp/claude-0/s/631077522165/scratchpad/rivers/eli_move_ref_hesi_burst_1p4s_recrop_9x16.mp4` (720x1280, 30 fps, 1.37s, no audio). Also made: `eli_move_ref_hesi_burst_1p4s_9x16.mp4` (the same window from the prepared clip, for comparison only). Fallback if Genjutsu needs a longer reference: `eli_move_ref_9x16.mp4`, using only its last 1.4s. The scratchpad can be cleared; copy the upload file somewhere durable.
+
+**Why the trim makes Eli legal.** Eli never dribbles in B1a (held ball, no fakes), so the reference's push dribble is his first dribble, released before his back (left, pivot) foot lifts. He gathers as the ball comes back up (start of B1c), takes a gather step past Dre's left hip and takes off from his left foot. One dribble, gather, gather step, takeoff.
+
+**The three generations.**
+- **B1a (HappyWan, behind Eli's left shoulder, hip height, Will's angle).** Eli walks the ball down at his chest (hook line at 0.2, lifted under the garage at scene 0.6), stops about 5 ft from Dre, a silent stare-down under V.O. 4, "Never needed a crowd.", then sinks into a crouch with the ball at his right hip and says "Uh oh… too slow." as a promise; a held beat; cut on the go. **Changed from the brief:** it ends crouched with the ball at his right hip, not at his chest, because that's the trimmed reference's first frame. The chest hold is still there through the stare-down.
+- **B1b (Genjutsu motion control).** Prompt and usage notes in `scene2-v2-happywan.md`: motion applies to Eli only; Dre is described as completely still and kept out of the motion mapping if the tool allows; appearance from Eli's practice sheet, never from the reference; the output follows the reference's side-on handheld camera; the hoop is written in, because the reference has none.
+- **B1c (HappyWan from B1b's last frame).** Gather, gather step past Dre's left hip, takeoff off the left, right-handed layup; the speed ramp only through Dre's pivot-and-rise pin; ball into Dre's hands; both land; held beat; "My building."; held beat; Dre walks off. Then B1-fix as is (14.2–16.2).
+
+**Will's notes on A (Dec 19), applied.** Nia's three hallway lines are cut ("Hey. Long time." / "No. Too nice." / "Eleven calls. Not one back."). She is silent in every shot, mouth closed. Live words drop from 49 to **38** (Eli 27, Dre 11, Nia 0), below the ~45–65 target; that's Will's choice, and no lines are added. The canon note on her rehearsed speech, the cliffhanger's "the speech we heard her rehearse", and the QC line about her lips moving in the hallway are gone. V.O. 6 still works, better: the speech exists only in "I had a whole speech ready. I didn't say one word of it." A's hallway is rewritten: an evenly lit hallway and open doors onto an evenly lit gym at the same steady exposure, no glare or glow; "glowing" is gone from the lobby too. A's negative adds glare, bloom, lens flare, light burst, blown-out highlights, overexposure, glowing doorway, Nia talking, Nia's lips moving. The hallway rattle is kept because it still motivates something: she slows almost to a stop and listens, which gives the cut a held beat. C adds "a soft, even backlight, no flare, no bloom, steady exposure" to the doorway, with the same terms in its negative; its staging is unchanged.
+
+**Retime (45.0s).**
+| Scene time | Beat | Was |
+| --- | --- | --- |
+| 0–4.5 | Garage (silent Nia), Eli O.S. 0.6–2.2, V.O. 4 2.5–6.5 | same |
+| 4.5–9.2 | B1a: stare-down (4.5–6.5), DRE 6.7–7.8, set 7.8–8.0, ELI 8.0–9.0, held 9.0–9.2 | fold, fakes and reads 4.5–9.4 (same line times) |
+| 9.2–10.6 | B1b: hesitation (rocker 9.53), first step 9.83, push released 10.1, bounce 10.2, ball back in hand 10.33–10.57 | the go 9.4–9.9 |
+| 10.6–11.2 | B1c: gather, gather step past Dre's left hip, takeoff, layup | 9.9–10.2 |
+| 11.2–12.1 | Speed ramp: the pin (about 11.6) | 10.2–11.1 |
+| 12.1–12.5 / 12.5–13.0 | Drop and land / held beat | 11.1–11.5 / 11.5–12.0 |
+| 13.0–13.7 / 13.7–14.2 | DRE "My building." / held beat | 12.0–12.7 / 12.7–13.2 |
+| 14.2–16.2 | B1-fix | 13.2–15.2 |
+| 16.2–22.7 | Handle (6.5s, internal gaps unchanged): ELI 16.3–17.7, DRE 17.8–18.8, cross 19.0, swish 20.8, ELI 21.0–21.5, 22.0–22.6 | 15.2–21.7 |
+| 22.7–25.6 | Hallway, silent (2.9s): rattle 24.9, she slows, held 24.9–25.6 | 21.7–25.6 (3.9s, three lines) |
+| 25.6–45 | Dunk, doorway, stop, walk-out | same |
+What moved: the swat grew by 1.0s (reference 1.4s for the old 0.5s go; gather-to-release 0.3s → 0.6s; the held beat after "Uh oh… too slow." 0.4s → 0.2s, because the reference's own 0.6s hesitation follows it), so B1-fix and the handle slide +1.0s. The 1.0s is taken entirely from the hallway, freed by Will's cut of Nia's lines. Nothing was taken from held beats, the hum (1.2s), the ramp or the final hold. Every V.O. is verbatim and clear of live lines (V.O. 4 2.5–6.5, V.O. 5 29.8–37.8, V.O. 6 39.7–45.0). No slack: if a V.O. runs long, the hallway's held slow, the dunk orbit or the "Floor's wet." beat can each give 0.2s.
+
+**Decisions for Will**
+1. **B1a's last frame:** crouched with the ball at the right hip (the trimmed reference's first frame) rather than at the chest. If you'd rather keep the chest, use the full 2.8s reference; it doesn't fit the 45s, and it puts a dribble, a pickup and a second dribble on Eli.
+2. **The angle change on the go:** B1a is behind Eli's left shoulder; B1b follows the reference camera from his right side, ending behind his right shoulder. Because Eli moves into the depth in B1a, it plays as an action cut, but it does cross sides. If it bothers you, the only clean alternative is to mirror the reference, which would make Eli a left-hand dribbler; I don't recommend it.
+3. **Eli's "never dribbles" rule.** The bible's Eli row (Dec 17) says he never dribbles until the go. That still holds: the push dribble in B1b is the go. Proposed bible wording for Eli's Ep 4 note: "a patient held-ball stare-down, then a hip-hold hesitation and a one-dribble burst to the rim (library M-0039)". Not edited; your call.
+4. **Live words at 38** after cutting Nia's lines (your choice; noted, nothing added).
+5. **Genjutsu's controls are unverified.** The usage notes say "if it offers…" throughout. If it can't keep Dre out of the motion, B1b may need a few tries or a composited start frame for B1c (see the fallback in the prompts file).
+
+**Follow-ups for other files (not edited):** the scripts doc and `PACKAGE.md` (when built) need B1a/B1b/B1c, A's silent hallway and the new times; `narration/higgsfield-narration-eps-01-26.md` V.O. times are unchanged; `GENERATION-QUEUE.md` needs B1a, B1b (Genjutsu) and B1c in place of B1, and A at 10s; the bible's Eli row (decision 3).
