@@ -57,3 +57,49 @@ v3 152.2 s. Cuts: T2 in Movement 1 (−2.5), the FPV shot (−1.2), the Ep 9 fac
 
 ## Open decisions for Will
 See §11 of `trailer/trailer-v4.md` (13 items). The ones that block lock: the structure (1), the booth lines (3, 4, 5), the v3 trims (8), the Tagalog review (10), the knee sleeve (11) and the release plan (12).
+
+## Writer B pass
+
+Owner: swish-writer-closer (Writer B), Dec 21. Edited `trailer/trailer-v4.md` in place; nothing before the airport curb changed. This table is the record of what changed. **Runtime 2:52.7** (2:46.9 without the stinger), down from 2:57.2: 7.3 s of headroom.
+
+### The three biggest changes
+1. **The hinge into Manila is Ren's credo from Nia's phone, not Walt's Martha shot.** "Talent is a rumor until you guard somebody." (Ep 27 Sc 2, verbatim, the take cut after "Peach. Lattice top.") plays from the phone on Nia's face in the Manila locker room, under MANILA, PHILIPPINES, then a hard cut slams the chant in on Tala's toe tap. A's "Here we go, Martha." was a lovely mood, but it was a third location (Vegas, October) between the airport and Manila, it set up nothing in the beef, and it needed Ep 26 generated plus a bench-plane check. Ren's line is in the room where Nia heard it in canon, names the job ("guard somebody") before we see the rival, and the cut answers it. It also removes the whole Ep 26 dependency from lock.
+2. **Nia's voice comes back once, over the basketball.** V.O. #17, Ep 28's required line, verbatim: *"Fifteen thousand, two hours early, for a women's game. Somebody should've told the league."* It plays over Tala's full-court press, and the poke lands on its last word: the narrator gets robbed mid-boast. The dukot grows from 4.0 s to 6.5 s so it plays as one whole possession (pick-up, break, poke), which the creative direction asks for anyway. The airport is still her last word about Dre, and this line is about her and the league, so the knowledge state and the silent button are untouched.
+3. **The beef is a volley, not a parade.** Cut the Manila door and Boyet's PA intro with the roar (6.8 s together). With the chant, the V.O. and the roar, the movement said "the building is hers" three times; now it's the chant once, and every remaining beat is an exchange between the two women, each shorter and harder: "Nice shoes." / "Sayang." → "They're new." / "The shoes, yes." → (press, poke) "Dinukot!" → "Relax ka lang, import." … "Libre." → "That one's free too." → "Bukas. My court. No refs." … "Bring your left." Ends there, on the handshake held too long and the roof echo: the most charged moment, unresolved.
+
+### Change log
+
+| Before (Writer A) | After (Writer B) | Why |
+| --- | --- | --- |
+| Empty-curb hold 4.5 s (2:10.9–2:15.4) | 3.5 s (2:10.9–2:14.4) | The silence now runs on through the locker shot; total dead air 9.9 s (A: 10.7) |
+| Ep 26 Sc 2 close: WALT (on camera): "Here we go, Martha." (2:15.8, 2.0 s) | Ep 27 Sc 2, src 0.4–3.2, Nia's face in the phone glow: REN (phone): "Talent is a rumor until you guard somebody." + MANILA, PHILIPPINES (2:14.8, 2.8 s) | Sets up the rival instead of a mood; same room as canon; drops Ep 26 and the benching frame risk. Martha offered back (§11, 3) |
+| Ep 27 Sc 2 door: the knot, the door, the chant floods in, her back into the gold (3.4 s) | Cut. The chant slams in on the hard cut to the toe tap (2:17.6) | Faster; the "somebody" arrives on the cut that follows Ren's last word. A hard cut from a phone speaker to 15,000 voices is a bigger hit than a door |
+| Ep 28 Sc 1 reverse: BOYET (PA): "At ang pride ng Malabon… TALA MACA—", the roar, TALA MACARAEG on the swallowed syllables (3.4 s) | Cut. TALA MACARAEG / #8 on her first close-up, the two-shot (2:20.2) | Third "the building loves her" beat; the name lands with her face and the knife ("The shoes, yes.") |
+| Dukot, src 4.0–8.0 (4.0 s), no V.O. | Src 1.5–8.0 (6.5 s): the full-court pick-up through the poke, under V.O. #17; the poke on its last word | One whole possession; Nia's voice drives the last movement; the comic-cruel timing is the beef in one beat |
+| Boyet 3 lines | Boyet 2 (both play-by-play: "Dinukot!", "Grabe!") | The PA intro went with its shot; Ep 28 Sc 2 stays at the cap |
+| Booth: Walt 2, Ren 2 | Walt 1, Ren 3 | Every booth line sets up or answers a beat (§4). Walt's warmth stays in the shoe war's delivery; the costed ways to give him more are in §11, 4 (the "nephew" run-on, Ep 18) and §11, 3 (Martha) |
+| Music: TR-3 in on the door (2:18.4), out under Boyet's intro, back on the super | TR-3 slams in on the hard cut (2:17.6), thins to drums under the V.O., hardest accent on the poke, cut dead 2:37.9 | Follows the new picture; composer brief rewritten |
+| Supers: MANILA on the door (2:18.4), TALA MACARAEG on the roar (2:27.8) | MANILA on the first Manila frame (2:14.8); TALA MACARAEG on her first face (2:20.2) | Place first, then name with face |
+| Title 2:47.4; stinger 2:49.4; end card 2:55.2 | Title 2:42.9; stinger 2:44.9; end card 2:50.7 | Retimed |
+| Footage needed: 9 episode shots incl. E26-1, the Ep 27 door, Ep 28 Sc 1 reverse; lock needs Ep 26 Sc 2 | 7 episode shots; lock needs Ep 28 and Ep 27 Sc 2 only; TX-2 fallback now 6.5 s incl. the full-court pick-up | Follows the cut |
+| Cutdowns: 60 s uses the door; 30 s uses the door and Boyet's intro | 60 s: toe tap with the chant and MANILA, then the two-shot with TALA MACARAEG; 30 s opens on Ren's line, keeps the V.O. over the press. Both still sum to 60.0 and 30.0 s | Follows the cut |
+
+### Checks run (my rows)
+- **Joins:** Ren 2:17.4 → Tala 2:18.0; "Sayang." 2:19.8 → Nia 2:20.4; "The shoes, yes." 2:22.0 → V.O. 2:22.3; V.O. 2:27.1 → Boyet 2:27.3 (0.2, tightest); Boyet 2:28.6 → Tala 2:28.9; Boyet 2:36.7 → Nia 2:36.9 (0.2); Nia 2:37.8 → Tala 2:38.2; "Bring your left." 2:41.1 → roof 2:41.5. No overlaps; no V.O. or booth audio over a live line.
+- **Sums:** Movement 5 = 2.8 + 2.6 + 2.0 + 6.5 + 5.0 + 4.2 + 4.4 = 27.5 s; total 172.7 s.
+- **Booth cap:** Ep 10 Sc 1, 1; Pair D, 2; Ep 27 Sc 2, 1; Ep 28 Sc 2, 2. Ep 28 Sc 1 now has none.
+- **Canon and verbatim:** every Manila line is from the final Ep 27 and Ep 28 scripts; V.O. #17 matches `narration/higgsfield-narration-eps-27-30.md` (Ep 28 #2) word for word.
+- **Spoilers:** no Ep 26 footage; Ep 27 Sc 2 is Nia's face only (no screen, no @TVStudio inserts, no Walt, no "Finished?", no notebook); no Tala friendship, no teaching, no Ep 29, no Victor, Simone, benching, Got Next, Finals, Ray, proposal. The spoiler line is as Will set it.
+- **Hoop height:** unchanged requirement; the dukot is now longer, so gen A's whole 1.5–8.0 window is on the QC list if the rim is in frame.
+- **Tagalog:** all captioned; all still flagged for the native-speaker review. Boyet's PA line no longer needs review for the trailer.
+
+### Alternatives (for Will, if he wants a different flavor)
+- **The hinge:** (a) Writer A's on-camera "Here we go, Martha." (−0.8 s, needs Ep 26); (b) no voice at all: black → hard cut straight into the chant and the toe tap (−2.8 s; the silence is the setup, but the booth has no part in Manila).
+- **The key exchange:** (a) "Smile, import. They love you here." / "I am smiling." (Ep 28 Sc 1, +3.5 s) after "The shoes, yes."; (b) "She came two hours early. To watch you lose. In person." / "Then let's not keep her waiting." (Ep 28 Sc 1, +4.5 s; brings Lola in by reference only, so I'd keep it out).
+- **The ending:** (a) end the movement on "Bukas. My court. No refs." and cut to black before "Bring your left." (loses the roof echo and the tagline's pointer; not recommended); (b) end on the volley "Libre." → "That one's free too." and lose the handshake (clean, but it resolves into a draw; not recommended).
+
+### The clip moment
+The toe tap through "The shoes, yes." (2:17.6–2:22.2, 4.6 s): a shoe, an insult, a comeback, a better insult. Second choice: the press under V.O. #17 with the poke on "league" (6.5 s).
+
+### What Writer A got right (don't change)
+Manila after the airport, the silent button, the roof echo finishing on the black before the tagline, keeping the horn and the bow out, real speed on both of Tala's possessions with the one slow-motion moment on Nia's wraparound, "That one's free too." as Nia's answer, Ren's "Learn that name." under the 31, and the shoe war over Dre's step-back. The v3 trims (T2, FPV, "elbows") are right and stay.
