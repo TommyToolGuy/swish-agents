@@ -212,4 +212,5 @@ Owner: swish-writer-lead (Writer A), Dec 21. I read the Writer B pass, `trailer/
 ## Will's ruling (Dec 21): release plan
 - **Launch:** the v5 Launch cut (2:22.2, no Manila, no Tala) is the launch trailer. It replaces v3.
 - **Trailer 2:** the full v5 (2:51.9) at the Eps 26–27 drop. It replaces v4 in that slot; v4 stays as the romance-forward reference.
-- Still open: Walt's sign-on (keep ducked, as cut, or cut), DRE COLEMAN / #7 · MAX CONTRACT vs #7, Tala's knee-sleeve side, the Tagalog review, the streamer-free handshake, and the name clearances.
+- Will (Dec 21): keep Walt's sign-on ducked and DRE COLEMAN / #7 · MAX CONTRACT, both as cut.
+- Still open: Tala's knee-sleeve side, the Tagalog review, the streamer-free handshake, and the name clearances.
