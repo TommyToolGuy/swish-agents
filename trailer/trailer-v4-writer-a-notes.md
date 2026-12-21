@@ -1,5 +1,7 @@
 # Trailer v4: Writer A notes (Dec 21)
 
+**Superseded by the Writer B pass and the Writer A reconcile below where they differ.** The draft sections (the Martha hinge, Boyet ×3, 2:57.2, Walt 2 / Ren 2) are the record of Writer A's first draft, not the current cut. The current cut is `trailer/trailer-v4.md` at **2:54.5**.
+
 Owner: swish-writer-lead (Writer A). The trailer is `trailer/trailer-v4.md`. v3 (`trailer/trailer-v3.md`, 2:32.2) is untouched and stays the approved reference and release cut until the Eps 26–28 footage exists.
 
 ## The brief
@@ -103,3 +105,62 @@ The toe tap through "The shoes, yes." (2:17.6–2:22.2, 4.6 s): a shoe, an insul
 
 ### What Writer A got right (don't change)
 Manila after the airport, the silent button, the roof echo finishing on the black before the tagline, keeping the horn and the bow out, real speed on both of Tala's possessions with the one slow-motion moment on Nia's wraparound, "That one's free too." as Nia's answer, Ren's "Learn that name." under the 31, and the shoe war over Dre's step-back. The v3 trims (T2, FPV, "elbows") are right and stay.
+
+## Writer A reconcile
+
+Owner: swish-writer-lead (Writer A), Dec 21. Inputs: the Writer B pass above, `trailer/trailer-v4-analyst.md` (REVISE, 7.75; Walt and Ren 6) and `trailer/trailer-v4-continuity.md` (PASS WITH NOTES, 14 notes). `trailer/trailer-v4.md` was updated in place. **Runtime 2:54.5** (2:48.7 without the stinger), up from 2:52.7: 5.5 s of headroom. Nothing touches git, Claude Docs or the bible.
+
+### On Writer B's pass
+I accept it whole. Ren's phone line is a better hinge than my Martha shot (it sets up the rival and drops Ep 26). V.O. #17 over the press is right, and I'm dropping my "no Manila V.O." position: the line is about the league, not Dre, so the airport is still her last word about him. The volley shape is right too, and so is cutting the door and Boyet's PA intro. One thing in the pass was wrong and is fixed below: the prose read "Bring your left." as Nia's weak hand.
+
+### Analyst fixes
+
+| # | Fix | Decision | Why (one line) |
+| --- | --- | --- | --- |
+| 1 | Walt's Ep 10 sign-on, "Hello, hello, HELLO, Las Vegas!", over P1 | **Applied** at 1:38.2–1:40.1 (the analyst's 1:36.4–1:38.3 plus the 1.8 s plant); TR-2 ducked about 4 dB; WALT caption in the lower third | It's canon (beat sheet row 10, "as the lights slam on"), costs 0 s, and gives Walt his real voice at the booth's debut. Ep 10's booth count is now 2, the cap. Ren's lines are unchanged |
+| 2 | Plant the roof dare in Movement 1 (+1.8 s) | **Applied** at 0:19.5–0:21.3, between T1 and "Promise?"; NIA (17) 0:19.7–0:21.0 | The ending's echo now lands for a cold viewer. **Source corrected:** the dare is in Ep 1 **Scene A** (`reference/seedance-eps-01-22.md` Scene A [0-5s], `reference/narration-eps-01-22.md` Scene A 0–5 s, `reference/script-ep01.md` 0:00–0:04), not Scene B; src ≈0:02.0–0:03.8, conform to the line's place in the locked cut. Ep 1's V.O. sits on the establishing shot, so nothing overlaps it in the source, and in the trailer V.O. 3 ends 0.3 s before it and "Promise?" starts 0.6 s after |
+| 3 | Cut Boyet's "Grabe! Ang galing ng import!" | **Applied** (0 s) | It sat on Nia's one slow-motion moment and explained the bokeh jump; it also comes off the trailer's Tagalog review list |
+| 4 | "Bring your left." isn't Nia's weak hand | **Applied** (prose only: What's new 3, the M5 shape, §11 A9) | It's Tala's floater-takeoff dare (the left-hip tap), and it accidentally echoes Nia's roof dare; Tala doesn't know the roof line; Nia finishes left in K1, T1 and P1 |
+| 5 | Release v3 at launch, v4 as Trailer 2 | **Left for Will** (§11 B1) | It's a release decision, not a writing one |
+| 6 | Fallbacks for the tunnel pair and the handshake; the QC-twice rule | **Applied:** TX-4 "Tunnel" and TX-3 "Handshake"; gen A failing QC twice goes to TX-1 and TX-2 | Closes the producibility gap. The wraparound still has no insert fallback (flagged in §9) |
+| 7 | WINTER · MANILA, PHILIPPINES | **Offered, not applied** (§11 C, 0 s) | The analyst calls it optional; check in the rough cut |
+| 8 | Hold the handshake tight / no visible result | **Applied, stronger:** a streamer-free variant take is required in the Ep 28 gen B build, with TX-3 as the fallback | Continuity 1: the streamers are in Nia's hair, so framing alone can't hide the result |
+| 9 | Don't add "Smile, import." | **Not added**; left for Will (§11 B5) | ≈2:58.0 would leave about 2 s for the conform |
+
+### Continuity notes
+
+| # | Decision | Why (one line) |
+| --- | --- | --- |
+| 1 | **Applied:** E28-7 is now a required streamer-free variant take; TX-3 "Handshake" added (4.4 s used, generate 6 s); §9 no longer says no trailer-only prompt is needed; §7 updated | The streamers say the Mariners won |
+| 2 | **Applied:** Ren's bridge, the 0.4 s black and MANILA on the shot's first frame kept; the prose (What's new 2, the M5 shape, §4, §5 mute test, edit notes) no longer says Ren is speaking to Nia | Ren is on air, judging someone else; Nia is listening |
+| 3 | **Applied:** "the caption doesn't change" struck; "Inagaw" would caption as "BOYET: [Stolen! Tala stole it!]" or the reviewer's gloss | "Inagaw" means snatched, not pickpocketed |
+| 4 | **Applied:** "BOYET:" before his caption | House rule. Only one Boyet caption remains |
+| 5 | **Applied:** a clean Walt read booked in the Ep 24 session ending on "…who wins the shoe war?", and Ren's "She already did." as a separate read (§4 Recording, §9 Audio) | The episode take runs on, so it has no terminal "war?" |
+| 6 | **Applied:** one sentence in §1: the booth is a public chorus, and Ep 24's audio plays before the airport as montage | Honest about the calendar |
+| 7 | No change | Will's flag in §7 stands |
+| 8 | **Not applied:** the floater shot still runs through the hip tap | It isn't free: "Libre." is lip-synced after the tap, so it would have to move off its sync, and the tap is what makes "Bring your left." Tala's takeoff dare. Offered in §11 C (−0.6 s) |
+| 9 | **Applied** (same as analyst 4) | — |
+| 10 | **Applied:** "close-up" → "first face" in What's new, §5 and §11; a three-quarter-profile frame check on the two-shot (§2, §8), sliding the super if her face doesn't read | E28-2 is shot from behind and below |
+| 11 | **Applied:** booth words recounted, now 31 (Walt 2, Ren 3, Boyet 1: 5 + 3 + 8 + 3 + 8 + 4) | The old count was 30 for 31 words; the reconcile swaps 5 words of Boyet for 5 of Walt |
+| 12 | **Applied:** "the Ep 27 phone-speaker session (Ep 30 reuses Walt's half, not Ren's)" in §2, §4 and §9 | Ep 30 reuses only Walt's "Finished?" |
+| 13 | **Applied:** no drums under Ren; the chant is the first crowd sound (§2, §6) | Matches Ep 27's bed and makes the hard cut harder |
+| 14 | **Applied:** a superseded line under `trailer/choreography.md`'s "Kept out" line and at the top of these notes | Both were stale against v4 |
+
+### Runtime (recomputed from the shot lengths)
+Cold open 9.5 + Movement 1 27.1 (25.3 + 1.8 for the dare) + Movement 2 15.1 + Movement 3 35.3 + Movement 4 42.5 + button 7.1 + Movement 5 27.5 + black 0.6 + title 2.0 + stinger 5.8 + end card 2.0 = **174.5 s = 2:54.5** (2:48.7 without the stinger). Every trailer time from 0:19.5 on moved +1.8 s (src times unchanged). TR-1A is re-spotted (motif ≈0:23.5, cut 0:30.1); TR-2 is still exactly 10 bars (1:37.9–2:09.5).
+
+### Checks run
+- **No overlaps:** the new joins are V.O. 3 → the dare (0:19.4 → 0:19.7), the dare → "Promise?" (0:21.0 → 0:21.6), Walt → V.O. 13 (1:40.1 → 1:42.8), Ren's phone line → the chant (2:19.2 → 2:19.4, crowd sound) → Tala (2:19.8), and Boyet → Tala (2:30.4 → 2:30.7). With "Grabe!" gone, the wraparound → "That one's free too." has no voice ahead of it. Every join is 0.2 s or more.
+- **Booth cap:** Ep 10 Sc 1, 2 (Walt's sign-on and Ren); Pair D, 2; Ep 27 Sc 2, 1; Ep 28 Sc 2, 1.
+- **Voices:** 33 live lines (133 words), 6 booth lines (31 words), 17 V.O. lines, and the stinger's 4.
+- **Cutdowns:** the 60 s now plants the dare (1.8 s), keeps "Promise?" / "Promise." (2.4 s) and the window (1.8 s) in the old 6.0 s slot (V.O. 4 drops out), and adds Walt's sign-on on the drop: still 60.0 s. The 30 s is unchanged in length (30.0 s); the wraparound has no booth call and the handshake is the streamer-free take.
+- **Spoilers:** unchanged line, plus no visible Ep 28 result. The plant is as-filmed Ep 1.
+- **Hoop height:** the roof dare has no hoop; TX-3 and TX-4 have none; TX-1 and TX-2 carry rule 19.
+
+### Proposals (not made; Will approves)
+- `bible/characters-season-v2.md` §5 review table: add "Relax ka lang, import.", "Libre." and "Grabe! Ang galing ng import!" (Ep 28's final form). This is a proposal only; I haven't edited the bible.
+- `bible/tags.md`: register TX-3 and TX-4, like TX-1 and TX-2, as trailer video inserts with no tag, only if they're made.
+- `trailer/seedance.md`: prompts for TX-1 to TX-4 only if a fallback is triggered.
+
+### Left for Will
+The release plan (the analyst recommends v3 at launch and v4 as Trailer 2), the knee-sleeve side, the Tagalog review, the bible §5 review-table proposal, and "Smile, import." (not added). See `trailer/trailer-v4.md` §11 B.

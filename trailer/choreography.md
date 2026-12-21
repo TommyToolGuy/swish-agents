@@ -21,6 +21,7 @@ Built from: `bible/creative-direction.md` (basketball, cinematography, editing),
 - Dre's NBA game is from the **2025–26 regular season (spring 2026)**, before Ep 3. The High Rollers missed the playoffs that spring (calendar: "the High Rollers are out"), so it's a regular-season home game, never a playoff game.
 
 **Kept out:** Got Next, #17, Manila, Tala's floater and steal, Dre's benching, anything from Eps 23–40. No booth lines (the booth debuts in Ep 10 and is off camera; the trailer doesn't need it). No real players, teams, leagues' marks, films or creators anywhere in the Seedance text.
+**Superseded for trailer v4 (Will, Dec 21):** Will lifted the "nothing after Ep 22" rule only for the Tala/Manila thread and the booth, so `trailer/trailer-v4.md` uses Manila, Tala's floater and steal (Ep 28 footage, or fallbacks TX-1 to TX-4) and off-camera booth lines. Everything else above still holds for v4: no Got Next, #17, Dre's benching, or anything else from Eps 23–40. For the Ep 28 and Ep 29 briefs: Nia's left hand is not weak (she finishes off glass with either hand); "Bring your left." is Tala's dare about the floater's takeoff side.
 
 **Age-appropriate basketball:**
 - **Age 10:** a regulation 10-foot rim (it's a public court), a worn outdoor ball that's a little big for their hands, range of about 10–12 feet, shooting with legs and a one-motion push from the forehead (that's what Ray is fixing), dribbles at knee height and below the waist, no dunks, no between-the-legs combos, kid speed. Talent shows in *decisions and touch*, not athleticism.
