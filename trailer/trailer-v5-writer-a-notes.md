@@ -74,3 +74,84 @@ The launch version is 0:00–2:14.4 + 0.6 black + 2.0 title + 5.8 stinger + 2.0 
 
 ## Open decisions for Will
 See §11 of `trailer/trailer-v5.md`. The ones that block lock are: which trailer launches (recommended: v5 Launch at 2:24.8 now, full v5 as Trailer 2 at the Eps 26–27 drop, v4 kept as the romance-forward alternate), P4 or P2, Walt's Ep 18 read, and the tunnel swap. Carried from v4: the knee-sleeve side, the Tagalog review and the streamer-free handshake.
+
+## Writer B pass
+
+Owner: swish-writer-closer (Writer B), Dec 21. I edited `trailer/trailer-v5.md` in place and retimed everything after each change. The shot list, V.O. table, booth table, supers, rhythm map, cue sheet, composer brief, spoiler table, QC, inserts, both cutdowns, the social pulls, the new Launch table and the decisions all agree. Writer A's draft is backed up outside the repo; nothing touched git, Claude Docs or the bible.
+
+**Runtime: 2:51.9** (171.9 s; 2:46.1 without the stinger), from 2:54.1. **v5 Launch: 2:22.2** (142.2 s), from 2:24.8. Headroom: 8.1 s, with 2 s still reserved for the Eps 27–28 conform. Shot list re-summed by script: contiguous, 171.9 s. Voice joins re-checked: none tighter than 0.2 s except the inherited stinger Eli → Dre (0.1 s).
+
+### The opener: kept, sharpened
+Ep 3 two-ball → K1 → Ep 18 is the strongest chain. I tested it against P1's handle, the Ep 10 lights, Ep 18 alone and K1 first, and Writer A's reasons hold. The first frame is a skill and a sound, her voice is in at 0.3 s, and her name lands at 1.2 s. The line also gets an irony the others lack: "Nobody… would give me the ball back" plays over her keeping two balls alive under a pad. I made two changes:
+1. **NIA BROOKS alone at 0:01.2, without "#3".** A jersey number under the first name is résumé. It also puts "3" in front of "THE #2 PICK" at the drop, and a first-time viewer will ask which is right. Her jersey shows the 3 in Ep 18 four seconds later anyway.
+2. **The opener ends on its peak.** The chant and Tasha's hug ran 1.6 s past "Compton!". Now it's one "NI-A!" on Tasha's impact (src 0:06.0–0:06.8), cut dead at 0:10.6, then 0.4 s of black (−0.8 s). The opener is 11.0 s, and the 60 s cutdown's open now matches it exactly.
+
+Beat by beat:
+- 0:00.0: the two-ball on hardwood, the first sound.
+- 0:00.3: V.O. 1.
+- 0:00.8: the pad slap.
+- 0:01.2: crash zoom, NIA BROOKS.
+- 0:02.0: K1, the swipe and the stare.
+- 0:03.4: the look-away; the name goes out.
+- 0:05.1: "pass", then 0.2 s of air.
+- 0:05.3: the match cut to Ep 18's no-look, with the half-size slam.
+- 0:05.6–0:09.6: Walt's record call.
+- 0:09.8: one "NI-A!" on Tasha's impact.
+- 0:10.6: dead black.
+- 0:11.0: the asphalt dribble.
+
+Hook alternatives (not used):
+- (a) Start Ep 3 A 0.3 s later so the pad slap is the first accent under her first word. This only works if the source holds the dribble rhythm before the slap.
+- (b) Cut K1's first piece and go straight from the crash zoom to the look-away (−1.4 s). It's faster, but you lose the swipe that proves "nobody would give me the ball back".
+
+### Change log
+| Before (Writer A) | After (Writer B) | Why |
+| --- | --- | --- |
+| NIA BROOKS / #3 at 0:01.2 | NIA BROOKS alone | The name slams; "#3" read as résumé and clashed with THE #2 PICK |
+| Chant and Tasha's hug, 1.6 s, cut on the second "NI-A!" | One "NI-A!" on Tasha's impact, 0.8 s | Ends the opener at its loudest. −0.8 s |
+| Tunnel: "Those were January. This is a final." (src ≈6.0–9.4, the two fingers, 3.4 s) | **Reverted to v4: "They're new." / "The shoes, yes."** (src 3.4–5.4, 2.0 s, cut before the fingers) | Spoiler. See below. −1.4 s; "shoe" is back to three on screen (v4's ruling) |
+| TX-4 updated for the January line | TX-4 as v4 | Follows the revert |
+| 60 s: the January tunnel beat (3.4 s) | "They're new." / "The shoes, yes." (2.0 s) plus **the Ep 10 scoreboard, 31 POINTS · PRO DEBUT, REN: "Learn that name."** (1.4 s) | Keeps 60.0 s. It adds a stat super and Ren to the 60 (Ep 10 Sc 1, 2 of 2). Ren sits at +0.3–1.2 in her segment, so both edges clear 0.2 s |
+| Launch 2:24.8, including the roof dare | **Launch 2:22.2, no roof dare** | In the Launch nothing pays the dare off (the echo is Tala's "Bring your left."). T2's backlit net cuts straight to "Promise?" on the same sunset. Needs a 1.8 s TR-1A Launch edit; TR-2 keeps its 10 bars |
+| Social pull: the tunnel into the January line (6.0 s) | The toe tap through "The shoes, yes." (4.6 s) | Follows the revert |
+| Composer brief "2:54", with the old second-marks | "2:52", every mark retimed | Consistency |
+
+### The tunnel: the January line spoils the result, so it's reverted
+"Those were January. This is a final." is canon, and it's a better line than "They're new." But in this trailer's order it's followed by the held handshake (the streamer-free take), Tala's "My court." and her walk into her team, then a push-in on Nia standing alone. Once the word "final" is spoken, that sequence reads as the end of the title game and shows who lost it. Without "final", the same handshake plays as "after a game" and the result stays closed. Tala's two fingers also put Nia's 0–2 on screen. So I reverted it, as the brief allows. Nia's comeback is still there, on the floor: "That one's free too." If Will wants a tougher Nia in the tunnel, the spoiler-clean option is "Smile, import. They love you here." / "I am smiling." (Ep 28 Sc 1, canon; +3.5 s, ≈2:55.4). It now fits inside the conform reserve, and it's listed in §11 C.
+
+### Nia's voice: no NEW line (flagged)
+"He got paid. I got better." has her shape: two short sentences, with the turn on the second. But it would sit over P4, straight after "For eight years, I showed up." and over the man who left. There, "He got paid" reads as *why he left*, and the canon answer to that is a payment that cleared his father's debt (Ep 6). The line puts the 2018 deal in her mouth before the show does, and it's unfair to him in hindsight, because the money wasn't for him. It also kills "I didn't think about Dre Coleman anymore." / "Most days.", which does the same job with approved lines and gets a laugh. **Not added.** The canon-safe version, if Will wants one, is "He got famous. I got better." (NEW, 5 words, ≈1.8 s, in place of V.O. 5). I don't recommend it. The cut stays at fifteen approved V.O. lines, all verbatim, and no NEW lines.
+
+Key-line alternatives:
+- Tunnel: (1) v4's "They're new." / "The shoes, yes." (in the cut). (2) Add "Smile, import…" / "I am smiling." (costed). The January line is rejected because it spoils.
+- Ending: (1) "Bring your left." with the roof echo on the black (kept: it's the best last line in any version). (2) End Manila on "That one's free too." and move "Bring your left." to the stinger slot. That's not recommended, because it gives Tala the last word too late and loses Eli's button.
+
+### Supers
+These slam: NIA BROOKS, SUMMER 2018 · ROWLEY PARK · GARDENA, CA, DRE COLEMAN / #7 · MAX CONTRACT, NIA BROOKS / THE #2 PICK, 31 POINTS · PRO DEBUT, MANILA, PHILIPPINES, and TALA MACARAEG / #8 · MALABON. I cut only the opener's "#3". Dre keeps his "#7" because the #7 jersey on the bench pays it off 8 s later. Tala keeps "MALABON", which mirrors "ship it to Compton".
+
+### Swagger, the booth and the beef in the faster cut
+- **Swagger:** Nia gets the two-ball, the record, T1, the drop, the 31 and the wraparound. Dre gets T2, P4 with his name and his money, "Never needed a crowd." → the swat → "My building." → the orbit slam, P3, and the stinger's last word.
+- **Rhythm:** every highlight run opens on a ball sound as its downbeat: the two-ball, the asphalt dribble, the THWACK, Eli's first step, P1's first bounce, the chant and the toe tap, and the baha dribble.
+- **The booth still lands:** Walt sells three times (the record, the sign-on, the shoe war), Ren audits three times, and Boyet calls the dukot. None of those lines moved.
+- **The beef still lands:** the toe tap, "Nice shoes. Sayang." → "They're new." → "The shoes, yes." → the dukot → "Libre." → "That one's free too." → "Bring your left." It's v4's proven volley.
+
+### What Writer A got right (don't change)
+- Opening on Nia with the pass-to-pass match cut.
+- Walt's record call in the first 10 s.
+- P4 under "I didn't think about Dre Coleman anymore."
+- The hard cut from "Nia?" to "Nia!".
+- Cutting Victor completely.
+- Keeping "Five letters." so TR-2 runs 10 bars.
+- A Launch version without Manila.
+
+### Clip moment
+- **Pass to pass** (6.4 s): K1's look-away into Ep 18's no-look and the record call. It's the campaign clip.
+- The tunnel volley (4.6 s): a shoe, an insult, a comeback, a better insult.
+
+### Still open for Will
+- Which version launches. Writer B agrees with v5 Launch now and the full v5 at the Eps 26–27 drop. Note that the Launch has no Tala and no beef.
+- P4 or P2.
+- Walt's Ep 18 read.
+- The tunnel revert. To restore the January line, Will has to overrule the spoiler call.
+- The optional "I am smiling." beat.
+- Carried from v4: the knee-sleeve side, the Tagalog review, and E28-7 or TX-3.
