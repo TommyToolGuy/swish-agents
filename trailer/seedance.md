@@ -227,19 +227,42 @@ Real game speed except the one slow-motion moment. Camera at hip height, side-on
 Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
 ```
 
+### P4 · "Poster" · trailer v5 (no pair) · References: @Dre25, @RoadTeamM, @ArenaHighRollers
+
+- *Added Dec 21 by the Writer A reconcile of trailer v5, from `trailer/choreography.md` P4 (a proposal, like P1–P3).*
+- Choreographed length **8 s**. Generate at **10 s**. [8-10s] is a tail handle. **Trailer trim: in = the rim-contact frame − 1.9 s, out = in + 3.0 s** (≈0:03.4–0:06.4 if contact lands at 0:05.3), so the rim hits on trailer 0:40.2.
+- **Generate first** of every trailer clip (trailer v5 §9). QC every take against the choreography's hoop QC. **Hard rule: two takes that fail the hoop-height or rim-contact check → stop, switch to P2, lock.** For P4 this replaces the usual 3–4 takes.
+- Slow motion: none. Real speed throughout.
+- Trailer slot: v5 0:38.3–0:41.3, under DRE COLEMAN / #7 · MAX CONTRACT and V.O. 5 ("I didn't think about Dre Coleman anymore.").
+- Wardrobe: Dre's 2025–26 home-game look (the navy and silver #7, navy game shoes with no visible logo), no chain and no stud (the game rule). The on-ball defender (#9) and the help big (#31) are both @RoadTeamM, so no third player has to be invented; the High Rollers teammates stay out of frame.
+- Negative prompt (paste into the build's negative field): `low rim, lowered basket, rim at head height, undersized hoop, ball floating or teleporting, extra hands or arms, feet sliding, extra steps after the gather, ball passing through the rim or backboard, defender falling, logos, readable text, any real player's face or name`
+
+```
+Vertical 9:16, photorealistic cinematic, arena lighting with navy and silver accents and haze, high energy. Location @ArenaHighRollers on game night in spring 2026, second quarter: polished hardwood with navy and silver paint, a full crowd in shadow with phone lights, white arena LEDs cutting through the haze. @Dre25 wears his navy and silver number 7 game uniform and navy game shoes with no visible logo, low fade, line-up and full beard, no gold chain and no earring; the opponents from @RoadTeamM wear plain white uniforms with charcoal trim, numbers only. One continuous shot, no cuts. No dialogue. HOOP HEIGHT: every basketball hoop is regulation height, the rim exactly 10 feet above the floor, clearly high above every player's head; a standing player's raised hand stays about two feet below the rim, and only a jumping player reaches it. Keep this scale in every shot and camera angle.
+[0-2s] Low sideline tracking shot at knee height, the overhead LEDs giving a hard top light through the haze, the ball and both of his feet in frame: arena lighting with navy and silver accents and haze in @ArenaHighRollers; on the right wing, @Dre25, the bearded man in the navy and silver number 7 jersey, pounds a low handle at knee height, switching hands under his body three times with his eyes up on a defender from @RoadTeamM (white uniform, number 9), who crowds him with active hands.
+[2-3.5s] Same low tracking frame: @Dre25 snaps a single low crossover from right to left and explodes past the defender's left hip on a long first step, driving middle; the defender in white, number 9, turns his hips and trails a step behind.
+[3.5-5s] The camera swings low under the right side of the basket looking up, the rim and backboard in the top third against the arena LEDs and haze, clearly high above every head: @Dre25 takes one hard dribble into the paint and takes off a stride inside it, the ball cocked behind his head in his right hand, rising in the lower right; the tall white-uniformed big, number 31 from @RoadTeamM, steps over from the weak side and rises straight up with his arms vertical, a beat late.
+[5-6s] Same low frame looking up: @Dre25 throws the ball down through the rim with his right hand over the big's late, straight-up contest, no body contact, and hangs on the rim for a beat; the big comes down and lands on his feet.
+[6-8s] @Dre25 drops, lands balanced on both feet and walks away upcourt without celebrating as the arena erupts; a low wide shot, the crowd rising behind him in bokeh.
+[8-10s] Hold the low wide on @Dre25 jogging back upcourt, expressionless, the standing crowd's phone lights blurred behind him.
+Real game speed throughout, no slow motion. Low sideline tracking camera at knee height, then low under the basket looking up with the rim and arena lights at the top of the frame; no readable text, no logos. No subtitles, no text.
+Audio: no music, no score, no soundtrack. Natural ambient sound and dialogue only.
+```
+
 ---
 
 ## Generation order
 
-Pro clips go first so the match frames exist before the kid and teen clips are made (choreography §2).
+Pro clips go first so the match frames exist before the kid and teen clips are made (choreography §2). **Trailer v5 (reconcile, Dec 21): P4 goes first of all the Seedance clips**, as soon as 0c and 0d exist, so its two-strike rule (two failed hoop or rim-contact takes → P2, lock) is settled before anything else is spent.
 
 | # | Step | Type | Needs first | Gen length | Trim | Output used for |
 | --- | --- | --- | --- | --- | --- | --- |
 | 0a | @Dre17 curly-top sheet fix | GPT Image edit | — | — | — | @Dre10 edit; T1, T2 |
 | 0b | @Nia10, @Dre10, @CoachRay2011 | GPT Image edits (`kids-2011.md`) | 0a for @Dre10 | — | — | K1–K4 |
-| 0c | @RowleyBoys2011, @RoadTeamW, @RoadTeamM | GPT Image sheets (briefs in choreography §6; prompts not yet written) | — | — | — | K1, K4; P1; P2, P3 |
-| 0d | @RowleyPark2011, @ArenaHighRollers | Location images (briefs in choreography §6; prompts not yet written) | — | — | — | K1–K4; P2, P3 |
+| 0c | @RowleyBoys2011, @RoadTeamW, @RoadTeamM | GPT Image sheets (briefs in choreography §6; prompts not yet written) | — | — | — | K1, K4; P1; P2, P3, P4 |
+| 0d | @RowleyPark2011, @ArenaHighRollers | Location images (briefs in choreography §6; prompts not yet written) | — | — | — | K1–K4; P2, P3, P4 |
 | 0e | Pull the Ep 5 Sc 2 fadeaway frame (about 0:22–0:27) | Frame pull | — | — | — | K3's camera |
+| P4 | **P4** (trailer v5: **first Seedance clip**; two failed takes → P2) | Seedance | 0c, 0d | 10 s | in = rim contact − 1.9 s, 3.0 s | Trailer v5 Movement 2 (0:38.3–0:41.3) |
 | 1 | **P1** | Seedance | 0c, 0d | 10 s | 0:00–0:10 | Pair A frame (0:03.5–0:04.5) |
 | 2 | **P2** | Seedance | 0c, 0d | 10 s | 0:00–0:08 | Pair B frame (about 0:04.0–0:04.3) |
 | 3 | **P3** | Seedance | 0c, 0d | 10 s | 0:00–0:08 | Pair D frame (about 0:04.0) |
@@ -253,7 +276,7 @@ Pro clips go first so the match frames exist before the kid and teen clips are m
 | 11 | **T1** | Seedance | 0a | 10 s | 0:00–0:09 | Movement 1 |
 | 12 | P1-ALT (optional) | Seedance | Will's call; 0c, 0d | 10 s | 0:00–0:10 | Replaces P1 only if chosen; if so, Plate A comes from it |
 
-Generate each clip 3–4 times and keep the take with the cleanest footwork (no travel, the pivot foot planted, both feet landing together on the hops) and the face closest to the sheet.
+Generate each clip 3–4 times (P4: stop after two failed takes and use P2) and keep the take with the cleanest footwork (no travel, the pivot foot planted, both feet landing together on the hops) and the face closest to the sheet.
 
 ## New assets (not in `bible/tags.md` yet)
 
@@ -266,9 +289,9 @@ None of these tags is in the registry. I was asked to write only this file, so *
 | @CoachRay2011 | character | K2 | prompt ready (`kids-2011.md`) |
 | @RowleyBoys2011 | character group | K1, K4 | brief only |
 | @RoadTeamW | character pair | P1, P1-ALT | brief only |
-| @RoadTeamM | character pair | P2, P3 | brief only |
+| @RoadTeamM | character pair | P2, P3, P4 | brief only |
 | @RowleyPark2011 | location | K1–K4 | brief only. If it isn't built in time, attach @RowleyPark: every kid prompt already describes the 2011 daylight, old rims and chain nets in the text |
-| @ArenaHighRollers | location | P2, P3 | brief only |
+| @ArenaHighRollers | location | P2, P3, P4 | brief only |
 | @PlateA_Nia10 | end-frame plate | K4 | brief only; made after P1 |
 | @PlateB_Dre10 | end-frame plate | K2 | brief only; made after P2 |
 | @RowleyParkGolden2018 | location (fallback) | T1, T2 | only if Seedance won't relight @RowleyPark to golden hour |
@@ -297,8 +320,9 @@ None of these tags is in the registry. I was asked to write only this file, so *
 | P1-ALT | 10 s | 0-2.5, 2.5-3.5, 3.5-4.5, 4.5-7, 7-7.5, 7.5-8.5, 8.5-10 | 10 s ✓ | 0–10 | 1 (7.5–8.5, the pass) ✓ | @Nia24, @Tasha, @RoadTeamW, @Arena (adult only) ✓ | none ✓ | ✓ |
 | P2 | 10 s | 0-2, 2-3.5, 3.5-4, 4-5.5, 5.5-8, 8-10 | 10 s ✓ | 0–8 | 1 (4–5.5, release to net) ✓ | @Dre25, @RoadTeamM, @ArenaHighRollers (adult only) ✓ | none ✓ | ✓ |
 | P3 | 10 s | 0-2, 2-3.5, 3.5-4, 4-5, 5-6, 6-8, 8-10 | 10 s ✓ | 0–8 | 1 (4–5, the landing and rise) ✓ | @Dre25, @RoadTeamM, @ArenaHighRollers (adult only) ✓ | none ✓ | ✓ |
+| P4 | 10 s | 0-2, 2-3.5, 3.5-5, 5-6, 6-8, 8-10 | 10 s ✓ | 0–8 (trailer: rim contact − 1.9 s, 3.0 s) | none ✓ | @Dre25, @RoadTeamM, @ArenaHighRollers (adult only) ✓ | none ✓ | ✓ |
 
-- **Trim ranges match the choreographed lengths:** K1 8 s, K2 8 s, K3 9 s, K4 5 s, T1 9 s, T2 8 s, P1 10 s, P2 8 s, P3 8 s ✓. Inside each trim, the beat boundaries match the choreography's sequence (K2's shifted +2 s by the head handle).
+- **Trim ranges match the choreographed lengths:** K1 8 s, K2 8 s, K3 9 s, K4 5 s, T1 9 s, T2 8 s, P1 10 s, P2 8 s, P3 8 s, P4 8 s ✓. Inside each trim, the beat boundaries match the choreography's sequence (K2's shifted +2 s by the head handle).
 - **End frames:** K4 → @PlateA_Nia10 and K2 → @PlateB_Dre10, each ending on its last beat with no tail ✓. Pro clips are first in the generation order ✓.
 - **Tags:** every tag is either in `bible/tags.md` as built (@Nia17, @Dre17, @Nia24, @Dre25, @Tasha, @RowleyPark, @Arena) or listed above under New assets (not yet in the registry; flagged) ✓. References per clip: 3–4, plus an end frame where there is one ✓.
 - **No era mixing:** no kid clip attaches a teen or adult sheet; @CoachRay2011 is the 2011 sheet, not @CoachRay ✓.

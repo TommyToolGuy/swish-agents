@@ -1,5 +1,7 @@
 # Trailer v5: Writer A notes (Dec 21)
 
+> **Superseded by the Writer B pass and the Writer A reconcile below where they differ.** Writer A's draft figures in this first part are stale: the runtime is **2:51.9** (not 2:54.1), the Launch **2:22.2** (not 2:24.8); live lines are **32 (128 words)**, not 31 (130); Tala has **7 lines in 6 turns**; there are **8 supers plus the title**. The tunnel is v4's again, the opener's chant is one "NI-A!" and its super is NIA BROOKS alone, and Tala's super is **TALA MACARAEG / #8**. The trailer (`trailer/trailer-v5.md`) is the source of truth.
+
 Owner: swish-writer-lead (Writer A). The trailer is `trailer/trailer-v5.md` (**2:54.1**, 2:48.3 without the stinger; launch version without Manila 2:24.8). v3 (`trailer-v3.md`) and v4 (`trailer-v4.md`) are untouched. Status: draft; it hasn't been through Writer B, the analyst or continuity. Nothing touched git, Claude Docs or the bible.
 
 ## The brief
@@ -155,3 +157,54 @@ These slam: NIA BROOKS, SUMMER 2018 · ROWLEY PARK · GARDENA, CA, DRE COLEMAN /
 - The tunnel revert. To restore the January line, Will has to overrule the spoiler call.
 - The optional "I am smiling." beat.
 - Carried from v4: the knee-sleeve side, the Tagalog review, and E28-7 or TX-3.
+
+## Writer A reconcile
+
+Owner: swish-writer-lead (Writer A), Dec 21. I read the Writer B pass, `trailer/trailer-v5-analyst.md` (PASS, 8.38; Launch 8.33) and `trailer/trailer-v5-continuity.md` (PASS WITH NOTES: 0 blocking, 14 notes), and applied them to `trailer/trailer-v5.md` in place. Every section agrees: the header, "What's new", §1, the shot list, the edit notes, the V.O., the booth, the supers, the score and composer brief, the spoiler and QC tables, the inserts and lock list, the cutdowns, the Launch, and §11. I also wrote P4 into `trailer/choreography.md` (§5, plus §9 item 7) and `trailer/seedance.md` (the prompt, the generation order, the asset rows and the self-check). Nothing touched git, Claude Docs, the bible, `bible/tags.md` or `narration/`. Pre-reconcile copies are in the session scratchpad.
+
+**Runtimes (re-summed from the shot lengths by script; 66 shots, contiguous):** full **2:51.9** (171.9 s; 2:46.1 without the stinger), **Launch 2:22.2** (131.8 + 0.6 + 2.0 + 5.8 + 2.0), **60 s 60.0**, **30 s 30.0**. Every reconcile change is 0 s. TR-2 is still exactly 10 bars (1:35.3–2:06.9). No voices overlap; the tightest joins are still the five 0.2 s joins plus the inherited stinger 0.1 s. "Promise?" still at Launch 0:21.5. The spoiler line is v4's, unchanged.
+
+### Analyst fixes
+| # | Ruling | Why (one line) |
+| --- | --- | --- |
+| 1a | **Accepted.** P4 is generated first; QC every take; **two takes that fail the hoop-height or rim-contact check → stop, P2, lock** (§8, §9, seedance generation order) | A two-strike rule keeps the hardest Seedance shot in the trailer from holding the Launch |
+| 1b | **Accepted.** Walt's Ep 18 read booked now, with the Ep 10 and Ep 24 reads (§4, §9) | The Launch can't lock without it |
+| 1c | **Accepted.** Ep 18 Sc 1 frame check now, and the **pass → bucket fallback written out as a table** in §9 (K1's release → the receiver's catch, src [catch − 0.3]–[catch + 4.2], 4.5 s; Walt unchanged; runtime unchanged) | The opener's whole idea depends on as-filmed footage nobody has checked |
+| 2 | **Rejected the cut; applied the analyst's second option.** The sign-on stays; TR-2's downbeat (1:35.3) lands stripped (808, kick, crowd), ducked 8–12 dB under Walt; **the full band crashes in at 1:37.7**, 0.2 s after "Vegas!". Changed in §2, the edit notes, §4, §6 (rhythm map, cue sheet, composer brief, mix targets), the 60 s and the 30 s. The cut is listed as a 0 s option (§11, decision 2b) | Will approved the sign-on in v4 and asked to include Walt; the duck stops the drop repeating the opener's "Walt over a slam" move |
+| 3 | **Skipped.** | `reference/seedance-eps-01-22.md` and `episodes/ep03/` show no Seattle game footage (Sc 1 is an empty practice gym, the cold open is a drill); not inventing it |
+| 4 | **Accepted.** MANILA, PHILIPPINES → **WINTER · MANILA, PHILIPPINES** (full cut, 60 s, 30 s) | The third time jump has to read forward; still dateless |
+| 5 | **Accepted.** **LAS VEGAS · MIDNIGHT** on the garage, 0:51.1–0:53.1 (full cut and Launch) | Replaces the cut "It was midnight…" with two words; one super plus one caption block, inside the house rule |
+| 6 | **Accepted as a mix note.** The 0.4 s black between "Compton!" and GARDENA, CA is protected in §5 | Both are true; two cards, not a correction |
+| 7 | **Not added.** "Smile, import." stays a costed option (§11 D) | Will's brief for this pass; and the Ep 28 takes aren't timed yet |
+| 8 | **Accepted.** The January line stays out, recorded as settled in §11 C | Writers A and B and the analyst agree it plays the Ep 28 result |
+
+**Score note.** The analyst's projected 8.54 (Baller feel 9) assumed the sign-on was cut. The duck is the analyst's second-best option, so expect Baller feel at 8–9; Producibility goes to 8 with fix 1 either way.
+
+### Continuity notes
+| # | Ruling | Change |
+| --- | --- | --- |
+| 1 | **Accepted.** | **TALA MACARAEG / #8** everywhere (full cut, 60 s, 30 s, §5, §7, §11). §5 now says: MALABON pending the Mariners clearance and the résumé check; it returns only when both clear, and never if the Mariners fail. The DECISIONS #6 name search must run before any super prints "Tala Macaraeg". The Launch has no Tala |
+| 2 | **Accepted.** | The tackle shot is a 0.8 s window to be slid to end on the impact frame anywhere inside src 6.0–13.0 (clear of Ray at 14.0), in §2, §7 and §9. §9's stale "≈0:06.0–0:07.6" is now 6.0–6.8. Writer A's "0–7.6 s" above is superseded (Writer B: 6.0–6.8) |
+| 3 | **Accepted.** | §2 and §4: time the clean read first; if it runs past 4.0 s, start Walt at 0:05.4 and/or slide the tackle window later by the overrun and re-sum the opener; never duck him under the chant |
+| 4 | **Accepted.** | K1 piece 1 is "her face to the lens; cut on her face", a face-to-face match, with eyes-to-eyes only if the frame check finds an eyes-up frame inside gen 2.2–3.6. "And stares" is gone from §2, the edit notes, "What's new" and §5; the piece never slides later. Added to §8 |
+| 5 | **Accepted, all four.** | P4: (a) on-ball defender **@RoadTeamM wing #9 (6'6")**; (b) **in = the rim-contact frame − 1.9 s**, so the rim lands on 0:40.2 and V.O. 5 and the score don't move; (c) **the help big lands on his feet** (not `dre.md`'s "and falls"); (d) **"a single low crossover"**; plus `dre.md`'s "any real player's face or name" in the negative. In §2, §8, §9, `choreography.md` and `seedance.md` |
+| 6 | **Accepted.** | §9 now lists the full Launch dependencies (K1–K4, T1, T2, P1, P3, P4 or P2; Walt's Ep 18, 10 and 24 reads; Ren's Ep 10 and 24 reads with the clean Ep 24 pickups; the V.O. 1 file; the Ep 18 frame check; the TR-1A Launch edit) and the full cut's on top |
+| 7 | **Accepted, adjusted.** | 60 s handshake trimmed from the head, but **0.1 s, not 0.4** (src 24.5–28.5): a 0.4 s head trim clips "Bukas", which starts at src ≈24.7. The roof echo is re-laid 0.2 s after "Bring your left." (the house minimum), +3.3–4.2, so it finishes on the black 0.2 s before the title. The claim now says "except the roof echo, which finishes on the black by design". V.O. 8's first-sentence use is flagged as a cutdown-only exception, with a check for a clean break after "face." (§3, §10) |
+| 8 | **Accepted.** | The calendar-order sentence is in §1 |
+| 9 | **Accepted.** | "Nia (25)" in the Ep 18 row (prose only; @Nia24 stays) |
+| 10 | **Accepted.** | §3: #1 is approved but trailer-only and not logged in `narration/`; confirm the file or book it with Walt's Ep 18 read; added to the lock list. Proposal below; `narration/` not edited |
+| 11 | **Kept MAX CONTRACT.** | "DRE COLEMAN / #7" alone is Will's option (§5; §11, decision 3); no substitute stat |
+| 12 | **Accepted.** | §9 "Tala ×7 lines in 6 turns"; §11 A "8 plus the title" for v5 (with the reconcile's two place supers) and "5 plus the title" for v4; the superseded pointer at the top of these notes |
+| 13 | **Accepted as a proposal for `tags.md`; made in the trailer files.** | P4 is now in `trailer/choreography.md` §5 and `trailer/seedance.md`, in their formats: the house wrapper, the rule 19 line and negative, the game wardrobe rule, no real names, library moves M-0001 → M-0018 → M-0019 (P-0012), Dre's 2025–26 home-game look. `seedance.md`'s own asset rows now read "P2, P3, P4". `bible/tags.md` not edited (proposal below) |
+| 14 | **Accepted: dropped "ELI:".** | The garage caption is the line alone; the house rule now says names go on booth and Boyet captions only |
+
+### Proposals (not made; Will approves)
+- **`bible/tags.md`:** change the usage of **@RoadTeamM** and **@ArenaHighRollers** from "Season 1 trailer (P2, P3)" to "Season 1 trailer (P2, P3, P4)". No new tags.
+- **`narration/higgsfield-narration-eps-01-26.md`:** add a "Trailer-only (approved)" row: *"Nobody at Rowley would give me the ball back. So I learned to pass."* (13 words, ≈4.8 s; v3 NEW #2, approved by Will Dec 21; used as trailer v5 V.O. 1, 0:00.3–0:05.1; delivery: dry, proud, flat and final, a beat before "So"; status: confirm the file, else record with Walt's Ep 18 read).
+- **P4** in `trailer/choreography.md` and `trailer/seedance.md` is written but, like P1–P3, a proposal until Will approves the choreography.
+
+### Decisions for Will (§11 B)
+1. **Launch plan:** (a) v5 Launch (no Tala) at launch + full v5 as Trailer 2 at the Eps 26–27 drop (recommended), or (b) full v5 as the single trailer at the Eps 26–27 drop.
+2. **Walt's sign-on:** (a) duck (in the cut) or (b) cut.
+3. **DRE COLEMAN / #7 · MAX CONTRACT** (in the cut) or **#7** alone.
+4. **Carried:** the knee-sleeve side; the Tagalog review; the streamer-free handshake (E28-7 or TX-3); the clearances (Mariners and Comets, Tala's résumé, the name search).
