@@ -137,7 +137,7 @@ Rowley Park and its rec center in Gardena (outdoor court, chain nets, a wall of 
   - **Dre:** a navy headband, a sweat-soaked plain heather-gray tee (no logo), black shorts over white three-quarter compression tights, navy socks and navy-and-silver shoes. Sheet: @Dre25Practice v3.
   - **Eli:** a black cut-off sleeveless shirt, black shorts, white socks and his gradient shoes.
   - Nobody wears a watch.
-- **Proposed, awaiting Will:** Nia drives over from the players' hotel and parks in the facility garage, which fits her car in Ep 6 Sc 2.
+- **Getting there (approved, Will, Dec 21):** Nia drives over from the players' hotel and parks in the facility garage, which fits her car in Ep 6 Sc 2.
 
 ## Beat sheet: Episodes 1–40
 

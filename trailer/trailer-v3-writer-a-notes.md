@@ -144,3 +144,9 @@ The architecture, the cold open on Eli's go with the dribble on the black, the n
 5. **M1** (and R0), plus the @PlateB_Dre10 registry proposal.
 6. **The stinger:** keep it (and whether "Come on, Seven." stays), or end on the title (2:26.4).
 7. Still open from before: the cold open versus the SUV chase, the name super, Victor off screen, the Writer B cuts, further slow-motion cuts, and the 2:32.2 runtime.
+
+
+## Will's rulings (Dec 21)
+Will approved every open decision with the writers' picks: Nia driving to the garage (bible updated), NEW #2 as written, the silent button (no V.O.), the tagline SOME PROMISES DON'T EXPIRE., M1 and R0 (R0 only if B3 has no clean rim frame; @PlateB_Dre10 from M1), the stinger as cut, the cold open on Ep 4, the NIA BROOKS / THE #2 PICK super, Victor off screen with no Ep 2 back seat, the Writer B cuts, and the 2:32 runtime.
+
+New brief from Will: add Tala and the beef between her and Nia, and include Ren and Walt (the Courtline booth). This lifts the trailer's old 'nothing after Ep 22' rule for those threads only.
