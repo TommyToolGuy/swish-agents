@@ -82,3 +82,66 @@ To land on 3:30 I took out, in this order: Ep 14's "Same court?" / "Same court."
 3. **Five "shoe"s:** approve, or drop the agent's line.
 4. **The Ep 2 insert,** or the fallback.
 5. **Carried from v5:** the knee sleeve, the Tagalog review, the handshake, the clearances, P4 or P2, Walt's Ep 18 read, the V.O. 1 file.
+
+## Writer B pass
+
+Owner: swish-writer-closer (Writer B), Dec 23. I edited `trailer/trailer-v6.md` in place: the shot list, V.O., booth, supers, music plan, QC, footage, cutdowns and decisions are all retimed. **Runtime 3:30.0 → 3:23.6** (3:17.8 without the stinger; 78 shots, contiguous, re-summed by script). That's 6.4 s under the 3:30 ceiling. Every voice join is still ≥ 0.2 s apart (checked by script against the shot-list times); the only exception is the inherited stinger at 0.1 s. Nothing touched git, Claude Docs, the bible, `bible/tags.md` or `narration/`. **No NEW lines,** V.O. or live: every V.O. is approved and verbatim, and every live line is as filmed.
+
+### My read
+Writer A's architecture is right, and I kept it: the love story is interleaved on v5's hinges, "Talk." is answered by the Reason, the 2018 phone sits inside the 2026 confession, Simone is shown only as public, there's no Victor, and the whole baller spine is intact. My pass is about three things. **One image per turn, no second apologies,** and the love story's single best piece of setup and payoff (the phone) left open long enough to pay. **SWISH made legible,** so the word pays three times, not once. **The tempo as contrast:** love beats in held shots on a thinned score, hoop runs on the full band, never mixed.
+
+### Change log
+| Before (Writer A) | After (Writer B) | Why |
+| --- | --- | --- |
+| The Reason ends on "You were the only thing I'd have turned around for." (3.4 s), then the car | **Cut.** The insert ends on his hands lifting the phone, then straight to faces inches apart (1.2 → 1.6 s, held), then the flash | It's the second apology of the night, and the truce line 26 s later says the same thing better. Cut it and the insert's open question (did he answer?) is answered by "Every time I picked up the phone…", so the line now pays the phone we saw him lift *and* the window. That's real setup and payoff instead of two confessions in a row. −3.4 s |
+| The Ep 19 photo (1.4) + the reporter's face (2.2) as two shots | **One shot:** the Ep 20 question O.S. over the Ep 19 push-in (photo up, Nia's smile flickering), 2.2 s | Writer A's first take-out, but I merged rather than cut: we keep the photo and the name, and the question lands on her hurt instead of a stranger's face. Frame rule: no reporter's mouth in frame. −1.4 s |
+| "Your own signature shoe." (agent, 1.8) before "It's business." | **Cut.** "It's business. He taught me that." → the tap → Walt: "who wins the shoe war?" | Writer A's second take-out, and I agree. Being shown and then told is stronger than being told and then shown, and it takes "shoe" from five uses to four, one per step of the thread (deal → war → Tala's mockery). It also removes the only agent voice from the love story, which keeps the cut further from Victor. −1.8 s |
+| The window 2.0 s | 1.8 s (v5's length) | V.O. 3 still ends inside it (0:30.5 < 0:30.7); "Dre! DRE!" clears it by 0.4 s. −0.2 s |
+| The 1.4 s hold on Nia after the promise (Writer A's third take-out) | **Kept** | I disagree with taking it out. "That was my first mistake." over her still-smiling face is the cut's first dramatic irony and the love story's first breath. Cutting it also doesn't save time: V.O. 3 would run into the chase line, so the chase would have to start earlier in source (net ≈0 s) |
+| V.O. K captioned plain | **Caption sets the five initials** (*S*omeone *W*ho *I*nspires *S*o much of my *H*appiness.) in the title card's weight, with no color or animation | See "SWISH" below. 0 s |
+| Music: TR-L "first full statement" under the Reason | The three soft notes at the car **reach for the fourth, and the flash kills it before it lands.** The fourth note is first heard in the kiss's resolution. A tempo rule: the love theme never plays under the full band | The theme now has a shape: question (3 notes) → stolen (3, reaching) → resolved (5) → one short (4 on "Five letters."). The contrast between thinned love beats and full-band hoop runs is the cut's rhythm |
+| 60 s used "turned around" and the agent | Rebuilt: "turned around" → faces inches apart (1.6) + Simone's "Date night with my guy." (1.8); still 60.0 | The cutdowns draw only on the main cut's lines |
+| 30 s: chase → "turned around"; ended on "It's business." | **30 s "Swish":** question → chase → the 2018 phone → the drop → the kiss with V.O. K spelled → title. 30.0 | A pure question-and-answer 30, with the title card as the answer. The rival shoe lives in the 60 |
+| Social pull "Turned around" | **"Picked up the phone"** (the insert into the truce line, 6.6 s) as the campaign clip | It's the strongest rhyme in the cut and works with no context |
+
+### Runtime ledger (Writer B)
+210.0 − 3.4 ("turned around") + 0.4 (car shot 1.2 → 1.6) − 1.4 (photo and reporter merged) − 1.8 (agent) − 0.2 (window) = **203.6 s = 3:23.6.** Against v5: +6.9 (M1) + 6.6 (M3) + 18.2 (M4) = +31.7.
+
+**Why not 3:15–3:20.** After these cuts, the next candidates are the hold, the chase, Six Hours, Tasha's "Oh, absolutely not." and the door. Each is a love turn you named or a v5 ruling, and each makes the cut worse. The basketball is all v5 and protected. So I stopped where the cuts stopped improving it. **The conform reserve:** the cut sits 6.4 s under 3:30, so a 2–3 s Eps 27–28 overrun costs nothing. Past that, the take-outs are trims (the car shot −0.4, the door −0.4, the kiss head −0.4), not beats.
+
+### The love-story turns (one or two lines plus one image each)
+| Turn | Line(s) | Image | Trailer |
+| --- | --- | --- | --- |
+| Promise | "Promise?" / "Promise. Swish." / "What does that even mean?" + V.O. 3 | The two-shot; the hold on her smile | 0:23.0–0:28.9 |
+| Gone | "Dre! DRE!" | The window rising; her sprint | 0:28.9–0:32.9 |
+| Six hours | "You've been out here six hours." / "He promised." (→ Ray's rule) | One floodlight, her alone | 0:32.9–0:39.7 |
+| Reunion | "Nia?" / "Nia! You're really gonna walk away?" / "You taught me how." (v5) | Her in the doors, his jumper | 1:17.8–1:25.3 |
+| "Talk." / the Reason | "Talk." → "My pops owed people. A shoe company offered to clear it all." → "No calls. No distractions." | His phone lighting up NIA, his hands lifting it (2018) | 1:29.9–1:37.3 |
+| The flash | — | Faces inches apart → the flash (the fourth note stolen) | 1:37.3–1:39.5 |
+| Truce | "Every time I picked up the phone, I saw your face through that car window." | The hood above Vegas; she turns to him | 2:03.2–2:07.2 |
+| "Swish." | "Swish." + V.O. K, spelled | The kiss into the sunset, the Ep 1 framing | 2:07.2–2:13.8 |
+| Secret | "Oh, absolutely not." | Tasha, two coffees | 2:13.8–2:15.4 |
+| Money fight | "Help me? I'm not a charity case." | The door | 2:15.4–2:18.8 |
+| Simone | "Date night with my guy." / "Any comment on him and Simone Hart?" / "He's the one who doesn't know people." | Ring light; the photo over Nia's flicker; the mic | 2:18.8–2:25.1 |
+| Rival shoe | "It's business. He taught me that." (→ Walt: "shoe war") | Her finger signing | 2:25.1–2:31.6 |
+| Five letters | "Five letters." | The word typed and deleted | 2:31.6–2:34.0 |
+| Airport | "I didn't know he was out there…" / "Just come in. Just once." | His hand lets go of the handle | 2:34.0–2:45.3 |
+
+### SWISH: is Writer A's payoff the best one?
+Yes. It beats Dre's live line at 17 because it holds the question for 1:41 and gives Nia the love high. But as drafted it pays once. Sharpened, it pays three times: **the caption's five initials** let the audience read the acronym once, in Nia's voice and under the kiss. Then "Five letters." (24 s later) tells them which word he deletes, and the title card lands as the word he never sent. SOME PROMISES DON'T EXPIRE. then reads as both the promise and the text. It costs 0 s and needs no new line. Risks: (1) it must read at a glance on a phone, or it's out (option a-plain); (2) the audience can infer the deleted word. That's what Ep 21 invites, and nothing shows him sending it (Ep 33) or the ring (Ep 40). Both are flagged as decision 2.
+
+Alternatives I weighed: (i) play Dre's 17-year-old answer as an echo over the 2026 kiss. Rejected: v5's roof echo ("Bet you can't do it with your left.") owns that device at the end, and it would take the love high from Nia. (ii) Put "SWISH" as a super on the kiss. Rejected: it spends the title card early. (iii) Writer A's plain caption. Fine, but it leaves "Five letters." a puzzle.
+
+### Alternatives (for Will and the analyst)
+- **The Reason's ending:** (a, in the cut) the insert ends on his hands lifting the phone, unresolved; (b) restore "You were the only thing I'd have turned around for." (+3.4, Writer A's); (c) end the insert on her phone ringing out (the fallback). That reads "she called, he didn't answer", which is harsher but still paid by the truce.
+- **The truce:** (a, in the cut) Dre's line alone, said to the city, her turn as the image; (b) "You could've called." / his line as a two-hander (+2.2 s). Her voice drives the turn, but the natural pause inside one held shot costs time; (c) the image only, with no line (−2.4 s). It loses the payoff, so no.
+- **The clip moment:** "Picked up the phone" (6.6 s): "No calls. No distractions." over the 2018 phone, cut to "Every time I picked up the phone, I saw your face through that car window." Backup: the question and answer, spelled (11.1 s).
+
+### What Writer A got right that must not change
+The interleaved structure; the 2018 insert inside the 2026 confession, ending before the hand, with Dre's own line and not the Man's; Simone as performance only, cut long before src 22; the music dying on the window and the chase playing dry; "What does that even mean?" left open, with no Ep 1 answer leaking in; V.O. K as the answer; Walt's shoe war moved to follow the signing; "It's business. He taught me that." Every v5 ruling and every v5 basketball shot.
+
+### Spoiler line (unchanged from Writer A)
+No Victor anywhere, and nothing implying he engineered Simone (the agent's line is out too, so no agent speaks in the love story). Simone only as the public sees her. The Ep 2 insert ends before the man's hand (src ≈19.4). No Rowley money, no Ray heart attack. Nothing from Eps 23–40 beyond v5's Manila and booth. V.O. 14 keeps "I didn't know he was out there." The hoop rule and Tagalog (captioned and flagged) are unchanged. No overlapping voices. Release rule: nothing from v6 before Ep 6 airs.
+
+### For the analyst and continuity
+Re-check: the Ep 19 picture with the Ep 20 audio (no reporter's mouth; Nia's flicker inside src 15.6–17.8); the Ep 6 Sc 2 car shot's extra 0.2 s (src 13.0–14.6); the insert's hands lifting the phone before src 19.4; legibility of the K caption treatment on a phone screen; the five-letters inference against the Ep 21/33 knowledge state.
