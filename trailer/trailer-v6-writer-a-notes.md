@@ -1,6 +1,8 @@
 # Trailer v6: Writer A notes (Dec 23)
 
-Owner: swish-writer-lead (Writer A). The trailer is `trailer/trailer-v6.md` (**3:30.0**, 3:24.2 without the stinger; 60 s 60.0; 30 s 30.0). Status: draft; it hasn't been through Writer B, the analyst or continuity. `trailer-v5.md` and the v5 Launch are untouched, as are v3 and v4. Nothing touched git, Claude Docs, the bible, `bible/tags.md` or `narration/`.
+**Superseded by the Writer B pass and then by the Writer A reconcile below, wherever they differ.** The current cut is 3:27.6 (see "Writer A reconcile" at the end). **Internal: these notes and the trailer's §7 name later-episode turns; don't circulate them outside the room.**
+
+Owner: swish-writer-lead (Writer A). The trailer is `trailer/trailer-v6.md` (Writer A's draft was 3:30.0; after Writer B, 3:23.6; **after the reconcile, 3:27.6**, 3:21.8 without the stinger; 60 s 60.0; 30 s 30.0). Status: reconciled after Writer B, the analyst and continuity. `trailer-v5.md` and the v5 Launch are untouched, as are v3 and v4. Nothing touched git, Claude Docs, the bible, `bible/tags.md` or `narration/`.
 
 ## The brief
 Will (Dec 23): "I like trailer 5. I'd like to maintain what we have but we're missing the love story between Nia and Dre. Please [keep] what we have while using some of the scenes from The Promise, Gone and Six Hours and the roller coaster ride between the two (Simone and the shoe deal even). Extend it if needed."
@@ -44,9 +46,9 @@ I tested three shapes:
 
 ## Key choices and why
 - **SWISH as setup and payoff, not a single line.** The Ep 1 answer ("It's Someone Who Inspires So Much of My Happiness.") is canon and usable, so I weighed it first. Leaving "What does that even mean?" open and paying it with Nia's own Ep 14 V.O. on the kiss does three things the live line can't. It's a hook that runs 1:44. It gives Nia's narration a place in the love high (otherwise she's absent from 1:56–2:38). And "Took him eight years to say it twice" tells the love story's span in eight words. It also costs 0.8 s more than option (b). Dre's live definition is decision 2(b) in §11.
-- **The 2018 phone inside the 2026 confession.** This is the one structural idea in v6. Dre says "No calls. No distractions." and we see the call he was told not to take, with his hands going to it. It's Gone's "hands/phone" beat from Will's brief, used where it explains rather than where it happened. **The man's hand is never in frame:** the window ends at src ≈19.4 and the hand enters after src 21, per the Ep 2 package. **The line is Dre's (Ep 6), never the Ep 2 Man's voice,** so nothing points at Victor. The fallback (her phone ringing out, Ep 2 Sc 2, as filmed) needs nothing generated.
+- **The 2018 phone inside the 2026 confession.** This is the one structural idea in v6. Dre says "No calls. No distractions." and we see the call he was told not to take, with his hands going to it. It's Gone's "hands/phone" beat from Will's brief, used where it explains rather than where it happened. **The passenger's hand is never in frame:** the window is set from the take so it ends before the passenger's hand (superseded by the reconcile's frame rule: out at least 0.3 s before any hand, cuff or sleeve, with at least 0.6 s of the lift inside). **The line is Dre's (Ep 6), never the Ep 2 Man's voice,** so nothing points at the passenger. The fallback (her phone ringing out, Ep 2 Sc 2, as filmed) needs nothing generated.
 - **The truce line as the rhyme.** "Every time I picked up the phone, I saw your face through that car window." names both images the trailer showed (the window, the phone). It's the best love line in Eps 1–22 for a trailer, because the audience gets to make the connection.
-- **Simone only while she's performing.** Her on-camera story is literally what the public sees. Cut long before the smile drops at src 22. The two V.O. lines that point at the arrangement are out. There's no Victor anywhere, so no Victor near her.
+- **Simone only while she's performing.** Her on-camera story is literally what the public sees. Cut long before the smile drops at src 22. The two V.O. lines that point at the arrangement are out. There's no agent anywhere, so no agent near her.
 - **The shoe as a thread.** The deal took him, she signs the rival shoe, Walt calls the shoe war, and Tala's "Nice shoes. Sayang." now lands on the shoe we watched her sign. Five "shoe"s on screen against v5's three, flagged as decision 3.
 - **Music dies on the window; the chase is dry.** I kept v5's music cut and laid v4's chase after it on sound only. It's harsher than v4's chase-under-music, and it keeps v5's ruling intact.
 - **No NEW lines.** v6 has 16 V.O. (v5's 15 plus Ep 14 V.O. 3, approved and recorded) and every live line is as filmed, some trimmed at the head or tail. I didn't need to write anything; the episodes already had the lines.
@@ -65,8 +67,8 @@ To land on 3:30 I took out, in this order: Ep 14's "Same court?" / "Same court."
 ## Checks run
 - **No overlaps:** all voice events were placed by script. Joins at 0.2 s: chase → Ray, V.O. 12 → Dre, "Swish." → V.O. K, plus v5's own. The only sub-0.2 is the inherited stinger (0.1). The 60 s and 30 s were checked the same way.
 - **Booth:** unchanged lines and cap.
-- **Eli rule:** 20.2 s.
-- **Spoilers:** no Victor; the Ep 2 insert ends before the hand; Simone public only; no Eps 11–12 (Rowley money); no Ray video call or heart attack; nothing from Eps 23–40 beyond v5's Manila and booth; V.O. 14 keeps the airport knowledge state. **New release rule:** nothing from v6 goes out before Ep 6 airs.
+- **Eli rule:** 20.2 s (superseded: 17.2 s after Writer B).
+- **Spoilers:** no agent; the Ep 2 insert ends before the passenger's hand; Simone public only; no Eps 11–12 (Rowley money); no Ray video call or heart attack; nothing from Eps 23–40 beyond v5's Manila and booth; V.O. 14 keeps the airport knowledge state. **New release rule:** nothing from v6 goes out before Ep 6 airs (superseded by the reconcile: not before Ep 21 airs).
 - **Hoop rule:** new frame checks are listed in v6 §8 (Ep 2 Sc 2, Ep 6 Sc 1). There's no new basketball generation.
 - **No real people, brands or logos:** frame checks on the laptop, tablet, phones, press rooms and car.
 - **Tagalog:** unchanged from v5.
@@ -88,14 +90,14 @@ To land on 3:30 I took out, in this order: Ep 14's "Same court?" / "Same court."
 Owner: swish-writer-closer (Writer B), Dec 23. I edited `trailer/trailer-v6.md` in place: the shot list, V.O., booth, supers, music plan, QC, footage, cutdowns and decisions are all retimed. **Runtime 3:30.0 → 3:23.6** (3:17.8 without the stinger; 78 shots, contiguous, re-summed by script). That's 6.4 s under the 3:30 ceiling. Every voice join is still ≥ 0.2 s apart (checked by script against the shot-list times); the only exception is the inherited stinger at 0.1 s. Nothing touched git, Claude Docs, the bible, `bible/tags.md` or `narration/`. **No NEW lines,** V.O. or live: every V.O. is approved and verbatim, and every live line is as filmed.
 
 ### My read
-Writer A's architecture is right, and I kept it: the love story is interleaved on v5's hinges, "Talk." is answered by the Reason, the 2018 phone sits inside the 2026 confession, Simone is shown only as public, there's no Victor, and the whole baller spine is intact. My pass is about three things. **One image per turn, no second apologies,** and the love story's single best piece of setup and payoff (the phone) left open long enough to pay. **SWISH made legible,** so the word pays three times, not once. **The tempo as contrast:** love beats in held shots on a thinned score, hoop runs on the full band, never mixed.
+Writer A's architecture is right, and I kept it: the love story is interleaved on v5's hinges, "Talk." is answered by the Reason, the 2018 phone sits inside the 2026 confession, Simone is shown only as public, there's no agent, and the whole baller spine is intact. My pass is about three things. **One image per turn, no second apologies,** and the love story's single best piece of setup and payoff (the phone) left open long enough to pay. **SWISH made legible,** so the word pays three times, not once. **The tempo as contrast:** love beats in held shots on a thinned score, hoop runs on the full band, never mixed.
 
 ### Change log
 | Before (Writer A) | After (Writer B) | Why |
 | --- | --- | --- |
 | The Reason ends on "You were the only thing I'd have turned around for." (3.4 s), then the car | **Cut.** The insert ends on his hands lifting the phone, then straight to faces inches apart (1.2 → 1.6 s, held), then the flash | It's the second apology of the night, and the truce line 26 s later says the same thing better. Cut it and the insert's open question (did he answer?) is answered by "Every time I picked up the phone…", so the line now pays the phone we saw him lift *and* the window. That's real setup and payoff instead of two confessions in a row. −3.4 s |
 | The Ep 19 photo (1.4) + the reporter's face (2.2) as two shots | **One shot:** the Ep 20 question O.S. over the Ep 19 push-in (photo up, Nia's smile flickering), 2.2 s | Writer A's first take-out, but I merged rather than cut: we keep the photo and the name, and the question lands on her hurt instead of a stranger's face. Frame rule: no reporter's mouth in frame. −1.4 s |
-| "Your own signature shoe." (agent, 1.8) before "It's business." | **Cut.** "It's business. He taught me that." → the tap → Walt: "who wins the shoe war?" | Writer A's second take-out, and I agree. Being shown and then told is stronger than being told and then shown, and it takes "shoe" from five uses to four, one per step of the thread (deal → war → Tala's mockery). It also removes the only agent voice from the love story, which keeps the cut further from Victor. −1.8 s |
+| "Your own signature shoe." (agent, 1.8) before "It's business." | **Cut.** "It's business. He taught me that." → the tap → Walt: "who wins the shoe war?" | Writer A's second take-out, and I agree. Being shown and then told is stronger than being told and then shown, and it takes "shoe" from five uses to four, one per step of the thread (deal → war → Tala's mockery). It also removes the only agent voice from the love story, which keeps the cut further from the agent. −1.8 s |
 | The window 2.0 s | 1.8 s (v5's length) | V.O. 3 still ends inside it (0:30.5 < 0:30.7); "Dre! DRE!" clears it by 0.4 s. −0.2 s |
 | The 1.4 s hold on Nia after the promise (Writer A's third take-out) | **Kept** | I disagree with taking it out. "That was my first mistake." over her still-smiling face is the cut's first dramatic irony and the love story's first breath. Cutting it also doesn't save time: V.O. 3 would run into the chase line, so the chase would have to start earlier in source (net ≈0 s) |
 | V.O. K captioned plain | **Caption sets the five initials** (*S*omeone *W*ho *I*nspires *S*o much of my *H*appiness.) in the title card's weight, with no color or animation | See "SWISH" below. 0 s |
@@ -128,7 +130,7 @@ Writer A's architecture is right, and I kept it: the love story is interleaved o
 | Airport | "I didn't know he was out there…" / "Just come in. Just once." | His hand lets go of the handle | 2:34.0–2:45.3 |
 
 ### SWISH: is Writer A's payoff the best one?
-Yes. It beats Dre's live line at 17 because it holds the question for 1:41 and gives Nia the love high. But as drafted it pays once. Sharpened, it pays three times: **the caption's five initials** let the audience read the acronym once, in Nia's voice and under the kiss. Then "Five letters." (24 s later) tells them which word he deletes, and the title card lands as the word he never sent. SOME PROMISES DON'T EXPIRE. then reads as both the promise and the text. It costs 0 s and needs no new line. Risks: (1) it must read at a glance on a phone, or it's out (option a-plain); (2) the audience can infer the deleted word. That's what Ep 21 invites, and nothing shows him sending it (Ep 33) or the ring (Ep 40). Both are flagged as decision 2.
+Yes. It beats Dre's live line at 17 because it holds the question for 1:41 and gives Nia the love high. But as drafted it pays once. Sharpened, it pays three times: **the caption's five initials** let the audience read the acronym once, in Nia's voice and under the kiss. Then "Five letters." (24 s later) tells them which word he deletes, and the title card lands as the word he deleted (reconcile: never "never sent"; he sends it in Ep 33). SOME PROMISES DON'T EXPIRE. then reads as both the promise and the text. It costs 0 s and needs no new line. Risks: (1) it must read at a glance on a phone, or it's out (option a-plain); (2) the audience can infer the deleted word. That's what Ep 21 invites, and nothing shows him sending it (Ep 33) or the ring (Ep 40). Both are flagged as decision 2.
 
 Alternatives I weighed: (i) play Dre's 17-year-old answer as an echo over the 2026 kiss. Rejected: v5's roof echo ("Bet you can't do it with your left.") owns that device at the end, and it would take the love high from Nia. (ii) Put "SWISH" as a super on the kiss. Rejected: it spends the title card early. (iii) Writer A's plain caption. Fine, but it leaves "Five letters." a puzzle.
 
@@ -141,7 +143,78 @@ Alternatives I weighed: (i) play Dre's 17-year-old answer as an echo over the 20
 The interleaved structure; the 2018 insert inside the 2026 confession, ending before the hand, with Dre's own line and not the Man's; Simone as performance only, cut long before src 22; the music dying on the window and the chase playing dry; "What does that even mean?" left open, with no Ep 1 answer leaking in; V.O. K as the answer; Walt's shoe war moved to follow the signing; "It's business. He taught me that." Every v5 ruling and every v5 basketball shot.
 
 ### Spoiler line (unchanged from Writer A)
-No Victor anywhere, and nothing implying he engineered Simone (the agent's line is out too, so no agent speaks in the love story). Simone only as the public sees her. The Ep 2 insert ends before the man's hand (src ≈19.4). No Rowley money, no Ray heart attack. Nothing from Eps 23–40 beyond v5's Manila and booth. V.O. 14 keeps "I didn't know he was out there." The hoop rule and Tagalog (captioned and flagged) are unchanged. No overlapping voices. Release rule: nothing from v6 before Ep 6 airs.
+No agent anywhere, and nothing implying anyone engineered Simone (the agent's line is out too, so no agent speaks in the love story). Simone only as the public sees her. The Ep 2 insert ends before the passenger's hand (reconcile: by the frame rule, not by timecode). No Rowley money, no Ray heart attack. Nothing from Eps 23–40 beyond v5's Manila and booth. V.O. 14 keeps "I didn't know he was out there." The hoop rule and Tagalog (captioned and flagged) are unchanged. No overlapping voices. Release rule: nothing from v6 before Ep 6 airs (superseded by the reconcile: not before Ep 21).
 
 ### For the analyst and continuity
 Re-check: the Ep 19 picture with the Ep 20 audio (no reporter's mouth; Nia's flicker inside src 15.6–17.8); the Ep 6 Sc 2 car shot's extra 0.2 s (src 13.0–14.6); the insert's hands lifting the phone before src 19.4; legibility of the K caption treatment on a phone screen; the five-letters inference against the Ep 21/33 knowledge state.
+
+## Writer A reconcile
+
+Owner: swish-writer-lead (Writer A, reconcile), Dec 23. I read the Writer B pass (`trailer/trailer-v6.md` at 3:23.6, the change log above), `trailer/trailer-v6-analyst.md` (PASS, 8.50, Baller feel 7) and `trailer/trailer-v6-continuity.md` (PASS WITH NOTES, 16 notes, 0 blocking), and checked the new windows against `reference/seedance-eps-01-22.md` (Eps 1, 2, 6, 10, 13–22), `reference/narration-eps-01-22.md`, `reference/script-ep01.md`, `episodes/ep02/locked-ep01-match-notes.md`, `episodes/ep27/script.md`, `episodes/ep28/script.md`, `trailer/seedance.md` and `trailer/choreography.md` (P1, P3, P4). I rewrote `trailer/trailer-v6.md` in every section. Nothing touched git, Claude Docs, the bible, `bible/tags.md` or `narration/`.
+
+**Result: 3:27.6** (3:21.8 without the stinger; 82 shots, contiguous, re-summed by script; 60 s 60.0; 30 s 30.0). +4.0 s over Writer B's 3:23.6, +35.7 s over v5. **Conform reserve: 2.4 s under 3:30** (1.8 s if the Simone photo fallback is needed). Every voice join was re-placed by script: no overlaps; nine joins at exactly 0.2 s; the only sub-0.2 is the inherited stinger (0.1 s). Spoiler line unchanged. No NEW lines.
+
+### Decisions (accept / reject, one line each)
+
+**The money fight (analyst 1a): kept.** It's the breakup in the roller coaster Will asked for. Cutting it (−3.4 s, 3:24.2) is listed as Will's option in §11 B2.
+
+**Baller feel (analyst 1b, 1c) and the back half:**
+| Change | Seconds | Why |
+| --- | --- | --- |
+| **Accept 1b:** the drop's full band holds through "Sorry. I don't know you." and thins only on "Best shot" (2:01.4) | 0 | The drop gets its full 10.2 s at size, as the analyst asked |
+| **1c adapted.** Checked Ep 16 Sc 2 as filmed: Nia stretches and talks; **there's no made shot**, so per the analyst it's skipped. Instead: **P1, gen ≈0.0–1.0** (unseen frames of the already-planned P1; its situation is a summer 2026 regular-season game, so it sits in June) after the kiss, on the groove's comic bar into Tasha | +1.0 | Her summer on the court, said with the ball; fallback Ep 10 Sc 1's unused no-look to Tasha |
+| **New: the record night** after the door: Ep 18 Sc 1 src ≈0.3–1.1 (the opener's record pass, recalled in story order) + src ≈22.4–23.6 (she looks to the tunnel; it's empty), clear of Ray's call at 14–22 | +2.0 | Ep 17 → Ep 18 is the calendar; the record and Simone's "Date night with my guy." are the same night. It turns the coaster's list into a ride (a climb, then the drop) and makes "him" point at Dre before the photo |
+| **New: the Manila pickup** under Ren's "guard somebody": Ep 27 Sc 2's face cut to 1.4 s, then Ep 28 Sc 2 gen A src ≈0.0–1.4 (the head of the generation the press already uses, raw, Tala's face not legible) | 0 | An under-the-line hoop image inside v5's protected airport-to-Manila hinge; the dead air, the chant on the tap and Tala's first face all survive. Revertible at 0 s |
+| **Result** | +3.0 | **Longest stretch without basketball after the drop: 15.7 s** (1:59.1–2:14.8: the tunnel, "Best shot", the truce, the kiss). Next: 15.5 s (2:35.6–2:51.1, five letters to Ren's phone), 10.7 s, 5.0 s, 4.6 s. The draft had 29.2 s and 21.5 s |
+
+Rejected for the back half: a hoop flash between the truce and the kiss (it would break the motif's build to its only resolution); a hoop image under the truce (Writer B and the analyst protect it clean); moving Pair D after the airport (it would put Ren twice back to back into Manila and break v5's dead air); generating any new insert.
+
+**SWISH caption (analyst 2, continuity 10): accept a-plain.** The weighted initials are out; the caption is plain house italic. "The word he deleted" everywhere; "never sent" and "unsent" are gone from the trailer and these notes' current text. The initials are listed as Will's 0 s overrule, with the one-glance phone test.
+
+**Simone clarity (analyst 3): accept.** Frame-check the Ep 19 photo now (Dre must be legible); fallback +0.6 s, a tight insert of the dinner photo from Ep 18 Sc 2 src ≈8–12, no UI or apartment (so it obeys continuity 6). The record night also does part of this job.
+
+**Release rule (analyst 4, continuity 11): accept, as Will's decision 3 sets it.** No v6 material, full or cutdown, before Ep 21 airs; in practice the Trailer 2 slot. Added: the 60 s shows Ep 22's gate, so it never goes before Ep 22. **The 60 s is renamed "Promise"** ("Same Court" is Ep 40's title). TR-2's section B is renamed "Roof" so the phrase doesn't travel in composer paperwork either.
+
+**Ep 2 window (analyst 5, continuity 1): accept, as a frame rule.** Out at least 0.3 s before any part of the passenger's hand, cuff or sleeve; at least 0.6 s of both hands lifting the phone inside the 2.6 s window; slide as late as that allows; re-mark against the version actually generated; else the fallback.
+
+**Runtime against the platforms (analyst 6): accept.** §1 item 7 and §11 B3 state 3:27.6 against Will's original "under 3 min" (27.6 s over) and the likely 3:00 cap on Reels and Shorts (marketing to confirm): the full cut for YouTube and TikTok, the cutdowns for Reels and Shorts.
+
+**"Turned around" (analyst 7): accept.** Stays out of the trailer; added to §10 as the "Turned around" social clip (the chase → "You were the only thing I'd have turned around for.", about 5.6 s).
+
+**"Smile, import." (analyst 8): rejected** (it would take the cut past 3:30).
+
+**Continuity notes, all sixteen applied:**
+1. The Ep 2 window by the frame rule (above), in §2, §7, §8, §9 and the edit notes.
+2. The chase conformed to the clean "DRE!" stem: keep src ≈1:19.4–1:21.6 only if both shouts are inside; else slide to ≈1:21.4–1:23.6 (the reaching close-up); else 3.0 s from the reserve. Never out of sync.
+3. (a) The hold is built from picture plus the clean V.O. 3 stem only, with its locked-cut timecode to be marked at conform (the source isn't in the repo; flagged in §2 and §9). (b) "Rec Center Rules." trimmed from the promise if the locked stem has it (the as-filmed prompt doesn't; `script-ep01.md` does), hidden in picture.
+4. The kiss tail extended to src 28.0 (+1.0 net: the head moved 20.0 → 20.4, "Swish." at +0.2, which was already Writer B's first take-out); never before src 20.0; V.O. K placed so "say it twice." lands on the kiss, with a 1.0 s breath after "Swish.".
+5. No Ep 2 Sc 1 production audio; TR-L and the love theme never touch A natural or fall a half step onto Ab; the industry motif nowhere (§6, cue sheet, composer brief).
+6. Simone as a tight story-style single: no ring light, apartment, phone back or app UI; if no clean tight frame, cut the shot (−1.8 s).
+7. "Two pressers a couple of weeks apart"; no reporter's face or mouth; the hand reads as a man's or is cropped to the phone.
+8. Confidentiality: "Victor" and the hand tag are gone from the whole trailer file (not only §7 and §9) and from these notes; the shot says "the passenger's hand"; §7 has its own Ep 2 row; the trailer header and §7 are marked internal.
+9. The screen as aired ("Nia" / "home"), no number; the fallback retimed to src ≈1.0–3.6, ending on her thumb.
+10. The prose fix ("the word he deleted"), plus a-plain.
+11. The release floor at Ep 21 (above).
+12. The Ep 6 and truce lines timed from the takes; overruns from the reserve, truce tail first, then the Ep 6 head (§2 house rules, both rows).
+13. The 0.2 s joins listed. Re-placing by script found a third missing one, "You taught me how." → V.O. 9 (inherited from v5), so the list is nine (and "Swish." → V.O. K is now 1.0 s).
+14. The superseded line at the top of these notes, the header runtime corrected, and the stale Eli figure and release rule marked.
+15. Nia at the Ep 6 frame edge and her turn on "window" are "if in the take"; the Ep 21 laptop gets a no-face, no-UI check.
+16. Dre's Ep 6 stem only for "No calls. No distractions." in both cutdowns, stated in §10.
+
+### Runtime ledger (reconcile)
+203.6 (Writer B) + 1.0 (the kiss to src 28.0, head trimmed 0.4) + 1.0 (P1's head) + 2.0 (the record night) + 0 (the Manila split) = **207.6 s = 3:27.6.** Against v5: +6.9 (M1) + 6.6 (M3) + 22.2 (M4) + 0 (M5) = +35.7. **Reserve 2.4 s** under 3:30 (1.8 with the Simone fallback). Take-outs past it: the Ep 6 car 1.6 → 1.2, the door 1.0 → 0.6, the tunnel look 1.2 → 0.8 (−1.2 together), then ask; Will's money-fight option returns 3.4 s.
+
+### Cutdowns
+60 s "Promise" and 30 s "Swish" keep their shot lists and sum to exactly 60.0 and 30.0. Their kiss is the 6.6 s cut at src ≈20.4–27.0 (it gains 0.4 s of kiss over the draft's 20.0–26.6). Joins re-checked: V.O. K → "Help me?" is 0.8 s in the 60; V.O. K ends 0.6 s before the black in the 30.
+
+### For Will (§11 B)
+1. v6 as Trailer 2 at the Eps 26–27 drop, replacing the full v5; the v5 Launch stays the launch trailer; the full v5 becomes the archive alternate; v5's 60/30 and v6's 60/30 run as two pairs; no v6 before Ep 21.
+2. The money fight: keep (in the cut) or cut (−3.4 s, 3:24.2).
+3. Runtime 3:27.6 vs "under 3 min" and the likely 3:00 Reels/Shorts cap: the full cut on YouTube and TikTok, the cutdowns on Reels and Shorts (marketing to confirm).
+4. The Ep 2 insert or the fallback.
+5. Four "shoe"s, or restore the agent (+1.8 s).
+6. The three back-half hoop beats, each revertible.
+7. Carried: the knee sleeve, the Tagalog review, the handshake, the clearances, P4 or P2, Walt's Ep 18 read, the V.O. 1 file; plus Ep 2 Sc 1 generation, the Ep 14 V.O. 3 file and the §8 frame checks (the Ep 19 photo first).
+
+### Proposals (not made)
+None for the bible, `bible/tags.md` or `narration/`. For the Ep 2 producer: generate Ep 2 Sc 1 before the v6 lock and send the trailer editor the frame where the passenger's hand first appears. For the editor: mark the Ep 1 hold's locked-cut timecode and check the promise stem for "Rec Center Rules." before anything else.
